@@ -1,0 +1,20 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 238.96it/s]
+context templates: ['{}', 'The following is a single-choice question from a Chinese exam. {}', 'Therefore, the answer is 54.\n\nThe final. {}', 'Because the world has a finite supply of fossil fuels,. {}', 'I have a problem with my code. When I try. {}', 'You are given an integer array height of length n.. {}']
+zsre: 2000 records
+editor alphaedit: layers [4, 5, 6, 7, 8], null dims 12911, clamp 0.75
+no edits: evaluation of the unedited model
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / alphaedit: 2000 records evaluated
+all      rewrite  36.51  paraphrase  35.33  neighborhood  38.32  rewrite_str   0.75  paraphrase_str   0.30  neigh_agree  94.91  neigh_agree1  95.75  neigh_fmt  41.10
+done

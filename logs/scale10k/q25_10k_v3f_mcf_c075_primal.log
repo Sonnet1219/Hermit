@@ -1,0 +1,328 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 90.27it/s]
+context templates: ['{}', 'The following is a single-choice question from a Chinese exam. {}', 'Therefore, the answer is 54.\n\nThe final. {}', 'Because the world has a finite supply of fossil fuels,. {}', 'I have a problem with my code. When I try. {}', 'You are given an integer array height of length n.. {}']
+mcf: 10000 records
+step write: neuron ranking var_mix
+step write: detector systems with more rows than dimensions solved in the D x D form in float64 (ST_PRIMAL)
+step write: template negatives 8 fake prompts, later positions True, ridge 0.01
+step write: drop first-position positives True, mining 2 rounds (> 0.2, 32 per round, ridge 0.01) on 491440 bank rows, history True
+step write: layer 8, thresholds 0.45 / 0.6, alpha 50.0, pseudo-bias sd 0.034, mean-ablation neuron True, first-position negatives 64
+step write: fast retrofit test (src/se/step_fast.py)
+editor HERMIT: layer 8, clamp 0.75
+  step: 100 edits, neurons used 101, realised 0.948, positives fire [1.00, 1.00], |delta|/|h| 0.615, negatives mined 17.4 from history 5.2, earlier detectors re-solved 24, merged into an earlier switch 0, theta1 mean 0.45 max 0.52
+    time per edit: total 0.72 s = detector 0.09 + value 0.61 + retrofit 0.00 + rest 0.03   (100 switches)   stored as bf16 exactly 100, kept in single precision 0
+edited 100 / 10000  mean |d| 41.8  at clamp 0.21  p(train) nan
+  step: 100 edits, neurons used 201, realised 0.956, positives fire [1.00, 1.00], |delta|/|h| 0.628, negatives mined 23.5 from history 10.4, earlier detectors re-solved 61, merged into an earlier switch 0, theta1 mean 0.46 max 0.75
+    time per edit: total 0.83 s = detector 0.09 + value 0.70 + retrofit 0.01 + rest 0.03   (200 switches)   stored as bf16 exactly 200, kept in single precision 0
+edited 200 / 10000  mean |d| 44.3  at clamp 0.34  p(train) nan
+  step: 100 edits, neurons used 301, realised 0.924, positives fire [0.78, 1.00], |delta|/|h| 0.127, negatives mined 21.6 from history 16.7, earlier detectors re-solved 117, merged into an earlier switch 0, theta1 mean 0.46 max 0.90
+    time per edit: total 0.78 s = detector 0.09 + value 0.65 + retrofit 0.02 + rest 0.03   (300 switches)   stored as bf16 exactly 300, kept in single precision 0
+edited 300 / 10000  mean |d| 43.4  at clamp 0.24  p(train) nan
+  step: 100 edits, neurons used 401, realised 0.933, positives fire [1.00, 1.00], |delta|/|h| 0.135, negatives mined 20.5 from history 11.6, earlier detectors re-solved 165, merged into an earlier switch 0, theta1 mean 0.45 max 0.62
+    time per edit: total 1.04 s = detector 0.11 + value 0.85 + retrofit 0.05 + rest 0.03   (400 switches)   stored as bf16 exactly 400, kept in single precision 0
+edited 400 / 10000  mean |d| 43.7  at clamp 0.20  p(train) nan
+  step: 100 edits, neurons used 501, realised 0.953, positives fire [1.00, 1.00], |delta|/|h| 0.623, negatives mined 20.8 from history 13.9, earlier detectors re-solved 181, merged into an earlier switch 0, theta1 mean 0.46 max 0.80
+    time per edit: total 2.43 s = detector 0.23 + value 2.01 + retrofit 0.11 + rest 0.08   (500 switches)   stored as bf16 exactly 500, kept in single precision 0
+edited 500 / 10000  mean |d| 45.1  at clamp 0.23  p(train) nan
+  step: 100 edits, neurons used 601, realised 0.950, positives fire [1.00, 1.00], |delta|/|h| 0.392, negatives mined 15.8 from history 11.9, earlier detectors re-solved 233, merged into an earlier switch 0, theta1 mean 0.46 max 0.80
+    time per edit: total 0.81 s = detector 0.09 + value 0.63 + retrofit 0.07 + rest 0.03   (600 switches)   stored as bf16 exactly 600, kept in single precision 0
+edited 600 / 10000  mean |d| 44.2  at clamp 0.27  p(train) nan
+  step: 100 edits, neurons used 701, realised 0.952, positives fire [1.00, 1.00], |delta|/|h| 0.597, negatives mined 20.3 from history 16.9, earlier detectors re-solved 242, merged into an earlier switch 0, theta1 mean 0.45 max 0.59
+    time per edit: total 0.80 s = detector 0.09 + value 0.61 + retrofit 0.08 + rest 0.03   (700 switches)   stored as bf16 exactly 700, kept in single precision 0
+edited 700 / 10000  mean |d| 43.2  at clamp 0.17  p(train) nan
+  step: 100 edits, neurons used 801, realised 0.935, positives fire [1.00, 1.00], |delta|/|h| 0.616, negatives mined 16.0 from history 18.6, earlier detectors re-solved 293, merged into an earlier switch 0, theta1 mean 0.46 max 0.68
+    time per edit: total 2.46 s = detector 0.23 + value 1.94 + retrofit 0.22 + rest 0.08   (800 switches)   stored as bf16 exactly 800, kept in single precision 0
+edited 800 / 10000  mean |d| 43.1  at clamp 0.26  p(train) nan
+  step: 100 edits, neurons used 901, realised 0.930, positives fire [1.00, 1.00], |delta|/|h| 0.208, negatives mined 20.1 from history 21.5, earlier detectors re-solved 266, merged into an earlier switch 0, theta1 mean 0.45 max 0.54
+    time per edit: total 1.05 s = detector 0.11 + value 0.81 + retrofit 0.10 + rest 0.03   (900 switches)   stored as bf16 exactly 900, kept in single precision 0
+edited 900 / 10000  mean |d| 44.3  at clamp 0.26  p(train) nan
+  step: 100 edits, neurons used 1001, realised 0.932, positives fire [1.00, 1.00], |delta|/|h| 0.191, negatives mined 19.0 from history 17.7, earlier detectors re-solved 272, merged into an earlier switch 0, theta1 mean 0.46 max 0.70
+    time per edit: total 0.83 s = detector 0.09 + value 0.63 + retrofit 0.08 + rest 0.03   (1000 switches)   stored as bf16 exactly 1000, kept in single precision 0
+edited 1000 / 10000  mean |d| 42.2  at clamp 0.23  p(train) nan
+  step: 100 edits, neurons used 1101, realised 0.951, positives fire [1.00, 1.00], |delta|/|h| 0.599, negatives mined 21.9 from history 23.2, earlier detectors re-solved 279, merged into an earlier switch 0, theta1 mean 0.46 max 0.77
+    time per edit: total 1.98 s = detector 0.19 + value 1.56 + retrofit 0.16 + rest 0.07   (1100 switches)   stored as bf16 exactly 1100, kept in single precision 0
+edited 1100 / 10000  mean |d| 42.7  at clamp 0.18  p(train) nan
+  step: 100 edits, neurons used 1200, realised 0.950, positives fire [1.00, 1.00], |delta|/|h| 0.609, negatives mined 21.0 from history 24.2, earlier detectors re-solved 303, merged into an earlier switch 1, theta1 mean 0.46 max 0.61
+    time per edit: total 0.95 s = detector 0.10 + value 0.73 + retrofit 0.09 + rest 0.03   (1199 switches)   stored as bf16 exactly 1200, kept in single precision 0
+edited 1200 / 10000  mean |d| 42.9  at clamp 0.25  p(train) nan
+  step: 100 edits, neurons used 1300, realised 0.966, positives fire [0.85, 1.00], |delta|/|h| 0.160, negatives mined 21.9 from history 25.7, earlier detectors re-solved 403, merged into an earlier switch 0, theta1 mean 0.46 max 0.90
+    time per edit: total 0.87 s = detector 0.09 + value 0.65 + retrofit 0.10 + rest 0.03   (1299 switches)   stored as bf16 exactly 1300, kept in single precision 0
+edited 1300 / 10000  mean |d| 42.8  at clamp 0.17  p(train) nan
+  step: 100 edits, neurons used 1400, realised 0.922, positives fire [1.00, 1.00], |delta|/|h| 0.116, negatives mined 18.6 from history 21.8, earlier detectors re-solved 388, merged into an earlier switch 0, theta1 mean 0.45 max 0.68
+    time per edit: total 1.92 s = detector 0.19 + value 1.46 + retrofit 0.21 + rest 0.06   (1399 switches)   stored as bf16 exactly 1400, kept in single precision 0
+edited 1400 / 10000  mean |d| 42.2  at clamp 0.26  p(train) nan
+  step: 100 edits, neurons used 1499, realised 0.930, positives fire [1.00, 1.00], |delta|/|h| 0.118, negatives mined 23.6 from history 27.0, earlier detectors re-solved 406, merged into an earlier switch 1, theta1 mean 0.46 max 0.71
+    time per edit: total 0.85 s = detector 0.09 + value 0.63 + retrofit 0.10 + rest 0.03   (1498 switches)   stored as bf16 exactly 1500, kept in single precision 0
+edited 1500 / 10000  mean |d| 43.3  at clamp 0.22  p(train) nan
+  step: 100 edits, neurons used 1598, realised 0.941, positives fire [1.00, 1.00], |delta|/|h| 0.606, negatives mined 19.0 from history 22.9, earlier detectors re-solved 402, merged into an earlier switch 1, theta1 mean 0.46 max 0.68
+    time per edit: total 0.87 s = detector 0.09 + value 0.63 + retrofit 0.13 + rest 0.03   (1597 switches)   stored as bf16 exactly 1600, kept in single precision 0
+edited 1600 / 10000  mean |d| 42.8  at clamp 0.22  p(train) nan
+  step: 100 edits, neurons used 1697, realised 0.953, positives fire [1.00, 1.00], |delta|/|h| 0.601, negatives mined 19.1 from history 25.3, earlier detectors re-solved 424, merged into an earlier switch 1, theta1 mean 0.45 max 0.59
+    time per edit: total 0.87 s = detector 0.09 + value 0.64 + retrofit 0.12 + rest 0.03   (1696 switches)   stored as bf16 exactly 1700, kept in single precision 0
+edited 1700 / 10000  mean |d| 42.9  at clamp 0.24  p(train) nan
+  step: 100 edits, neurons used 1797, realised 0.931, positives fire [0.86, 1.00], |delta|/|h| 0.200, negatives mined 20.5 from history 26.6, earlier detectors re-solved 447, merged into an earlier switch 0, theta1 mean 0.46 max 0.90
+    time per edit: total 0.86 s = detector 0.09 + value 0.62 + retrofit 0.13 + rest 0.03   (1796 switches)   stored as bf16 exactly 1800, kept in single precision 0
+edited 1800 / 10000  mean |d| 43.4  at clamp 0.20  p(train) nan
+  step: 100 edits, neurons used 1894, realised 0.963, positives fire [1.00, 1.00], |delta|/|h| 0.180, negatives mined 21.7 from history 27.6, earlier detectors re-solved 591, merged into an earlier switch 3, theta1 mean 0.46 max 0.65
+    time per edit: total 1.33 s = detector 0.13 + value 0.92 + retrofit 0.24 + rest 0.04   (1893 switches)   stored as bf16 exactly 1900, kept in single precision 0
+edited 1900 / 10000  mean |d| 43.8  at clamp 0.18  p(train) nan
+  step: 100 edits, neurons used 1994, realised 0.929, positives fire [1.00, 1.00], |delta|/|h| 0.505, negatives mined 22.5 from history 31.2, earlier detectors re-solved 555, merged into an earlier switch 0, theta1 mean 0.45 max 0.57
+    time per edit: total 2.60 s = detector 0.24 + value 1.86 + retrofit 0.43 + rest 0.08   (1993 switches)   stored as bf16 exactly 2000, kept in single precision 0
+edited 2000 / 10000  mean |d| 42.4  at clamp 0.24  p(train) nan
+  step: 100 edits, neurons used 2094, realised 0.927, positives fire [0.82, 1.00], |delta|/|h| 0.123, negatives mined 20.1 from history 27.2, earlier detectors re-solved 566, merged into an earlier switch 0, theta1 mean 0.46 max 0.90
+    time per edit: total 2.61 s = detector 0.23 + value 1.85 + retrofit 0.46 + rest 0.07   (2093 switches)   stored as bf16 exactly 2100, kept in single precision 0
+edited 2100 / 10000  mean |d| 44.0  at clamp 0.20  p(train) nan
+  step: 100 edits, neurons used 2194, realised 0.949, positives fire [1.00, 1.00], |delta|/|h| 0.406, negatives mined 20.1 from history 27.8, earlier detectors re-solved 635, merged into an earlier switch 0, theta1 mean 0.46 max 0.80
+    time per edit: total 0.95 s = detector 0.10 + value 0.65 + retrofit 0.18 + rest 0.03   (2193 switches)   stored as bf16 exactly 2200, kept in single precision 0
+edited 2200 / 10000  mean |d| 45.0  at clamp 0.27  p(train) nan
+  step: 100 edits, neurons used 2294, realised 0.953, positives fire [1.00, 1.00], |delta|/|h| 0.599, negatives mined 25.1 from history 32.6, earlier detectors re-solved 600, merged into an earlier switch 0, theta1 mean 0.45 max 0.56
+    time per edit: total 0.92 s = detector 0.09 + value 0.61 + retrofit 0.19 + rest 0.03   (2293 switches)   stored as bf16 exactly 2300, kept in single precision 0
+edited 2300 / 10000  mean |d| 42.7  at clamp 0.14  p(train) nan
+  step: 100 edits, neurons used 2394, realised 0.948, positives fire [1.00, 1.00], |delta|/|h| 0.641, negatives mined 22.1 from history 29.6, earlier detectors re-solved 646, merged into an earlier switch 0, theta1 mean 0.46 max 0.66
+    time per edit: total 1.00 s = detector 0.09 + value 0.63 + retrofit 0.25 + rest 0.03   (2393 switches)   stored as bf16 exactly 2400, kept in single precision 0
+edited 2400 / 10000  mean |d| 42.8  at clamp 0.27  p(train) nan
+  step: 100 edits, neurons used 2494, realised 0.947, positives fire [1.00, 1.00], |delta|/|h| 0.188, negatives mined 19.4 from history 28.6, earlier detectors re-solved 629, merged into an earlier switch 0, theta1 mean 0.45 max 0.62
+    time per edit: total 0.97 s = detector 0.09 + value 0.62 + retrofit 0.23 + rest 0.03   (2493 switches)   stored as bf16 exactly 2500, kept in single precision 0
+edited 2500 / 10000  mean |d| 42.3  at clamp 0.22  p(train) nan
+  step: 100 edits, neurons used 2594, realised 0.944, positives fire [1.00, 1.00], |delta|/|h| 0.601, negatives mined 19.8 from history 27.5, earlier detectors re-solved 687, merged into an earlier switch 0, theta1 mean 0.46 max 0.69
+    time per edit: total 0.98 s = detector 0.09 + value 0.63 + retrofit 0.23 + rest 0.03   (2593 switches)   stored as bf16 exactly 2600, kept in single precision 0
+edited 2600 / 10000  mean |d| 43.3  at clamp 0.23  p(train) nan
+  step: 100 edits, neurons used 2694, realised 0.924, positives fire [1.00, 1.00], |delta|/|h| 0.212, negatives mined 20.2 from history 30.8, earlier detectors re-solved 734, merged into an earlier switch 0, theta1 mean 0.46 max 0.63
+    time per edit: total 1.00 s = detector 0.09 + value 0.62 + retrofit 0.26 + rest 0.03   (2693 switches)   stored as bf16 exactly 2700, kept in single precision 0
+edited 2700 / 10000  mean |d| 42.5  at clamp 0.21  p(train) nan
+  step: 100 edits, neurons used 2794, realised 0.941, positives fire [1.00, 1.00], |delta|/|h| 0.608, negatives mined 21.1 from history 29.4, earlier detectors re-solved 747, merged into an earlier switch 0, theta1 mean 0.46 max 0.69
+    time per edit: total 1.01 s = detector 0.09 + value 0.63 + retrofit 0.26 + rest 0.03   (2793 switches)   stored as bf16 exactly 2800, kept in single precision 0
+edited 2800 / 10000  mean |d| 42.8  at clamp 0.20  p(train) nan
+  step: 100 edits, neurons used 2892, realised 0.938, positives fire [1.00, 1.00], |delta|/|h| 0.590, negatives mined 21.3 from history 29.1, earlier detectors re-solved 721, merged into an earlier switch 2, theta1 mean 0.46 max 0.75
+    time per edit: total 0.97 s = detector 0.09 + value 0.59 + retrofit 0.26 + rest 0.03   (2891 switches)   stored as bf16 exactly 2900, kept in single precision 0
+edited 2900 / 10000  mean |d| 40.9  at clamp 0.18  p(train) nan
+  step: 100 edits, neurons used 2988, realised 0.931, positives fire [1.00, 1.00], |delta|/|h| 0.192, negatives mined 20.7 from history 34.8, earlier detectors re-solved 706, merged into an earlier switch 4, theta1 mean 0.46 max 0.65
+    time per edit: total 0.94 s = detector 0.09 + value 0.58 + retrofit 0.24 + rest 0.03   (2987 switches)   stored as bf16 exactly 3000, kept in single precision 0
+edited 3000 / 10000  mean |d| 41.7  at clamp 0.14  p(train) nan
+  step: 100 edits, neurons used 3085, realised 0.959, positives fire [0.84, 1.00], |delta|/|h| 0.186, negatives mined 22.9 from history 32.3, earlier detectors re-solved 749, merged into an earlier switch 3, theta1 mean 0.46 max 0.90
+    time per edit: total 1.06 s = detector 0.10 + value 0.68 + retrofit 0.25 + rest 0.03   (3084 switches)   stored as bf16 exactly 3100, kept in single precision 0
+edited 3100 / 10000  mean |d| 45.1  at clamp 0.26  p(train) nan
+  step: 100 edits, neurons used 3185, realised 0.961, positives fire [1.00, 1.00], |delta|/|h| 0.329, negatives mined 19.5 from history 31.1, earlier detectors re-solved 795, merged into an earlier switch 0, theta1 mean 0.46 max 0.67
+    time per edit: total 1.02 s = detector 0.10 + value 0.65 + retrofit 0.25 + rest 0.03   (3184 switches)   stored as bf16 exactly 3200, kept in single precision 0
+edited 3200 / 10000  mean |d| 46.0  at clamp 0.27  p(train) nan
+  step: 100 edits, neurons used 3284, realised 0.941, positives fire [1.00, 1.00], |delta|/|h| 0.568, negatives mined 22.4 from history 33.4, earlier detectors re-solved 830, merged into an earlier switch 1, theta1 mean 0.45 max 0.68
+    time per edit: total 1.06 s = detector 0.09 + value 0.67 + retrofit 0.27 + rest 0.03   (3283 switches)   stored as bf16 exactly 3300, kept in single precision 0
+edited 3300 / 10000  mean |d| 45.4  at clamp 0.25  p(train) nan
+  step: 100 edits, neurons used 3384, realised 0.948, positives fire [1.00, 1.00], |delta|/|h| 0.187, negatives mined 19.4 from history 28.4, earlier detectors re-solved 846, merged into an earlier switch 0, theta1 mean 0.46 max 0.67
+    time per edit: total 1.06 s = detector 0.10 + value 0.65 + retrofit 0.29 + rest 0.03   (3383 switches)   stored as bf16 exactly 3400, kept in single precision 0
+edited 3400 / 10000  mean |d| 43.3  at clamp 0.25  p(train) nan
+  step: 100 edits, neurons used 3484, realised 0.937, positives fire [1.00, 1.00], |delta|/|h| 0.604, negatives mined 24.1 from history 34.9, earlier detectors re-solved 812, merged into an earlier switch 0, theta1 mean 0.46 max 0.80
+    time per edit: total 1.05 s = detector 0.09 + value 0.64 + retrofit 0.29 + rest 0.03   (3483 switches)   stored as bf16 exactly 3500, kept in single precision 0
+edited 3500 / 10000  mean |d| 42.6  at clamp 0.29  p(train) nan
+  step: 100 edits, neurons used 3582, realised 0.923, positives fire [1.00, 1.00], |delta|/|h| 0.198, negatives mined 22.6 from history 34.3, earlier detectors re-solved 859, merged into an earlier switch 2, theta1 mean 0.46 max 0.86
+    time per edit: total 1.05 s = detector 0.09 + value 0.62 + retrofit 0.30 + rest 0.03   (3581 switches)   stored as bf16 exactly 3600, kept in single precision 0
+edited 3600 / 10000  mean |d| 42.4  at clamp 0.22  p(train) nan
+  step: 100 edits, neurons used 3681, realised 0.944, positives fire [1.00, 1.00], |delta|/|h| 0.616, negatives mined 22.9 from history 35.5, earlier detectors re-solved 978, merged into an earlier switch 1, theta1 mean 0.46 max 0.58
+    time per edit: total 1.09 s = detector 0.10 + value 0.63 + retrofit 0.34 + rest 0.03   (3680 switches)   stored as bf16 exactly 3700, kept in single precision 0
+edited 3700 / 10000  mean |d| 43.1  at clamp 0.25  p(train) nan
+  step: 100 edits, neurons used 3780, realised 0.925, positives fire [1.00, 1.00], |delta|/|h| 0.199, negatives mined 19.7 from history 34.7, earlier detectors re-solved 1001, merged into an earlier switch 1, theta1 mean 0.46 max 0.64
+    time per edit: total 1.08 s = detector 0.09 + value 0.61 + retrofit 0.35 + rest 0.03   (3779 switches)   stored as bf16 exactly 3800, kept in single precision 0
+edited 3800 / 10000  mean |d| 42.5  at clamp 0.16  p(train) nan
+  step: 100 edits, neurons used 3880, realised 0.940, positives fire [1.00, 1.00], |delta|/|h| 0.211, negatives mined 21.3 from history 35.0, earlier detectors re-solved 999, merged into an earlier switch 0, theta1 mean 0.45 max 0.75
+    time per edit: total 1.12 s = detector 0.10 + value 0.62 + retrofit 0.38 + rest 0.03   (3879 switches)   stored as bf16 exactly 3900, kept in single precision 0
+edited 3900 / 10000  mean |d| 42.9  at clamp 0.23  p(train) nan
+  step: 100 edits, neurons used 3978, realised 0.942, positives fire [1.00, 1.00], |delta|/|h| 0.621, negatives mined 16.4 from history 31.9, earlier detectors re-solved 1001, merged into an earlier switch 2, theta1 mean 0.46 max 0.74
+    time per edit: total 1.08 s = detector 0.09 + value 0.63 + retrofit 0.33 + rest 0.03   (3977 switches)   stored as bf16 exactly 4000, kept in single precision 0
+edited 4000 / 10000  mean |d| 43.3  at clamp 0.19  p(train) nan
+  step: 100 edits, neurons used 4076, realised 0.940, positives fire [1.00, 1.00], |delta|/|h| 0.611, negatives mined 16.1 from history 31.4, earlier detectors re-solved 933, merged into an earlier switch 2, theta1 mean 0.46 max 0.76
+    time per edit: total 1.08 s = detector 0.09 + value 0.62 + retrofit 0.34 + rest 0.03   (4075 switches)   stored as bf16 exactly 4100, kept in single precision 0
+edited 4100 / 10000  mean |d| 42.5  at clamp 0.14  p(train) nan
+  step: 100 edits, neurons used 4174, realised 0.946, positives fire [1.00, 1.00], |delta|/|h| 0.596, negatives mined 23.7 from history 35.0, earlier detectors re-solved 886, merged into an earlier switch 2, theta1 mean 0.45 max 0.51
+    time per edit: total 1.07 s = detector 0.10 + value 0.61 + retrofit 0.34 + rest 0.03   (4173 switches)   stored as bf16 exactly 4200, kept in single precision 0
+edited 4200 / 10000  mean |d| 42.2  at clamp 0.19  p(train) nan
+  step: 100 edits, neurons used 4274, realised 0.939, positives fire [1.00, 1.00], |delta|/|h| 0.590, negatives mined 16.4 from history 32.8, earlier detectors re-solved 888, merged into an earlier switch 0, theta1 mean 0.46 max 0.80
+    time per edit: total 1.07 s = detector 0.10 + value 0.60 + retrofit 0.34 + rest 0.03   (4273 switches)   stored as bf16 exactly 4300, kept in single precision 0
+edited 4300 / 10000  mean |d| 41.2  at clamp 0.16  p(train) nan
+  step: 100 edits, neurons used 4373, realised 0.955, positives fire [1.00, 1.00], |delta|/|h| 0.611, negatives mined 16.2 from history 29.8, earlier detectors re-solved 979, merged into an earlier switch 1, theta1 mean 0.45 max 0.63
+    time per edit: total 1.15 s = detector 0.10 + value 0.64 + retrofit 0.38 + rest 0.03   (4372 switches)   stored as bf16 exactly 4400, kept in single precision 0
+edited 4400 / 10000  mean |d| 43.8  at clamp 0.24  p(train) nan
+  step: 100 edits, neurons used 4470, realised 0.936, positives fire [1.00, 1.00], |delta|/|h| 0.199, negatives mined 21.0 from history 34.9, earlier detectors re-solved 967, merged into an earlier switch 3, theta1 mean 0.45 max 0.57
+    time per edit: total 1.11 s = detector 0.10 + value 0.64 + retrofit 0.34 + rest 0.03   (4469 switches)   stored as bf16 exactly 4500, kept in single precision 0
+edited 4500 / 10000  mean |d| 43.5  at clamp 0.20  p(train) nan
+  step: 100 edits, neurons used 4569, realised 0.939, positives fire [1.00, 1.00], |delta|/|h| 0.586, negatives mined 16.6 from history 29.7, earlier detectors re-solved 1024, merged into an earlier switch 1, theta1 mean 0.46 max 0.62
+    time per edit: total 1.10 s = detector 0.10 + value 0.61 + retrofit 0.37 + rest 0.03   (4568 switches)   stored as bf16 exactly 4600, kept in single precision 0
+edited 4600 / 10000  mean |d| 42.3  at clamp 0.20  p(train) nan
+  step: 100 edits, neurons used 4669, realised 0.941, positives fire [1.00, 1.00], |delta|/|h| 0.569, negatives mined 20.8 from history 35.0, earlier detectors re-solved 985, merged into an earlier switch 0, theta1 mean 0.45 max 0.54
+    time per edit: total 1.07 s = detector 0.10 + value 0.60 + retrofit 0.35 + rest 0.03   (4668 switches)   stored as bf16 exactly 4700, kept in single precision 0
+edited 4700 / 10000  mean |d| 40.7  at clamp 0.18  p(train) nan
+  step: 100 edits, neurons used 4769, realised 0.941, positives fire [1.00, 1.00], |delta|/|h| 0.196, negatives mined 23.0 from history 37.7, earlier detectors re-solved 977, merged into an earlier switch 0, theta1 mean 0.46 max 0.70
+    time per edit: total 1.12 s = detector 0.10 + value 0.60 + retrofit 0.39 + rest 0.03   (4768 switches)   stored as bf16 exactly 4800, kept in single precision 0
+edited 4800 / 10000  mean |d| 41.8  at clamp 0.17  p(train) nan
+  step: 100 edits, neurons used 4869, realised 0.954, positives fire [1.00, 1.00], |delta|/|h| 0.622, negatives mined 20.9 from history 35.0, earlier detectors re-solved 996, merged into an earlier switch 0, theta1 mean 0.46 max 0.71
+    time per edit: total 1.17 s = detector 0.10 + value 0.66 + retrofit 0.39 + rest 0.03   (4868 switches)   stored as bf16 exactly 4900, kept in single precision 0
+edited 4900 / 10000  mean |d| 43.1  at clamp 0.29  p(train) nan
+  step: 100 edits, neurons used 4966, realised 0.946, positives fire [1.00, 1.00], |delta|/|h| 0.594, negatives mined 23.3 from history 37.3, earlier detectors re-solved 1003, merged into an earlier switch 3, theta1 mean 0.46 max 0.66
+    time per edit: total 1.17 s = detector 0.10 + value 0.66 + retrofit 0.38 + rest 0.03   (4965 switches)   stored as bf16 exactly 5000, kept in single precision 0
+edited 5000 / 10000  mean |d| 41.8  at clamp 0.19  p(train) nan
+  step: 100 edits, neurons used 5064, realised 0.934, positives fire [1.00, 1.00], |delta|/|h| 0.595, negatives mined 24.2 from history 39.3, earlier detectors re-solved 1054, merged into an earlier switch 2, theta1 mean 0.46 max 0.73
+    time per edit: total 1.19 s = detector 0.10 + value 0.66 + retrofit 0.40 + rest 0.03   (5063 switches)   stored as bf16 exactly 5100, kept in single precision 0
+edited 5100 / 10000  mean |d| 42.1  at clamp 0.19  p(train) nan
+  step: 100 edits, neurons used 5163, realised 0.938, positives fire [1.00, 1.00], |delta|/|h| 0.589, negatives mined 22.0 from history 36.1, earlier detectors re-solved 1035, merged into an earlier switch 1, theta1 mean 0.46 max 0.73
+    time per edit: total 1.21 s = detector 0.11 + value 0.68 + retrofit 0.39 + rest 0.03   (5162 switches)   stored as bf16 exactly 5200, kept in single precision 0
+edited 5200 / 10000  mean |d| 42.0  at clamp 0.15  p(train) nan
+  step: 100 edits, neurons used 5261, realised 0.941, positives fire [1.00, 1.00], |delta|/|h| 0.604, negatives mined 19.7 from history 35.6, earlier detectors re-solved 1092, merged into an earlier switch 2, theta1 mean 0.46 max 0.59
+    time per edit: total 1.20 s = detector 0.10 + value 0.65 + retrofit 0.41 + rest 0.03   (5260 switches)   stored as bf16 exactly 5300, kept in single precision 0
+edited 5300 / 10000  mean |d| 41.9  at clamp 0.18  p(train) nan
+  step: 100 edits, neurons used 5357, realised 0.941, positives fire [1.00, 1.00], |delta|/|h| 0.600, negatives mined 20.6 from history 38.1, earlier detectors re-solved 1086, merged into an earlier switch 4, theta1 mean 0.46 max 0.73
+    time per edit: total 1.23 s = detector 0.11 + value 0.68 + retrofit 0.42 + rest 0.03   (5356 switches)   stored as bf16 exactly 5400, kept in single precision 0
+edited 5400 / 10000  mean |d| 42.0  at clamp 0.17  p(train) nan
+  step: 100 edits, neurons used 5457, realised 0.927, positives fire [1.00, 1.00], |delta|/|h| 0.197, negatives mined 22.0 from history 36.9, earlier detectors re-solved 1149, merged into an earlier switch 0, theta1 mean 0.45 max 0.69
+    time per edit: total 1.43 s = detector 0.12 + value 0.77 + retrofit 0.51 + rest 0.03   (5456 switches)   stored as bf16 exactly 5500, kept in single precision 0
+edited 5500 / 10000  mean |d| 42.1  at clamp 0.18  p(train) nan
+  step: 100 edits, neurons used 5553, realised 0.932, positives fire [1.00, 1.00], |delta|/|h| 0.609, negatives mined 18.9 from history 34.3, earlier detectors re-solved 1202, merged into an earlier switch 4, theta1 mean 0.45 max 0.65
+    time per edit: total 1.27 s = detector 0.10 + value 0.70 + retrofit 0.43 + rest 0.03   (5552 switches)   stored as bf16 exactly 5600, kept in single precision 0
+edited 5600 / 10000  mean |d| 42.9  at clamp 0.18  p(train) nan
+  step: 100 edits, neurons used 5653, realised 0.940, positives fire [1.00, 1.00], |delta|/|h| 0.599, negatives mined 26.0 from history 40.5, earlier detectors re-solved 1120, merged into an earlier switch 0, theta1 mean 0.45 max 0.59
+    time per edit: total 1.19 s = detector 0.10 + value 0.64 + retrofit 0.42 + rest 0.03   (5652 switches)   stored as bf16 exactly 5700, kept in single precision 0
+edited 5700 / 10000  mean |d| 41.4  at clamp 0.16  p(train) nan
+  step: 100 edits, neurons used 5749, realised 0.937, positives fire [1.00, 1.00], |delta|/|h| 0.616, negatives mined 22.7 from history 35.9, earlier detectors re-solved 1146, merged into an earlier switch 4, theta1 mean 0.46 max 0.62
+    time per edit: total 1.32 s = detector 0.10 + value 0.72 + retrofit 0.46 + rest 0.03   (5748 switches)   stored as bf16 exactly 5800, kept in single precision 0
+edited 5800 / 10000  mean |d| 43.1  at clamp 0.27  p(train) nan
+  step: 100 edits, neurons used 5846, realised 0.936, positives fire [0.99, 1.00], |delta|/|h| 0.612, negatives mined 20.3 from history 35.3, earlier detectors re-solved 1111, merged into an earlier switch 3, theta1 mean 0.46 max 0.90
+    time per edit: total 1.23 s = detector 0.10 + value 0.67 + retrofit 0.43 + rest 0.03   (5845 switches)   stored as bf16 exactly 5900, kept in single precision 0
+edited 5900 / 10000  mean |d| 43.4  at clamp 0.20  p(train) nan
+  step: 100 edits, neurons used 5943, realised 0.932, positives fire [1.00, 1.00], |delta|/|h| 0.199, negatives mined 20.8 from history 36.9, earlier detectors re-solved 1185, merged into an earlier switch 3, theta1 mean 0.46 max 0.61
+    time per edit: total 1.23 s = detector 0.10 + value 0.66 + retrofit 0.44 + rest 0.03   (5942 switches)   stored as bf16 exactly 6000, kept in single precision 0
+edited 6000 / 10000  mean |d| 42.7  at clamp 0.27  p(train) nan
+  step: 100 edits, neurons used 6039, realised 0.941, positives fire [1.00, 1.00], |delta|/|h| 0.608, negatives mined 18.8 from history 36.6, earlier detectors re-solved 1070, merged into an earlier switch 4, theta1 mean 0.45 max 0.60
+    time per edit: total 1.20 s = detector 0.10 + value 0.65 + retrofit 0.43 + rest 0.03   (6038 switches)   stored as bf16 exactly 6100, kept in single precision 0
+edited 6100 / 10000  mean |d| 41.7  at clamp 0.19  p(train) nan
+  step: 100 edits, neurons used 6137, realised 0.942, positives fire [0.97, 1.00], |delta|/|h| 0.388, negatives mined 19.5 from history 36.7, earlier detectors re-solved 1297, merged into an earlier switch 2, theta1 mean 0.46 max 0.81
+    time per edit: total 1.28 s = detector 0.10 + value 0.64 + retrofit 0.51 + rest 0.03   (6136 switches)   stored as bf16 exactly 6200, kept in single precision 0
+edited 6200 / 10000  mean |d| 42.6  at clamp 0.16  p(train) nan
+  step: 100 edits, neurons used 6235, realised 0.943, positives fire [1.00, 1.00], |delta|/|h| 0.615, negatives mined 22.9 from history 39.4, earlier detectors re-solved 1244, merged into an earlier switch 2, theta1 mean 0.46 max 0.60
+    time per edit: total 1.25 s = detector 0.10 + value 0.63 + retrofit 0.49 + rest 0.03   (6234 switches)   stored as bf16 exactly 6300, kept in single precision 0
+edited 6300 / 10000  mean |d| 41.6  at clamp 0.28  p(train) nan
+  step: 100 edits, neurons used 6334, realised 0.948, positives fire [1.00, 1.00], |delta|/|h| 0.596, negatives mined 18.7 from history 35.6, earlier detectors re-solved 1330, merged into an earlier switch 1, theta1 mean 0.45 max 0.57
+    time per edit: total 1.37 s = detector 0.10 + value 0.65 + retrofit 0.59 + rest 0.03   (6333 switches)   stored as bf16 exactly 6400, kept in single precision 0
+edited 6400 / 10000  mean |d| 42.4  at clamp 0.19  p(train) nan
+  step: 100 edits, neurons used 6432, realised 0.928, positives fire [1.00, 1.00], |delta|/|h| 0.198, negatives mined 22.2 from history 37.9, earlier detectors re-solved 1264, merged into an earlier switch 2, theta1 mean 0.45 max 0.55
+    time per edit: total 1.32 s = detector 0.10 + value 0.64 + retrofit 0.55 + rest 0.03   (6431 switches)   stored as bf16 exactly 6500, kept in single precision 0
+edited 6500 / 10000  mean |d| 41.8  at clamp 0.20  p(train) nan
+  step: 100 edits, neurons used 6531, realised 0.943, positives fire [1.00, 1.00], |delta|/|h| 0.622, negatives mined 23.1 from history 39.9, earlier detectors re-solved 1323, merged into an earlier switch 1, theta1 mean 0.45 max 0.55
+    time per edit: total 1.35 s = detector 0.10 + value 0.66 + retrofit 0.56 + rest 0.03   (6530 switches)   stored as bf16 exactly 6600, kept in single precision 0
+edited 6600 / 10000  mean |d| 43.2  at clamp 0.21  p(train) nan
+  step: 100 edits, neurons used 6630, realised 0.942, positives fire [1.00, 1.00], |delta|/|h| 0.589, negatives mined 22.8 from history 39.5, earlier detectors re-solved 1530, merged into an earlier switch 1, theta1 mean 0.46 max 0.80
+    time per edit: total 1.41 s = detector 0.10 + value 0.63 + retrofit 0.65 + rest 0.03   (6629 switches)   stored as bf16 exactly 6700, kept in single precision 0
+edited 6700 / 10000  mean |d| 41.7  at clamp 0.18  p(train) nan
+  step: 100 edits, neurons used 6729, realised 0.943, positives fire [1.00, 1.00], |delta|/|h| 0.579, negatives mined 19.2 from history 35.7, earlier detectors re-solved 1404, merged into an earlier switch 1, theta1 mean 0.46 max 0.73
+    time per edit: total 1.32 s = detector 0.10 + value 0.58 + retrofit 0.62 + rest 0.03   (6728 switches)   stored as bf16 exactly 6800, kept in single precision 0
+edited 6800 / 10000  mean |d| 41.1  at clamp 0.15  p(train) nan
+  step: 100 edits, neurons used 6827, realised 0.952, positives fire [1.00, 1.00], |delta|/|h| 0.591, negatives mined 24.2 from history 41.8, earlier detectors re-solved 1229, merged into an earlier switch 2, theta1 mean 0.46 max 0.58
+    time per edit: total 1.25 s = detector 0.10 + value 0.60 + retrofit 0.52 + rest 0.03   (6826 switches)   stored as bf16 exactly 6900, kept in single precision 0
+edited 6900 / 10000  mean |d| 41.2  at clamp 0.18  p(train) nan
+  step: 100 edits, neurons used 6926, realised 0.933, positives fire [1.00, 1.00], |delta|/|h| 0.592, negatives mined 21.6 from history 40.1, earlier detectors re-solved 1316, merged into an earlier switch 1, theta1 mean 0.46 max 0.61
+    time per edit: total 1.31 s = detector 0.10 + value 0.61 + retrofit 0.57 + rest 0.03   (6925 switches)   stored as bf16 exactly 7000, kept in single precision 0
+edited 7000 / 10000  mean |d| 42.2  at clamp 0.14  p(train) nan
+  step: 100 edits, neurons used 7024, realised 0.924, positives fire [1.00, 1.00], |delta|/|h| 0.190, negatives mined 21.0 from history 36.7, earlier detectors re-solved 1334, merged into an earlier switch 2, theta1 mean 0.46 max 0.79
+    time per edit: total 1.27 s = detector 0.10 + value 0.59 + retrofit 0.55 + rest 0.03   (7023 switches)   stored as bf16 exactly 7100, kept in single precision 0
+edited 7100 / 10000  mean |d| 40.1  at clamp 0.17  p(train) nan
+  step: 100 edits, neurons used 7121, realised 0.931, positives fire [0.84, 1.00], |delta|/|h| 0.196, negatives mined 21.3 from history 36.9, earlier detectors re-solved 1361, merged into an earlier switch 3, theta1 mean 0.46 max 0.90
+    time per edit: total 1.34 s = detector 0.10 + value 0.69 + retrofit 0.53 + rest 0.03   (7120 switches)   stored as bf16 exactly 7200, kept in single precision 0
+edited 7200 / 10000  mean |d| 44.4  at clamp 0.25  p(train) nan
+  step: 100 edits, neurons used 7220, realised 0.961, positives fire [1.00, 1.00], |delta|/|h| 0.452, negatives mined 23.6 from history 39.2, earlier detectors re-solved 1436, merged into an earlier switch 1, theta1 mean 0.45 max 0.63
+    time per edit: total 1.35 s = detector 0.10 + value 0.63 + retrofit 0.59 + rest 0.03   (7219 switches)   stored as bf16 exactly 7300, kept in single precision 0
+edited 7300 / 10000  mean |d| 43.8  at clamp 0.18  p(train) nan
+  step: 100 edits, neurons used 7316, realised 0.951, positives fire [1.00, 1.00], |delta|/|h| 0.609, negatives mined 21.5 from history 38.0, earlier detectors re-solved 1331, merged into an earlier switch 4, theta1 mean 0.45 max 0.53
+    time per edit: total 1.31 s = detector 0.10 + value 0.61 + retrofit 0.57 + rest 0.03   (7315 switches)   stored as bf16 exactly 7400, kept in single precision 0
+edited 7400 / 10000  mean |d| 42.5  at clamp 0.13  p(train) nan
+  step: 100 edits, neurons used 7410, realised 0.937, positives fire [1.00, 1.00], |delta|/|h| 0.616, negatives mined 19.3 from history 36.6, earlier detectors re-solved 1208, merged into an earlier switch 6, theta1 mean 0.46 max 0.67
+    time per edit: total 1.29 s = detector 0.10 + value 0.65 + retrofit 0.51 + rest 0.03   (7409 switches)   stored as bf16 exactly 7500, kept in single precision 0
+edited 7500 / 10000  mean |d| 42.9  at clamp 0.18  p(train) nan
+  step: 100 edits, neurons used 7508, realised 0.943, positives fire [1.00, 1.00], |delta|/|h| 0.613, negatives mined 19.6 from history 37.1, earlier detectors re-solved 1335, merged into an earlier switch 2, theta1 mean 0.45 max 0.54
+    time per edit: total 1.36 s = detector 0.10 + value 0.64 + retrofit 0.60 + rest 0.03   (7507 switches)   stored as bf16 exactly 7600, kept in single precision 0
+edited 7600 / 10000  mean |d| 41.9  at clamp 0.26  p(train) nan
+  step: 100 edits, neurons used 7606, realised 0.939, positives fire [1.00, 1.00], |delta|/|h| 0.619, negatives mined 20.2 from history 40.5, earlier detectors re-solved 1405, merged into an earlier switch 2, theta1 mean 0.46 max 0.60
+    time per edit: total 1.39 s = detector 0.10 + value 0.64 + retrofit 0.62 + rest 0.03   (7605 switches)   stored as bf16 exactly 7700, kept in single precision 0
+edited 7700 / 10000  mean |d| 42.5  at clamp 0.28  p(train) nan
+  step: 100 edits, neurons used 7703, realised 0.945, positives fire [1.00, 1.00], |delta|/|h| 0.606, negatives mined 26.0 from history 43.6, earlier detectors re-solved 1405, merged into an earlier switch 3, theta1 mean 0.46 max 0.90
+    time per edit: total 1.36 s = detector 0.10 + value 0.63 + retrofit 0.60 + rest 0.03   (7702 switches)   stored as bf16 exactly 7800, kept in single precision 0
+edited 7800 / 10000  mean |d| 42.8  at clamp 0.13  p(train) nan
+  step: 100 edits, neurons used 7799, realised 0.939, positives fire [1.00, 1.00], |delta|/|h| 0.599, negatives mined 19.5 from history 38.4, earlier detectors re-solved 1567, merged into an earlier switch 4, theta1 mean 0.46 max 0.63
+    time per edit: total 1.40 s = detector 0.10 + value 0.62 + retrofit 0.65 + rest 0.03   (7798 switches)   stored as bf16 exactly 7900, kept in single precision 0
+edited 7900 / 10000  mean |d| 41.9  at clamp 0.18  p(train) nan
+  step: 100 edits, neurons used 7895, realised 0.941, positives fire [1.00, 1.00], |delta|/|h| 0.598, negatives mined 18.6 from history 37.2, earlier detectors re-solved 1549, merged into an earlier switch 4, theta1 mean 0.45 max 0.66
+    time per edit: total 1.44 s = detector 0.10 + value 0.62 + retrofit 0.69 + rest 0.03   (7894 switches)   stored as bf16 exactly 8000, kept in single precision 0
+edited 8000 / 10000  mean |d| 41.5  at clamp 0.14  p(train) nan
+  step: 100 edits, neurons used 7993, realised 0.950, positives fire [1.00, 1.00], |delta|/|h| 0.598, negatives mined 19.1 from history 37.3, earlier detectors re-solved 1577, merged into an earlier switch 2, theta1 mean 0.45 max 0.52
+    time per edit: total 1.51 s = detector 0.10 + value 0.63 + retrofit 0.75 + rest 0.03   (7992 switches)   stored as bf16 exactly 8100, kept in single precision 0
+edited 8100 / 10000  mean |d| 41.9  at clamp 0.22  p(train) nan
+  step: 100 edits, neurons used 8092, realised 0.939, positives fire [1.00, 1.00], |delta|/|h| 0.609, negatives mined 20.9 from history 39.6, earlier detectors re-solved 1579, merged into an earlier switch 1, theta1 mean 0.45 max 0.52
+    time per edit: total 1.53 s = detector 0.10 + value 0.63 + retrofit 0.78 + rest 0.03   (8091 switches)   stored as bf16 exactly 8200, kept in single precision 0
+edited 8200 / 10000  mean |d| 42.5  at clamp 0.19  p(train) nan
+  step: 100 edits, neurons used 8188, realised 0.943, positives fire [1.00, 1.00], |delta|/|h| 0.597, negatives mined 20.0 from history 38.1, earlier detectors re-solved 1600, merged into an earlier switch 4, theta1 mean 0.46 max 0.67
+    time per edit: total 1.51 s = detector 0.11 + value 0.63 + retrofit 0.74 + rest 0.03   (8187 switches)   stored as bf16 exactly 8300, kept in single precision 0
+edited 8300 / 10000  mean |d| 42.4  at clamp 0.18  p(train) nan
+  step: 100 edits, neurons used 8285, realised 0.905, positives fire [0.85, 1.00], |delta|/|h| 0.122, negatives mined 23.4 from history 42.8, earlier detectors re-solved 1496, merged into an earlier switch 3, theta1 mean 0.46 max 0.90
+    time per edit: total 1.44 s = detector 0.10 + value 0.62 + retrofit 0.70 + rest 0.03   (8284 switches)   stored as bf16 exactly 8400, kept in single precision 0
+edited 8400 / 10000  mean |d| 42.1  at clamp 0.19  p(train) nan
+  step: 100 edits, neurons used 8383, realised 0.932, positives fire [1.00, 1.00], |delta|/|h| 0.610, negatives mined 17.7 from history 37.0, earlier detectors re-solved 1703, merged into an earlier switch 2, theta1 mean 0.46 max 0.74
+    time per edit: total 1.57 s = detector 0.10 + value 0.62 + retrofit 0.82 + rest 0.03   (8382 switches)   stored as bf16 exactly 8500, kept in single precision 0
+edited 8500 / 10000  mean |d| 42.1  at clamp 0.21  p(train) nan
+  step: 100 edits, neurons used 8481, realised 0.946, positives fire [1.00, 1.00], |delta|/|h| 0.596, negatives mined 20.8 from history 41.8, earlier detectors re-solved 1671, merged into an earlier switch 2, theta1 mean 0.45 max 0.59
+    time per edit: total 1.53 s = detector 0.10 + value 0.66 + retrofit 0.74 + rest 0.03   (8480 switches)   stored as bf16 exactly 8600, kept in single precision 0
+edited 8600 / 10000  mean |d| 42.8  at clamp 0.20  p(train) nan
+  step: 100 edits, neurons used 8575, realised 0.920, positives fire [0.81, 1.00], |delta|/|h| 0.116, negatives mined 20.2 from history 41.5, earlier detectors re-solved 1777, merged into an earlier switch 6, theta1 mean 0.46 max 0.90
+    time per edit: total 1.67 s = detector 0.10 + value 0.67 + retrofit 0.87 + rest 0.03   (8574 switches)   stored as bf16 exactly 8700, kept in single precision 0
+edited 8700 / 10000  mean |d| 43.9  at clamp 0.20  p(train) nan
+  step: 100 edits, neurons used 8669, realised 0.871, positives fire [1.00, 1.00], |delta|/|h| 0.107, negatives mined 23.2 from history 42.1, earlier detectors re-solved 1673, merged into an earlier switch 6, theta1 mean 0.46 max 0.58
+    time per edit: total 1.65 s = detector 0.10 + value 0.68 + retrofit 0.84 + rest 0.03   (8668 switches)   stored as bf16 exactly 8800, kept in single precision 0
+edited 8800 / 10000  mean |d| 44.2  at clamp 0.27  p(train) nan
+  step: 100 edits, neurons used 8764, realised 0.933, positives fire [1.00, 1.00], |delta|/|h| 0.495, negatives mined 20.1 from history 40.3, earlier detectors re-solved 1604, merged into an earlier switch 5, theta1 mean 0.45 max 0.67
+    time per edit: total 1.60 s = detector 0.10 + value 0.64 + retrofit 0.83 + rest 0.03   (8763 switches)   stored as bf16 exactly 8900, kept in single precision 0
+edited 8900 / 10000  mean |d| 43.2  at clamp 0.25  p(train) nan
+  step: 100 edits, neurons used 8862, realised 0.950, positives fire [1.00, 1.00], |delta|/|h| 0.599, negatives mined 23.1 from history 43.5, earlier detectors re-solved 1631, merged into an earlier switch 2, theta1 mean 0.45 max 0.62
+    time per edit: total 1.62 s = detector 0.10 + value 0.64 + retrofit 0.85 + rest 0.03   (8861 switches)   stored as bf16 exactly 9000, kept in single precision 0
+edited 9000 / 10000  mean |d| 43.1  at clamp 0.17  p(train) nan
+  step: 100 edits, neurons used 8959, realised 0.940, positives fire [1.00, 1.00], |delta|/|h| 0.594, negatives mined 24.3 from history 41.8, earlier detectors re-solved 1707, merged into an earlier switch 3, theta1 mean 0.46 max 0.59
+    time per edit: total 1.60 s = detector 0.10 + value 0.62 + retrofit 0.84 + rest 0.03   (8958 switches)   stored as bf16 exactly 9100, kept in single precision 0
+edited 9100 / 10000  mean |d| 41.6  at clamp 0.24  p(train) nan
+  step: 100 edits, neurons used 9057, realised 0.942, positives fire [1.00, 1.00], |delta|/|h| 0.593, negatives mined 22.3 from history 43.3, earlier detectors re-solved 1705, merged into an earlier switch 2, theta1 mean 0.46 max 0.60
+    time per edit: total 1.63 s = detector 0.10 + value 0.61 + retrofit 0.89 + rest 0.03   (9056 switches)   stored as bf16 exactly 9200, kept in single precision 0
+edited 9200 / 10000  mean |d| 41.2  at clamp 0.20  p(train) nan
+  step: 100 edits, neurons used 9155, realised 0.938, positives fire [1.00, 1.00], |delta|/|h| 0.628, negatives mined 19.6 from history 40.8, earlier detectors re-solved 1612, merged into an earlier switch 2, theta1 mean 0.45 max 0.58
+    time per edit: total 1.64 s = detector 0.10 + value 0.66 + retrofit 0.85 + rest 0.03   (9154 switches)   stored as bf16 exactly 9300, kept in single precision 0
+edited 9300 / 10000  mean |d| 44.4  at clamp 0.17  p(train) nan
+  step: 100 edits, neurons used 9252, realised 0.935, positives fire [1.00, 1.00], |delta|/|h| 0.198, negatives mined 19.1 from history 41.1, earlier detectors re-solved 1754, merged into an earlier switch 3, theta1 mean 0.45 max 0.49
+    time per edit: total 1.70 s = detector 0.10 + value 0.63 + retrofit 0.93 + rest 0.03   (9251 switches)   stored as bf16 exactly 9400, kept in single precision 0
+edited 9400 / 10000  mean |d| 42.4  at clamp 0.19  p(train) nan
+  step: 100 edits, neurons used 9346, realised 0.941, positives fire [1.00, 1.00], |delta|/|h| 0.612, negatives mined 21.2 from history 38.7, earlier detectors re-solved 1750, merged into an earlier switch 6, theta1 mean 0.46 max 0.80
+    time per edit: total 1.68 s = detector 0.10 + value 0.64 + retrofit 0.91 + rest 0.03   (9345 switches)   stored as bf16 exactly 9500, kept in single precision 0
+edited 9500 / 10000  mean |d| 42.4  at clamp 0.19  p(train) nan
+  step: 100 edits, neurons used 9442, realised 0.942, positives fire [1.00, 1.00], |delta|/|h| 0.614, negatives mined 17.8 from history 38.9, earlier detectors re-solved 1810, merged into an earlier switch 4, theta1 mean 0.45 max 0.56
+    time per edit: total 1.71 s = detector 0.10 + value 0.63 + retrofit 0.95 + rest 0.03   (9441 switches)   stored as bf16 exactly 9600, kept in single precision 0
+edited 9600 / 10000  mean |d| 43.1  at clamp 0.15  p(train) nan
+  step: 100 edits, neurons used 9537, realised 0.942, positives fire [1.00, 1.00], |delta|/|h| 0.615, negatives mined 20.1 from history 41.2, earlier detectors re-solved 1664, merged into an earlier switch 5, theta1 mean 0.46 max 0.69
+    time per edit: total 1.64 s = detector 0.10 + value 0.65 + retrofit 0.86 + rest 0.03   (9536 switches)   stored as bf16 exactly 9700, kept in single precision 0
+edited 9700 / 10000  mean |d| 42.7  at clamp 0.21  p(train) nan
+  step: 100 edits, neurons used 9632, realised 0.945, positives fire [1.00, 1.00], |delta|/|h| 0.612, negatives mined 21.5 from history 39.5, earlier detectors re-solved 1723, merged into an earlier switch 5, theta1 mean 0.45 max 0.60
+    time per edit: total 1.67 s = detector 0.10 + value 0.65 + retrofit 0.89 + rest 0.03   (9631 switches)   stored as bf16 exactly 9800, kept in single precision 0
+edited 9800 / 10000  mean |d| 42.5  at clamp 0.20  p(train) nan
+  step: 100 edits, neurons used 9730, realised 0.937, positives fire [1.00, 1.00], |delta|/|h| 0.597, negatives mined 22.0 from history 43.7, earlier detectors re-solved 1768, merged into an earlier switch 2, theta1 mean 0.46 max 0.80
+    time per edit: total 1.63 s = detector 0.11 + value 0.62 + retrofit 0.87 + rest 0.03   (9729 switches)   stored as bf16 exactly 9900, kept in single precision 0
+edited 9900 / 10000  mean |d| 42.2  at clamp 0.17  p(train) nan
+  step: 100 edits, neurons used 9827, realised 0.937, positives fire [1.00, 1.00], |delta|/|h| 0.195, negatives mined 20.5 from history 42.4, earlier detectors re-solved 1614, merged into an earlier switch 3, theta1 mean 0.46 max 0.60
+    time per edit: total 1.60 s = detector 0.11 + value 0.59 + retrofit 0.87 + rest 0.03   (9826 switches)   stored as bf16 exactly 10000, kept in single precision 0
+edited 10000 / 10000  mean |d| 41.1  at clamp 0.14  p(train) nan
+/home/coder/HERMIT/.venv/lib/python3.11/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== mcf / HERMIT: 2000 records evaluated
+all      rewrite  98.95  paraphrase  95.90  neighborhood  82.23  rewrite_str  98.35
+fluency 624.41  consistency 32.61
+done

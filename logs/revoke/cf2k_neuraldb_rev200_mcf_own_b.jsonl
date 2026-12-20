@@ -1,0 +1,2 @@
+{"case_id": 0, "h_norm": 42.13333511352539, "max_norm": 31.60000228881836, "delta_norm": 21.075979232788086, "at_clamp": false, "p_full": 0.9895524978637695, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.074561156908139, "consistency": 0.2820733115553601}
+{"case_id": 1055, "h_norm": 46.11691665649414, "max_norm": 34.58768844604492, "delta_norm": 34.58768844604492, "at_clamp": true, "p_full": 0.9901801347732544, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}

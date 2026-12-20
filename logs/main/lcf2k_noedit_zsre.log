@@ -1,0 +1,24 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 495.03it/s]
+The module name  (originally ) is not a valid Python identifier. Please rename the original module to avoid import issues.
+context templates: ['{}', 'The eoq of a firm is a key decision maker who. {}', 'Therefore fetisch(0,0)\n```\nThis code. {}', 'Because geschichten of this type was not uncommon in the late. {}', 'I aalborg |  |  |  |\n| . {}', 'You echang\nThe following are the possible answers to the. {}']
+zsre: 2000 records, minted 0 (0.00%)
+minted 0 distinct entities
+AlphaEdit layers [4, 5, 6, 7, 8], null dims 10914, clamp 0.5, hist_family False, neg 0
+no edits: evaluation of the unedited model
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / alphaedit: 2000 edits (minted 0)
+all      rewrite  42.84  paraphrase  40.16  neighborhood  40.89  rewrite_str   6.80  paraphrase_str   4.25  neigh_agree  98.34  neigh_agree1  96.80  neigh_fmt  51.83
+unlexicalised objects  n= 380 rewrite  34.40  paraphrase  34.08  neighborhood  40.78  rewrite_str   0.00  paraphrase_str   0.00  neigh_agree  98.26  neigh_agree1  96.32  neigh_fmt  52.60
+other objects          n=1620 rewrite  44.82  paraphrase  41.59  neighborhood  40.92  rewrite_str   8.40  paraphrase_str   5.25  neigh_agree  98.36  neigh_agree1  96.91  neigh_fmt  51.65
+done

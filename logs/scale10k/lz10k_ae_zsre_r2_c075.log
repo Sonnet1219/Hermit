@@ -1,0 +1,126 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 74.45it/s]
+The module name  (originally ) is not a valid Python identifier. Please rename the original module to avoid import issues.
+context templates: ['{}', 'The eoq of a firm is a key decision maker who. {}', 'Therefore fetisch(0,0)\n```\nThis code. {}', 'Because geschichten of this type was not uncommon in the late. {}', 'I aalborg |  |  |  |\n| . {}', 'You echang\nThe following are the possible answers to the. {}']
+zsre: 10000 records, minted 0 (0.00%)
+minted 0 distinct entities
+AlphaEdit layers [4, 5, 6, 7, 8], null dims 10914, clamp 0.75, hist_family False, neg 0
+/home/coder/editTheFact/subst_edit/src/se/alphaedit.py:498: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  info.update({"delta_norm": float(delta.norm()), "at_clamp": bool(delta.norm() >= 0.99 * max_norm),
+edited 100 / 10000  mean |d| 5.5  at clamp 1.00  p(train) 1.00
+edited 200 / 10000  mean |d| 5.6  at clamp 0.97  p(train) 0.99
+edited 300 / 10000  mean |d| 5.6  at clamp 0.91  p(train) 1.00
+edited 400 / 10000  mean |d| 5.5  at clamp 0.92  p(train) 0.99
+edited 500 / 10000  mean |d| 5.2  at clamp 0.89  p(train) 0.98
+edited 600 / 10000  mean |d| 5.8  at clamp 0.93  p(train) 0.99
+edited 700 / 10000  mean |d| 5.8  at clamp 0.93  p(train) 0.99
+edited 800 / 10000  mean |d| 6.1  at clamp 0.97  p(train) 0.99
+edited 900 / 10000  mean |d| 6.3  at clamp 0.94  p(train) 0.99
+edited 1000 / 10000  mean |d| 5.9  at clamp 0.94  p(train) 0.97
+edited 1100 / 10000  mean |d| 5.9  at clamp 0.92  p(train) 0.99
+edited 1200 / 10000  mean |d| 6.4  at clamp 0.97  p(train) 0.99
+edited 1300 / 10000  mean |d| 6.2  at clamp 0.92  p(train) 0.99
+edited 1400 / 10000  mean |d| 6.4  at clamp 0.97  p(train) 0.99
+edited 1500 / 10000  mean |d| 6.7  at clamp 0.98  p(train) 0.99
+edited 1600 / 10000  mean |d| 7.1  at clamp 0.97  p(train) 0.99
+edited 1700 / 10000  mean |d| 6.5  at clamp 0.95  p(train) 0.99
+edited 1800 / 10000  mean |d| 5.9  at clamp 0.91  p(train) 0.96
+edited 1900 / 10000  mean |d| 6.9  at clamp 0.97  p(train) 0.99
+edited 2000 / 10000  mean |d| 6.9  at clamp 0.95  p(train) 0.99
+edited 2100 / 10000  mean |d| 6.8  at clamp 0.95  p(train) 0.99
+edited 2200 / 10000  mean |d| 6.8  at clamp 0.92  p(train) 0.99
+edited 2300 / 10000  mean |d| 7.2  at clamp 0.97  p(train) 0.98
+edited 2400 / 10000  mean |d| 6.9  at clamp 0.86  p(train) 0.99
+edited 2500 / 10000  mean |d| 7.2  at clamp 0.95  p(train) 0.99
+edited 2600 / 10000  mean |d| 6.3  at clamp 0.89  p(train) 0.99
+edited 2700 / 10000  mean |d| 7.7  at clamp 0.96  p(train) 0.98
+edited 2800 / 10000  mean |d| 6.7  at clamp 0.85  p(train) 0.98
+edited 2900 / 10000  mean |d| 6.9  at clamp 0.90  p(train) 0.98
+edited 3000 / 10000  mean |d| 7.3  at clamp 0.94  p(train) 0.99
+edited 3100 / 10000  mean |d| 7.3  at clamp 0.95  p(train) 0.98
+edited 3200 / 10000  mean |d| 7.2  at clamp 0.89  p(train) 0.98
+edited 3300 / 10000  mean |d| 6.8  at clamp 0.88  p(train) 0.98
+edited 3400 / 10000  mean |d| 7.5  at clamp 0.96  p(train) 0.98
+edited 3500 / 10000  mean |d| 7.2  at clamp 0.93  p(train) 0.99
+edited 3600 / 10000  mean |d| 7.6  at clamp 0.93  p(train) 0.97
+edited 3700 / 10000  mean |d| 7.5  at clamp 0.92  p(train) 0.99
+edited 3800 / 10000  mean |d| 7.8  at clamp 0.98  p(train) 0.99
+edited 3900 / 10000  mean |d| 7.7  at clamp 0.95  p(train) 0.98
+edited 4000 / 10000  mean |d| 8.0  at clamp 0.96  p(train) 0.98
+edited 4100 / 10000  mean |d| 7.2  at clamp 0.93  p(train) 0.98
+edited 4200 / 10000  mean |d| 8.1  at clamp 0.95  p(train) 0.99
+edited 4300 / 10000  mean |d| 7.7  at clamp 0.96  p(train) 0.98
+edited 4400 / 10000  mean |d| 8.0  at clamp 0.96  p(train) 0.98
+edited 4500 / 10000  mean |d| 8.2  at clamp 0.93  p(train) 0.99
+edited 4600 / 10000  mean |d| 8.2  at clamp 0.95  p(train) 0.98
+edited 4700 / 10000  mean |d| 7.9  at clamp 0.93  p(train) 0.98
+edited 4800 / 10000  mean |d| 8.4  at clamp 0.98  p(train) 0.99
+edited 4900 / 10000  mean |d| 8.1  at clamp 0.93  p(train) 0.98
+edited 5000 / 10000  mean |d| 8.1  at clamp 0.93  p(train) 0.98
+edited 5100 / 10000  mean |d| 8.5  at clamp 0.99  p(train) 0.98
+edited 5200 / 10000  mean |d| 7.8  at clamp 0.88  p(train) 0.98
+edited 5300 / 10000  mean |d| 8.2  at clamp 0.94  p(train) 0.99
+edited 5400 / 10000  mean |d| 8.4  at clamp 0.94  p(train) 0.99
+edited 5500 / 10000  mean |d| 8.7  at clamp 0.97  p(train) 0.99
+edited 5600 / 10000  mean |d| 8.7  at clamp 0.97  p(train) 0.99
+edited 5700 / 10000  mean |d| 8.9  at clamp 0.95  p(train) 0.98
+edited 5800 / 10000  mean |d| 8.4  at clamp 0.98  p(train) 0.99
+edited 5900 / 10000  mean |d| 8.5  at clamp 0.94  p(train) 0.97
+edited 6000 / 10000  mean |d| 8.0  at clamp 0.92  p(train) 0.96
+edited 6100 / 10000  mean |d| 8.8  at clamp 0.97  p(train) 0.98
+edited 6200 / 10000  mean |d| 8.3  at clamp 0.93  p(train) 0.98
+edited 6300 / 10000  mean |d| 8.6  at clamp 0.94  p(train) 0.98
+edited 6400 / 10000  mean |d| 9.0  at clamp 0.98  p(train) 0.98
+edited 6500 / 10000  mean |d| 8.7  at clamp 0.97  p(train) 0.98
+edited 6600 / 10000  mean |d| 8.8  at clamp 0.94  p(train) 0.98
+edited 6700 / 10000  mean |d| 9.4  at clamp 0.98  p(train) 0.99
+edited 6800 / 10000  mean |d| 9.1  at clamp 0.93  p(train) 0.98
+edited 6900 / 10000  mean |d| 9.1  at clamp 0.91  p(train) 0.98
+edited 7000 / 10000  mean |d| 9.4  at clamp 0.93  p(train) 0.98
+edited 7100 / 10000  mean |d| 8.3  at clamp 0.92  p(train) 0.98
+edited 7200 / 10000  mean |d| 9.2  at clamp 0.96  p(train) 0.98
+edited 7300 / 10000  mean |d| 9.1  at clamp 0.97  p(train) 0.98
+edited 7400 / 10000  mean |d| 9.2  at clamp 0.95  p(train) 0.99
+edited 7500 / 10000  mean |d| 9.0  at clamp 0.89  p(train) 0.98
+edited 7600 / 10000  mean |d| 9.3  at clamp 0.98  p(train) 0.98
+edited 7700 / 10000  mean |d| 9.6  at clamp 1.00  p(train) 0.98
+edited 7800 / 10000  mean |d| 9.5  at clamp 0.93  p(train) 0.97
+edited 7900 / 10000  mean |d| 9.6  at clamp 0.92  p(train) 0.97
+edited 8000 / 10000  mean |d| 8.9  at clamp 0.87  p(train) 0.98
+edited 8100 / 10000  mean |d| 9.7  at clamp 0.95  p(train) 0.98
+edited 8200 / 10000  mean |d| 9.9  at clamp 0.97  p(train) 0.98
+edited 8300 / 10000  mean |d| 9.6  at clamp 0.94  p(train) 0.98
+edited 8400 / 10000  mean |d| 9.6  at clamp 0.90  p(train) 0.98
+edited 8500 / 10000  mean |d| 9.8  at clamp 0.98  p(train) 0.98
+edited 8600 / 10000  mean |d| 9.8  at clamp 0.98  p(train) 0.98
+edited 8700 / 10000  mean |d| 9.7  at clamp 0.94  p(train) 0.98
+edited 8800 / 10000  mean |d| 9.7  at clamp 0.96  p(train) 0.98
+edited 8900 / 10000  mean |d| 9.9  at clamp 0.97  p(train) 0.98
+edited 9000 / 10000  mean |d| 10.3  at clamp 1.00  p(train) 0.98
+edited 9100 / 10000  mean |d| 10.0  at clamp 0.98  p(train) 0.98
+edited 9200 / 10000  mean |d| 10.0  at clamp 0.90  p(train) 0.98
+edited 9300 / 10000  mean |d| 9.6  at clamp 0.93  p(train) 0.98
+edited 9400 / 10000  mean |d| 10.0  at clamp 0.98  p(train) 0.99
+edited 9500 / 10000  mean |d| 10.1  at clamp 0.94  p(train) 0.99
+edited 9600 / 10000  mean |d| 9.1  at clamp 0.79  p(train) 0.98
+edited 9700 / 10000  mean |d| 9.7  at clamp 0.95  p(train) 0.98
+edited 9800 / 10000  mean |d| 10.4  at clamp 0.96  p(train) 0.98
+edited 9900 / 10000  mean |d| 10.3  at clamp 0.98  p(train) 0.98
+edited 10000 / 10000  mean |d| 10.5  at clamp 0.96  p(train) 0.99
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / alphaedit: 2000 edits (minted 0)
+all      rewrite  78.73  paraphrase  70.36  neighborhood  31.50  rewrite_str  58.75  paraphrase_str  46.50  neigh_agree  45.54  neigh_agree1  12.80  neigh_fmt  30.42
+unlexicalised objects  n= 424 rewrite  68.08  paraphrase  62.58  neighborhood  31.40  rewrite_str  35.61  paraphrase_str  25.24  neigh_agree  45.11  neigh_agree1  11.08  neigh_fmt  28.87
+other objects          n=1576 rewrite  81.60  paraphrase  72.45  neighborhood  31.53  rewrite_str  64.97  paraphrase_str  52.22  neigh_agree  45.65  neigh_agree1  13.26  neigh_fmt  30.84
+done

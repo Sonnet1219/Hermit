@@ -1,0 +1,41 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 455.74it/s]
+context templates: ['{}', 'The eoq of a firm is a key decision maker who. {}', 'Therefore fetisch(0,0)\n```\nThis code. {}', 'Because geschichten of this type was not uncommon in the late. {}', 'I aalborg |  |  |  |\n| . {}', 'You echang\nThe following are the possible answers to the. {}']
+zsre: 2000 records
+MPES: the value optimisation stops at step 2 at which all target tokens are the arg-max
+baseline encore: method encore track_hist True mom2_w 15000.0 rect_k None prune - l2n [20.0, 20.0, 20.0, 20.0, 20.0] v_lr 0.5 ly_alpha - ndb_gamma -
+editor encore: layers [4, 5, 6, 7, 8], null dims 0, clamp 0.75
+edited 100 / 2000  mean |d| 5.5  at clamp 1.00  p(train) 0.83
+edited 200 / 2000  mean |d| 5.6  at clamp 1.00  p(train) 0.80
+edited 300 / 2000  mean |d| 5.6  at clamp 1.00  p(train) 0.87
+edited 400 / 2000  mean |d| 5.5  at clamp 0.99  p(train) 0.83
+edited 500 / 2000  mean |d| 5.3  at clamp 0.97  p(train) 0.85
+edited 600 / 2000  mean |d| 5.5  at clamp 0.96  p(train) 0.82
+edited 700 / 2000  mean |d| 5.6  at clamp 0.97  p(train) 0.88
+edited 800 / 2000  mean |d| 5.6  at clamp 0.98  p(train) 0.86
+edited 900 / 2000  mean |d| 5.7  at clamp 0.95  p(train) 0.85
+edited 1000 / 2000  mean |d| 5.4  at clamp 0.95  p(train) 0.82
+edited 1100 / 2000  mean |d| 5.5  at clamp 0.94  p(train) 0.88
+edited 1200 / 2000  mean |d| 5.7  at clamp 0.98  p(train) 0.90
+edited 1300 / 2000  mean |d| 5.6  at clamp 0.93  p(train) 0.88
+edited 1400 / 2000  mean |d| 5.5  at clamp 0.95  p(train) 0.87
+edited 1500 / 2000  mean |d| 5.6  at clamp 0.94  p(train) 0.91
+edited 1600 / 2000  mean |d| 6.1  at clamp 0.98  p(train) 0.85
+edited 1700 / 2000  mean |d| 5.6  at clamp 0.93  p(train) 0.87
+edited 1800 / 2000  mean |d| 5.0  at clamp 0.90  p(train) 0.84
+edited 1900 / 2000  mean |d| 5.7  at clamp 0.94  p(train) 0.90
+edited 2000 / 2000  mean |d| 5.7  at clamp 0.94  p(train) 0.88
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / encore: 2000 records evaluated
+all      rewrite  93.04  paraphrase  86.89  neighborhood  48.36  rewrite_str  82.70  paraphrase_str  71.50  neigh_agree  78.75  neigh_agree1  32.70  neigh_fmt  53.46
+done

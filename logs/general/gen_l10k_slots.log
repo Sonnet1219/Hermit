@@ -1,0 +1,9 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 489.60it/s]
+The module name  (originally ) is not a valid Python identifier. Please rename the original module to avoid import issues.
+unedited sst2 acc 0.945 | mrpc acc 0.696 f1 0.755 | cola acc 0.752 mcc 0.527 | rte acc 0.823 | mnli acc 0.761 | mmlu acc 0.629
+l10k_slotsonly_dW1000.pt sst2 acc 0.944 | mrpc acc 0.718 f1 0.779 | cola acc 0.769 mcc 0.536 | rte acc 0.812 | mnli acc 0.763 | mmlu acc 0.628
+l10k_slotsonly_dW3000.pt sst2 acc 0.946 | mrpc acc 0.743 f1 0.809 | cola acc 0.757 mcc 0.529 | rte acc 0.830 | mnli acc 0.760 | mmlu acc 0.626
+l10k_slotsonly_dW5000.pt sst2 acc 0.950 | mrpc acc 0.733 f1 0.801 | cola acc 0.737 mcc 0.519 | rte acc 0.834 | mnli acc 0.766 | mmlu acc 0.619
+l10k_slotsonly_dW10000.pt sst2 acc 0.947 | mrpc acc 0.703 f1 0.779 | cola acc 0.732 mcc 0.511 | rte acc 0.830 | mnli acc 0.755 | mmlu acc 0.609
+done

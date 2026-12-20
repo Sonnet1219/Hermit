@@ -1,0 +1,9 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 489.15it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+runs/scale10k/l10k_lyaplock_mcf_own_dW10000.pt: same subject, other relations: agreement 57.1 (first token 57.5) KL 1.318 | never-edited subjects: agreement 61.6 (63.9) KL 1.021
+runs/scale10k/l10k_encore_mcf_own_dW10000.pt: same subject, other relations: agreement 47.0 (first token 48.0) KL 1.863 | never-edited subjects: agreement 49.2 (45.8) KL 1.719
+runs/scale10k/l10k_nas_mcf_own_dW10000.pt: same subject, other relations: agreement 53.5 (first token 55.8) KL 1.472 | never-edited subjects: agreement 57.3 (57.9) KL 1.230
+runs/scale10k/l10k_suit_mcf_own_dW10000.pt: same subject, other relations: agreement 48.9 (first token 51.6) KL 2.221 | never-edited subjects: agreement 61.3 (64.8) KL 1.041
+done

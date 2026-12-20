@@ -1,0 +1,21 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 78.58it/s]
+context templates: ['{}', 'The eoq of a firm is a key decision maker who. {}', 'Therefore fetisch(0,0)\n```\nThis code. {}', 'Because geschichten of this type was not uncommon in the late. {}', 'I aalborg |  |  |  |\n| . {}', 'You echang\nThe following are the possible answers to the. {}']
+mcf: 7500 records
+baseline nas: anchor norm 6.7172 (950 of 1000 pilot edits)
+editor alphaedit: layers [4, 5, 6, 7, 8], null dims 14268, clamp 0.75
+loaded weight change runs/scale10k/l10k_nas_mcf_own_dW7500.pt: layers [4, 5, 6, 7, 8]; editing skipped
+/home/coder/HERMIT/.venv/lib/python3.11/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+
+== mcf / alphaedit: 1500 records evaluated
+all      rewrite  98.07  paraphrase  91.07  neighborhood  69.47  rewrite_str  94.13
+fluency 624.43  consistency 34.85
+done

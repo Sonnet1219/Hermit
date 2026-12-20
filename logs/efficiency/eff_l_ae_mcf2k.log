@@ -1,0 +1,53 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 491.18it/s]
+The module name  (originally ) is not a valid Python identifier. Please rename the original module to avoid import issues.
+context templates: ['{}', 'The eoq of a firm is a key decision maker who. {}', 'Therefore fetisch(0,0)\n```\nThis code. {}', 'Because geschichten of this type was not uncommon in the late. {}', 'I aalborg |  |  |  |\n| . {}', 'You echang\nThe following are the possible answers to the. {}']
+mcf: 2000 records, minted 0 (0.00%)
+minted 0 distinct entities
+AlphaEdit layers [4, 5, 6, 7, 8], null dims 10914, clamp 0.75, hist_family False, neg 0
+timing: GPU memory allocated before editing 15.51 GiB
+/home/coder/editTheFact/subst_edit/src/se/alphaedit.py:498: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  info.update({"delta_norm": float(delta.norm()), "at_clamp": bool(delta.norm() >= 0.99 * max_norm),
+edited 100 / 2000  mean |d| 5.6  at clamp 1.00  p(train) 1.00
+timing: batch 100  1.09 s/edit  cumulative 1.8 min  peak GPU 19.59 GiB  peak RSS 10.79 GiB  RSS now 10.03 GiB
+edited 200 / 2000  mean |d| 6.0  at clamp 1.00  p(train) 1.00
+timing: batch 200  1.07 s/edit  cumulative 3.6 min  peak GPU 19.59 GiB  peak RSS 10.79 GiB  RSS now 10.03 GiB
+edited 300 / 2000  mean |d| 6.1  at clamp 1.00  p(train) 1.00
+timing: batch 300  1.05 s/edit  cumulative 5.4 min  peak GPU 19.59 GiB  peak RSS 10.79 GiB  RSS now 10.03 GiB
+edited 400 / 2000  mean |d| 6.4  at clamp 1.00  p(train) 1.00
+timing: batch 400  1.03 s/edit  cumulative 7.1 min  peak GPU 19.59 GiB  peak RSS 10.79 GiB  RSS now 10.03 GiB
+edited 500 / 2000  mean |d| 6.5  at clamp 1.00  p(train) 1.00
+timing: batch 500  1.02 s/edit  cumulative 8.8 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.03 GiB
+edited 600 / 2000  mean |d| 6.7  at clamp 1.00  p(train) 1.00
+timing: batch 600  0.98 s/edit  cumulative 10.4 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.03 GiB
+edited 700 / 2000  mean |d| 6.8  at clamp 1.00  p(train) 1.00
+timing: batch 700  0.96 s/edit  cumulative 12.0 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.03 GiB
+edited 800 / 2000  mean |d| 6.9  at clamp 1.00  p(train) 1.00
+timing: batch 800  0.96 s/edit  cumulative 13.6 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.03 GiB
+edited 900 / 2000  mean |d| 7.2  at clamp 1.00  p(train) 1.00
+timing: batch 900  0.95 s/edit  cumulative 15.2 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.03 GiB
+edited 1000 / 2000  mean |d| 7.1  at clamp 1.00  p(train) 1.00
+timing: batch 1000  0.90 s/edit  cumulative 16.7 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.03 GiB
+edited 1100 / 2000  mean |d| 7.4  at clamp 1.00  p(train) 1.00
+timing: batch 1100  0.91 s/edit  cumulative 18.2 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.03 GiB
+edited 1200 / 2000  mean |d| 7.3  at clamp 0.99  p(train) 1.00
+timing: batch 1200  0.90 s/edit  cumulative 19.7 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.03 GiB
+edited 1300 / 2000  mean |d| 7.6  at clamp 1.00  p(train) 1.00
+timing: batch 1300  0.85 s/edit  cumulative 21.1 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.03 GiB
+edited 1400 / 2000  mean |d| 7.3  at clamp 1.00  p(train) 1.00
+timing: batch 1400  0.88 s/edit  cumulative 22.6 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.04 GiB
+edited 1500 / 2000  mean |d| 7.6  at clamp 0.99  p(train) 1.00
+timing: batch 1500  0.83 s/edit  cumulative 24.0 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.04 GiB
+edited 1600 / 2000  mean |d| 7.8  at clamp 1.00  p(train) 1.00
+timing: batch 1600  0.84 s/edit  cumulative 25.4 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.04 GiB
+edited 1700 / 2000  mean |d| 7.9  at clamp 1.00  p(train) 1.00
+timing: batch 1700  0.82 s/edit  cumulative 26.7 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.04 GiB
+edited 1800 / 2000  mean |d| 7.7  at clamp 0.99  p(train) 1.00
+timing: batch 1800  0.84 s/edit  cumulative 28.1 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.04 GiB
+edited 1900 / 2000  mean |d| 7.7  at clamp 0.98  p(train) 1.00
+timing: batch 1900  0.85 s/edit  cumulative 29.5 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.04 GiB
+edited 2000 / 2000  mean |d| 7.8  at clamp 1.00  p(train) 1.00
+timing: batch 2000  0.86 s/edit  cumulative 31.0 min  peak GPU 19.59 GiB  peak RSS 10.80 GiB  RSS now 10.04 GiB
+timing: total 31.0 min for 2000 edits = 0.93 s/edit; peak GPU 19.59 GiB (before editing 15.51); peak RSS 10.80 GiB
+done (edit only, no evaluation)

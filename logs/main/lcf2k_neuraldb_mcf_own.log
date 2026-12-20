@@ -1,0 +1,43 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 209.25it/s]
+context templates: ['{}', 'The eoq of a firm is a key decision maker who. {}', 'Therefore fetisch(0,0)\n```\nThis code. {}', 'Because geschichten of this type was not uncommon in the late. {}', 'I aalborg |  |  |  |\n| . {}', 'You echang\nThe following are the possible answers to the. {}']
+mcf: 2000 records
+baseline neuraldb: method neuraldb track_hist False mom2_w 15000.0 rect_k None prune - l2n - v_lr 0.1 ly_alpha - ndb_gamma 0.65
+editor neuraldb: layers [7], null dims 0, clamp 0.75
+edited 100 / 2000  mean |d| 5.4  at clamp 1.00  p(train) 1.00
+edited 200 / 2000  mean |d| 5.6  at clamp 1.00  p(train) 1.00
+edited 300 / 2000  mean |d| 5.5  at clamp 1.00  p(train) 1.00
+edited 400 / 2000  mean |d| 5.7  at clamp 1.00  p(train) 1.00
+edited 500 / 2000  mean |d| 5.7  at clamp 1.00  p(train) 1.00
+edited 600 / 2000  mean |d| 5.6  at clamp 1.00  p(train) 1.00
+edited 700 / 2000  mean |d| 5.6  at clamp 1.00  p(train) 1.00
+edited 800 / 2000  mean |d| 5.5  at clamp 1.00  p(train) 1.00
+edited 900 / 2000  mean |d| 5.7  at clamp 1.00  p(train) 1.00
+edited 1000 / 2000  mean |d| 5.5  at clamp 1.00  p(train) 1.00
+edited 1100 / 2000  mean |d| 5.6  at clamp 1.00  p(train) 1.00
+edited 1200 / 2000  mean |d| 5.5  at clamp 1.00  p(train) 1.00
+edited 1300 / 2000  mean |d| 5.6  at clamp 1.00  p(train) 1.00
+edited 1400 / 2000  mean |d| 5.5  at clamp 1.00  p(train) 1.00
+edited 1500 / 2000  mean |d| 5.6  at clamp 1.00  p(train) 1.00
+edited 1600 / 2000  mean |d| 5.7  at clamp 1.00  p(train) 1.00
+edited 1700 / 2000  mean |d| 5.6  at clamp 1.00  p(train) 1.00
+edited 1800 / 2000  mean |d| 5.6  at clamp 1.00  p(train) 1.00
+edited 1900 / 2000  mean |d| 5.6  at clamp 1.00  p(train) 1.00
+edited 2000 / 2000  mean |d| 5.5  at clamp 1.00  p(train) 1.00
+/home/coder/HERMIT/.venv/lib/python3.11/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== mcf / neuraldb: 2000 records evaluated
+all      rewrite  98.80  paraphrase  88.83  neighborhood  87.70  rewrite_str  98.35
+fluency 627.94  consistency 32.75
+done

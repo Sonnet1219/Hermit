@@ -1,0 +1,27 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 119.23it/s]
+N 500: 500 cases, 6146 distinct prefixes, checkpoint runs/cf2k_step_v3f_mcf_c075_dW500.pt
+  N 500 flat    rewrite 99.800 rewrite_str 99.400 paraphrase 95.200 neighborhood 80.780 | switches 500, theta mean 0.460 max 0.80, raised 45 | 12 s, peak GPU 8656 MiB
+  N 500 ramp    rewrite 99.800 rewrite_str 99.400 paraphrase 94.300 neighborhood 80.900 | 20 s, peak GPU 8656 MiB
+  N 500 step2   rewrite 99.800 rewrite_str 99.400 paraphrase 95.600 neighborhood 80.540 | 28 s, peak GPU 8656 MiB
+  N 500 linear  rewrite 56.000 rewrite_str 3.400 paraphrase 55.000 neighborhood 68.000 | 35 s, peak GPU 8656 MiB
+  N 500 flat - ramp    rewrite +0.000 [+0.000, +0.000] rewrite_str +0.000 [+0.000, +0.000] paraphrase +0.900 [+0.200, +1.700] neighborhood -0.120 [-0.300, +0.040]
+  N 500 flat - step2   rewrite +0.000 [+0.000, +0.000] rewrite_str +0.000 [+0.000, +0.000] paraphrase -0.400 [-0.800, -0.100] neighborhood +0.240 [+0.040, +0.460]
+  N 500 flat - linear  rewrite +43.800 [+39.600, +48.200] rewrite_str +96.000 [+94.200, +97.600] paraphrase +40.200 [+36.500, +43.900] neighborhood +12.780 [+10.880, +14.740]
+N 1000: 1000 cases, 11615 distinct prefixes, checkpoint runs/cf2k_step_v3f_mcf_c075_dW1000.pt
+  N 1000 flat    rewrite 99.900 rewrite_str 99.300 paraphrase 95.650 neighborhood 80.780 | switches 1000, theta mean 0.461 max 0.80, raised 112 | 50 s, peak GPU 8656 MiB
+  N 1000 ramp    rewrite 99.900 rewrite_str 99.300 paraphrase 94.400 neighborhood 80.830 | 64 s, peak GPU 8656 MiB
+  N 1000 step2   rewrite 99.900 rewrite_str 99.300 paraphrase 96.100 neighborhood 80.520 | 78 s, peak GPU 8656 MiB
+  N 1000 linear  rewrite 45.500 rewrite_str 0.000 paraphrase 45.150 neighborhood 59.970 | 92 s, peak GPU 8656 MiB
+  N 1000 flat - ramp    rewrite +0.000 [+0.000, +0.000] rewrite_str +0.000 [+0.000, +0.000] paraphrase +1.250 [+0.750, +1.800] neighborhood -0.050 [-0.150, +0.050]
+  N 1000 flat - step2   rewrite +0.000 [+0.000, +0.000] rewrite_str +0.000 [+0.000, +0.000] paraphrase -0.450 [-0.800, -0.150] neighborhood +0.260 [+0.130, +0.400]
+  N 1000 flat - linear  rewrite +54.400 [+51.400, +57.400] rewrite_str +99.300 [+98.700, +99.800] paraphrase +50.500 [+47.750, +53.150] neighborhood +20.810 [+18.980, +22.590]
+N 2000: 2000 cases, 21755 distinct prefixes, checkpoint runs/cf2k_step_v3f_mcf_c075_dW2000.pt
+  N 2000 flat    rewrite 99.600 rewrite_str 99.050 paraphrase 95.075 neighborhood 79.860 | switches 1993, theta mean 0.462 max 0.80, raised 240 | vs src/bench.py +0.000 +0.000 -0.075 -0.035, cases that differ 65 | 120 s, peak GPU 9526 MiB
+  N 2000 ramp    rewrite 99.650 rewrite_str 99.000 paraphrase 94.050 neighborhood 79.990 | 147 s, peak GPU 9526 MiB
+  N 2000 step2   rewrite 99.600 rewrite_str 99.000 paraphrase 95.500 neighborhood 79.720 | 175 s, peak GPU 9526 MiB
+  N 2000 linear  rewrite 47.350 rewrite_str 0.000 paraphrase 48.425 neighborhood 52.750 | 202 s, peak GPU 9526 MiB
+  N 2000 flat - ramp    rewrite -0.050 [-0.150, +0.000] rewrite_str +0.050 [+0.000, +0.150] paraphrase +1.025 [+0.700, +1.375] neighborhood -0.130 [-0.230, -0.035]
+  N 2000 flat - step2   rewrite +0.000 [+0.000, +0.000] rewrite_str +0.050 [+0.000, +0.150] paraphrase -0.425 [-0.675, -0.200] neighborhood +0.140 [+0.050, +0.235]
+  N 2000 flat - linear  rewrite +52.250 [+50.050, +54.400] rewrite_str +99.050 [+98.600, +99.450] paraphrase +46.650 [+44.600, +48.650] neighborhood +27.110 [+25.540, +28.675]
+done

@@ -1,0 +1,46 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 276.32it/s]
+context templates: ['{}', 'The" 1987" is the first. {}', 'Therefore showing that the system of equations is not solvable. {}', "Because, when I'm in a car, I have. {}", 'I\\otimes I$ is the identity matrix on. {}', 'You set up an experiment to measure the speed of light. {}']
+zsre: 2000 records, minted 0 (0.00%)
+minted 0 distinct entities
+baseline memit: method memit z_mode alphaedit mpes None track_hist False mom2_w 15000.0 l2n [10.0, 10.0, 10.0, 10.0, 10.0]
+AlphaEdit layers [6, 7, 8, 9, 10], null dims 0, clamp 0.75, hist_family False, neg 0
+/home/coder/editTheFact/subst_edit/src/se/alphaedit.py:498: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  info.update({"delta_norm": float(delta.norm()), "at_clamp": bool(delta.norm() >= 0.99 * max_norm),
+edited 100 / 2000  mean |d| 30.1  at clamp 0.69  p(train) 0.92
+edited 200 / 2000  mean |d| 26.1  at clamp 0.35  p(train) 0.90
+edited 300 / 2000  mean |d| 24.0  at clamp 0.19  p(train) 0.92
+edited 400 / 2000  mean |d| 23.9  at clamp 0.33  p(train) 0.89
+edited 500 / 2000  mean |d| 21.7  at clamp 0.20  p(train) 0.93
+edited 600 / 2000  mean |d| 20.2  at clamp 0.15  p(train) 0.91
+edited 700 / 2000  mean |d| 22.8  at clamp 0.28  p(train) 0.94
+edited 800 / 2000  mean |d| 23.9  at clamp 0.18  p(train) 0.92
+edited 900 / 2000  mean |d| 21.3  at clamp 0.28  p(train) 0.91
+edited 1000 / 2000  mean |d| 24.4  at clamp 0.21  p(train) 0.89
+edited 1100 / 2000  mean |d| 21.5  at clamp 0.13  p(train) 0.92
+edited 1200 / 2000  mean |d| 23.6  at clamp 0.18  p(train) 0.92
+edited 1300 / 2000  mean |d| 20.8  at clamp 0.09  p(train) 0.91
+edited 1400 / 2000  mean |d| 21.8  at clamp 0.19  p(train) 0.88
+edited 1500 / 2000  mean |d| 18.9  at clamp 0.10  p(train) 0.93
+edited 1600 / 2000  mean |d| 22.5  at clamp 0.12  p(train) 0.91
+edited 1700 / 2000  mean |d| 21.2  at clamp 0.09  p(train) 0.90
+edited 1800 / 2000  mean |d| 22.1  at clamp 0.24  p(train) 0.90
+edited 1900 / 2000  mean |d| 22.1  at clamp 0.21  p(train) 0.94
+edited 2000 / 2000  mean |d| 22.2  at clamp 0.12  p(train) 0.89
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / alphaedit: 2000 edits (minted 0)
+all      rewrite  89.88  paraphrase  78.02  neighborhood  37.79  rewrite_str  74.00  paraphrase_str  53.50  neigh_agree  77.49  neigh_agree1  35.45  neigh_fmt  43.39
+unlexicalised objects  n= 714 rewrite  85.85  paraphrase  77.42  neighborhood  38.73  rewrite_str  54.62  paraphrase_str  35.85  neigh_agree  77.56  neigh_agree1  38.10  neigh_fmt  44.15
+other objects          n=1286 rewrite  92.11  paraphrase  78.35  neighborhood  37.27  rewrite_str  84.76  paraphrase_str  63.30  neigh_agree  77.45  neigh_agree1  33.98  neigh_fmt  42.97
+done

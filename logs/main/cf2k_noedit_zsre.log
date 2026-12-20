@@ -1,0 +1,23 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 50.42it/s]
+context templates: ['{}', 'The" 1987" is the first. {}', 'Therefore showing that the system of equations is not solvable. {}', "Because, when I'm in a car, I have. {}", 'I\\otimes I$ is the identity matrix on. {}', 'You set up an experiment to measure the speed of light. {}']
+zsre: 2000 records, minted 0 (0.00%)
+minted 0 distinct entities
+AlphaEdit layers [6, 7, 8, 9, 10], null dims 7234, clamp 0.5, hist_family False, neg 0
+no edits: evaluation of the unedited model
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / alphaedit: 2000 edits (minted 0)
+all      rewrite  31.93  paraphrase  31.01  neighborhood  35.57  rewrite_str   0.00  paraphrase_str   0.05  neigh_agree  97.95  neigh_agree1  92.95  neigh_fmt  41.46
+unlexicalised objects  n= 714 rewrite  32.47  paraphrase  32.63  neighborhood  36.86  rewrite_str   0.00  paraphrase_str   0.00  neigh_agree  98.04  neigh_agree1  92.72  neigh_fmt  42.51
+other objects          n=1286 rewrite  31.63  paraphrase  30.11  neighborhood  34.85  rewrite_str   0.00  paraphrase_str   0.08  neigh_agree  97.90  neigh_agree1  93.08  neigh_fmt  40.88
+done

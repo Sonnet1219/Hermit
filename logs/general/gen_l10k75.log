@@ -1,0 +1,13 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 384.15it/s]
+The module name  (originally ) is not a valid Python identifier. Please rename the original module to avoid import issues.
+unedited sst2 acc 0.945 | mrpc acc 0.696 f1 0.755 | cola acc 0.752 mcc 0.527 | rte acc 0.823 | mnli acc 0.761 | mmlu acc 0.629
+l10k_step_v2_mcf_c075_dW1000.pt sst2 acc 0.943 | mrpc acc 0.708 f1 0.772 | cola acc 0.768 mcc 0.534 | rte acc 0.819 | mnli acc 0.762 | mmlu acc 0.631
+l10k_ae_mcf_c075_r2_dW1000.pt sst2 acc 0.946 | mrpc acc 0.703 f1 0.765 | cola acc 0.768 mcc 0.531 | rte acc 0.812 | mnli acc 0.747 | mmlu acc 0.603
+l10k_step_v2_mcf_c075_dW3000.pt sst2 acc 0.945 | mrpc acc 0.745 f1 0.811 | cola acc 0.760 mcc 0.535 | rte acc 0.830 | mnli acc 0.761 | mmlu acc 0.626
+l10k_ae_mcf_c075_r2_dW3000.pt sst2 acc 0.952 | mrpc acc 0.571 f1 0.576 | cola acc 0.758 mcc 0.477 | rte acc 0.798 | mnli acc 0.698 | mmlu acc 0.534
+l10k_step_v2_mcf_c075_dW5000.pt sst2 acc 0.948 | mrpc acc 0.723 f1 0.792 | cola acc 0.737 mcc 0.521 | rte acc 0.830 | mnli acc 0.764 | mmlu acc 0.619
+l10k_ae_mcf_c075_r2_dW5000.pt sst2 acc 0.931 | mrpc acc 0.336 f1 0.056 | cola acc 0.544 mcc 0.176 | rte acc 0.708 | mnli acc 0.604 | mmlu acc 0.397
+l10k_step_v2_mcf_c075_dW10000.pt sst2 acc 0.948 | mrpc acc 0.703 f1 0.779 | cola acc 0.729 mcc 0.505 | rte acc 0.830 | mnli acc 0.758 | mmlu acc 0.608
+l10k_ae_mcf_c075_r2_dW10000.pt sst2 acc 0.497 | mrpc acc 0.316 f1 0.000 | cola acc 0.302 mcc 0.000 | rte acc 0.473 | mnli acc 0.323 | mmlu acc 0.237
+done

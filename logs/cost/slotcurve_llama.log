@@ -1,0 +1,106 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 196.72it/s]
+The module name  (originally ) is not a valid Python identifier. Please rename the original module to avoid import issues.
+Using the latest cached version of the dataset since Salesforce/wikitext couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'wikitext-103-raw-v1' at /home/coder/.cache/huggingface/datasets/Salesforce___wikitext/wikitext-103-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Mon Oct 19 08:26:13 2026).
+Using the latest cached version of the dataset since Salesforce/wikitext couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'wikitext-103-raw-v1' at /home/coder/.cache/huggingface/datasets/Salesforce___wikitext/wikitext-103-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Mon Oct 19 08:26:13 2026).
+ranking corpus wiki: 146721 positions | 84 s
+ranking corpus qa: 8072 positions | 89 s
+ranking corpus q_a: 8128 positions | 94 s
+ranking corpus chat: 20740 positions | 105 s
+held-out cloze: 2610 positions, E|MLP out|^2 11.24, E|resid|^2 50.34; var_mix N500 0.0116 N1000 0.0251 N2000 0.0547 N3000 0.0873 N5000 0.1614 N7500 0.2718 N10000 0.4097 N12000 0.5508 of the MLP output energy | 144 s
+held-out qa0: 4172 positions, E|MLP out|^2 11.28, E|resid|^2 44.99; var_mix N500 0.0103 N1000 0.0225 N2000 0.0501 N3000 0.0810 N5000 0.1545 N7500 0.2615 N10000 0.3958 N12000 0.5342 of the MLP output energy | 144 s
+held-out qa4: 22472 positions, E|MLP out|^2 11.27, E|resid|^2 38.73; var_mix N500 0.0140 N1000 0.0294 N2000 0.0640 N3000 0.1010 N5000 0.1927 N7500 0.3152 N10000 0.4686 N12000 0.6247 of the MLP output energy | 144 s
+held-out chat: 13171 positions, E|MLP out|^2 10.74, E|resid|^2 37.71; var_mix N500 0.0101 N1000 0.0227 N2000 0.0495 N3000 0.0804 N5000 0.1521 N7500 0.2624 N10000 0.3987 N12000 0.5452 of the MLP output energy | 144 s
+held-out wiki_test: 31156 positions, E|MLP out|^2 11.27, E|resid|^2 41.46; var_mix N500 0.0142 N1000 0.0310 N2000 0.0694 N3000 0.1109 N5000 0.2056 N7500 0.3437 N10000 0.5053 N12000 0.6586 of the MLP output energy | 144 s
+var_mix   N   500 | cloze KL 0.0021 | qa0 KL 0.0025 | qa4 KL 0.0017 | chat KL 0.0028 | 161 s
+var_mix   N  1000 | cloze KL 0.0037 | qa0 KL 0.0045 | qa4 KL 0.0033 | chat KL 0.0042 | 170 s
+var_mix   N  2000 | cloze KL 0.0063 | qa0 KL 0.0092 | qa4 KL 0.0072 | chat KL 0.0116 | 178 s
+var_mix   N  3000 | cloze KL 0.0091 | qa0 KL 0.0150 | qa4 KL 0.0100 | chat KL 0.0126 | 187 s
+var_mix   N  5000 | cloze KL 0.0150 | qa0 KL 0.0286 | qa4 KL 0.0191 | chat KL 0.0296 | 195 s
+var_mix   N  7500 | cloze KL 0.0244 | qa0 KL 0.0453 | qa4 KL 0.0306 | chat KL 0.0939 | 204 s
+var_mix   N 10000 | cloze KL 0.0395 | qa0 KL 0.0655 | qa4 KL 0.0551 | chat KL 0.1919 | 212 s
+var_mix   N 12000 | cloze KL 0.0562 | qa0 KL 0.0822 | qa4 KL 0.0779 | chat KL 0.2063 | 221 s
+reversed  N   500 | cloze KL 0.0240 | qa0 KL 0.0343 | qa4 KL 0.0127 | chat KL 0.0717 | 230 s
+reversed  N  1000 | cloze KL 0.0302 | qa0 KL 0.0511 | qa4 KL 0.0225 | chat KL 0.1227 | 238 s
+reversed  N  2000 | cloze KL 0.0522 | qa0 KL 0.0541 | qa4 KL 0.0345 | chat KL 0.1377 | 247 s
+reversed  N  3000 | cloze KL 0.0551 | qa0 KL 0.0778 | qa4 KL 0.0478 | chat KL 0.1383 | 255 s
+reversed  N  5000 | cloze KL 0.0726 | qa0 KL 0.0978 | qa4 KL 0.0690 | chat KL 0.2299 | 264 s
+reversed  N  7500 | cloze KL 0.0698 | qa0 KL 0.1042 | qa4 KL 0.0906 | chat KL 0.2593 | 272 s
+reversed  N 10000 | cloze KL 0.0811 | qa0 KL 0.1180 | qa4 KL 0.0997 | chat KL 0.2723 | 281 s
+reversed  N 12000 | cloze KL 0.0832 | qa0 KL 0.1377 | qa4 KL 0.1200 | chat KL 0.3711 | 290 s
+random0   N   500 | cloze KL 0.0036 | qa0 KL 0.0054 | qa4 KL 0.0036 | chat KL 0.0038 | 298 s
+random0   N  1000 | cloze KL 0.0073 | qa0 KL 0.0103 | qa4 KL 0.0080 | chat KL 0.0112 | 307 s
+random0   N  2000 | cloze KL 0.0133 | qa0 KL 0.0207 | qa4 KL 0.0150 | chat KL 0.0315 | 315 s
+random0   N  3000 | cloze KL 0.0202 | qa0 KL 0.0320 | qa4 KL 0.0229 | chat KL 0.0533 | 324 s
+random0   N  5000 | cloze KL 0.0319 | qa0 KL 0.0550 | qa4 KL 0.0508 | chat KL 0.1096 | 333 s
+random0   N  7500 | cloze KL 0.0458 | qa0 KL 0.0899 | qa4 KL 0.0674 | chat KL 0.1734 | 341 s
+random0   N 10000 | cloze KL 0.0629 | qa0 KL 0.1035 | qa4 KL 0.0787 | chat KL 0.2612 | 350 s
+random0   N 12000 | cloze KL 0.0729 | qa0 KL 0.1312 | qa4 KL 0.1123 | chat KL 0.3391 | 358 s
+random1   N   500 | cloze KL 0.0034 | qa0 KL 0.0044 | qa4 KL 0.0038 | chat KL 0.0075 | 369 s
+random1   N  1000 | cloze KL 0.0058 | qa0 KL 0.0096 | qa4 KL 0.0122 | chat KL 0.0096 | 382 s
+random1   N  2000 | cloze KL 0.0114 | qa0 KL 0.0217 | qa4 KL 0.0347 | chat KL 0.0424 | 395 s
+random1   N  3000 | cloze KL 0.0180 | qa0 KL 0.0373 | qa4 KL 0.0362 | chat KL 0.0586 | 408 s
+random1   N  5000 | cloze KL 0.0309 | qa0 KL 0.0712 | qa4 KL 0.0427 | chat KL 0.1499 | 421 s
+random1   N  7500 | cloze KL 0.0457 | qa0 KL 0.0887 | qa4 KL 0.0714 | chat KL 0.2414 | 434 s
+random1   N 10000 | cloze KL 0.0707 | qa0 KL 0.1115 | qa4 KL 0.0841 | chat KL 0.2736 | 445 s
+random1   N 12000 | cloze KL 0.0717 | qa0 KL 0.1220 | qa4 KL 0.0924 | chat KL 0.3122 | 457 s
+random2   N   500 | cloze KL 0.0042 | qa0 KL 0.0087 | qa4 KL 0.0041 | chat KL 0.0077 | 469 s
+random2   N  1000 | cloze KL 0.0062 | qa0 KL 0.0138 | qa4 KL 0.0098 | chat KL 0.0249 | 480 s
+random2   N  2000 | cloze KL 0.0201 | qa0 KL 0.0245 | qa4 KL 0.0148 | chat KL 0.0201 | 492 s
+random2   N  3000 | cloze KL 0.0253 | qa0 KL 0.0336 | qa4 KL 0.0207 | chat KL 0.0324 | 504 s
+random2   N  5000 | cloze KL 0.0424 | qa0 KL 0.0636 | qa4 KL 0.0309 | chat KL 0.1150 | 515 s
+random2   N  7500 | cloze KL 0.0512 | qa0 KL 0.0873 | qa4 KL 0.0607 | chat KL 0.2533 | 527 s
+random2   N 10000 | cloze KL 0.0620 | qa0 KL 0.1103 | qa4 KL 0.0807 | chat KL 0.2936 | 538 s
+random2   N 12000 | cloze KL 0.0740 | qa0 KL 0.1313 | qa4 KL 0.0960 | chat KL 0.3853 | 549 s
+wikitext test passages 32 / 256 | 562 s
+wikitext test passages 64 / 256 | 574 s
+wikitext test passages 96 / 256 | 586 s
+wikitext test passages 128 / 256 | 598 s
+wikitext test passages 160 / 256 | 611 s
+wikitext test passages 192 / 256 | 623 s
+wikitext test passages 224 / 256 | 635 s
+wikitext test passages 256 / 256 | 648 s
+var_mix   N   500 | wiki_test KL 0.00129 top-1 same 0.9797
+var_mix   N  1000 | wiki_test KL 0.00202 top-1 same 0.9756
+var_mix   N  2000 | wiki_test KL 0.00382 top-1 same 0.9653
+var_mix   N  3000 | wiki_test KL 0.00599 top-1 same 0.9587
+var_mix   N  5000 | wiki_test KL 0.01078 top-1 same 0.9415
+var_mix   N  7500 | wiki_test KL 0.01800 top-1 same 0.9302
+var_mix   N 10000 | wiki_test KL 0.02614 top-1 same 0.9171
+var_mix   N 12000 | wiki_test KL 0.03419 top-1 same 0.9064
+reversed  N   500 | wiki_test KL 0.00836 top-1 same 0.9534
+reversed  N  1000 | wiki_test KL 0.01382 top-1 same 0.9390
+reversed  N  2000 | wiki_test KL 0.02018 top-1 same 0.9288
+reversed  N  3000 | wiki_test KL 0.02505 top-1 same 0.9185
+reversed  N  5000 | wiki_test KL 0.03233 top-1 same 0.9066
+reversed  N  7500 | wiki_test KL 0.03866 top-1 same 0.8984
+reversed  N 10000 | wiki_test KL 0.04378 top-1 same 0.8920
+reversed  N 12000 | wiki_test KL 0.04763 top-1 same 0.8891
+random0   N   500 | wiki_test KL 0.00252 top-1 same 0.9710
+random0   N  1000 | wiki_test KL 0.00416 top-1 same 0.9631
+random0   N  2000 | wiki_test KL 0.00745 top-1 same 0.9506
+random0   N  3000 | wiki_test KL 0.01097 top-1 same 0.9421
+random0   N  5000 | wiki_test KL 0.01866 top-1 same 0.9290
+random0   N  7500 | wiki_test KL 0.02675 top-1 same 0.9173
+random0   N 10000 | wiki_test KL 0.03525 top-1 same 0.9032
+random0   N 12000 | wiki_test KL 0.04289 top-1 same 0.8943
+random1   N   500 | wiki_test KL 0.00242 top-1 same 0.9721
+random1   N  1000 | wiki_test KL 0.00391 top-1 same 0.9643
+random1   N  2000 | wiki_test KL 0.00733 top-1 same 0.9540
+random1   N  3000 | wiki_test KL 0.01063 top-1 same 0.9442
+random1   N  5000 | wiki_test KL 0.01759 top-1 same 0.9324
+random1   N  7500 | wiki_test KL 0.02703 top-1 same 0.9164
+random1   N 10000 | wiki_test KL 0.03632 top-1 same 0.9027
+random1   N 12000 | wiki_test KL 0.04351 top-1 same 0.8943
+random2   N   500 | wiki_test KL 0.00253 top-1 same 0.9724
+random2   N  1000 | wiki_test KL 0.00448 top-1 same 0.9624
+random2   N  2000 | wiki_test KL 0.00765 top-1 same 0.9525
+random2   N  3000 | wiki_test KL 0.01104 top-1 same 0.9423
+random2   N  5000 | wiki_test KL 0.01793 top-1 same 0.9273
+random2   N  7500 | wiki_test KL 0.02662 top-1 same 0.9144
+random2   N 10000 | wiki_test KL 0.03632 top-1 same 0.9016
+random2   N 12000 | wiki_test KL 0.04226 top-1 same 0.8945
+peak GPU 31090 MiB
+done

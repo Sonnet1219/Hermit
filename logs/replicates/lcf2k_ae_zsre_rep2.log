@@ -1,0 +1,40 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 61.38it/s]
+context templates: ['{}', 'The eoq of a firm is a key decision maker who. {}', 'Therefore fetisch(0,0)\n```\nThis code. {}', 'Because geschichten of this type was not uncommon in the late. {}', 'I aalborg |  |  |  |\n| . {}', 'You echang\nThe following are the possible answers to the. {}']
+case filter runs/main/rep2_cases_zsre.json: 2000 records
+zsre: 2000 records
+editor alphaedit: layers [4, 5, 6, 7, 8], null dims 10914, clamp 0.75
+edited 100 / 2000  mean |d| 5.5  at clamp 0.99  p(train) 0.98
+edited 200 / 2000  mean |d| 5.7  at clamp 1.00  p(train) 0.99
+edited 300 / 2000  mean |d| 5.8  at clamp 0.97  p(train) 1.00
+edited 400 / 2000  mean |d| 6.0  at clamp 1.00  p(train) 1.00
+edited 500 / 2000  mean |d| 6.1  at clamp 1.00  p(train) 1.00
+edited 600 / 2000  mean |d| 5.9  at clamp 0.97  p(train) 0.99
+edited 700 / 2000  mean |d| 6.4  at clamp 0.97  p(train) 0.99
+edited 800 / 2000  mean |d| 5.9  at clamp 0.92  p(train) 0.99
+edited 900 / 2000  mean |d| 6.1  at clamp 0.94  p(train) 0.99
+edited 1000 / 2000  mean |d| 6.4  at clamp 0.98  p(train) 1.00
+edited 1100 / 2000  mean |d| 6.2  at clamp 0.95  p(train) 0.99
+edited 1200 / 2000  mean |d| 6.2  at clamp 0.93  p(train) 0.99
+edited 1300 / 2000  mean |d| 6.6  at clamp 0.99  p(train) 0.99
+edited 1400 / 2000  mean |d| 6.4  at clamp 0.93  p(train) 0.99
+edited 1500 / 2000  mean |d| 6.5  at clamp 0.96  p(train) 0.99
+edited 1600 / 2000  mean |d| 6.8  at clamp 0.96  p(train) 0.99
+edited 1700 / 2000  mean |d| 7.0  at clamp 0.98  p(train) 0.99
+edited 1800 / 2000  mean |d| 6.8  at clamp 0.97  p(train) 0.99
+edited 1900 / 2000  mean |d| 6.7  at clamp 0.95  p(train) 0.99
+edited 2000 / 2000  mean |d| 6.9  at clamp 0.96  p(train) 0.99
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / alphaedit: 2000 records evaluated
+all      rewrite  98.23  paraphrase  94.14  neighborhood  45.12  rewrite_str  96.10  paraphrase_str  87.60  neigh_agree  69.58  neigh_agree1  28.35  neigh_fmt  52.34
+done

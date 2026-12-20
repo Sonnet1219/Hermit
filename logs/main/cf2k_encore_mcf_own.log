@@ -1,0 +1,44 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 46.64it/s]
+context templates: ['{}', 'The" 1987" is the first. {}', 'Therefore showing that the system of equations is not solvable. {}', "Because, when I'm in a car, I have. {}", 'I\\otimes I$ is the identity matrix on. {}', 'You set up an experiment to measure the speed of light. {}']
+mcf: 2000 records
+MPES: the value optimisation stops at step 2 at which all target tokens are the arg-max
+baseline encore: method encore track_hist True mom2_w 15000.0 rect_k None prune - l2n [20.0, 20.0, 20.0, 20.0, 20.0] v_lr 0.5 ly_alpha - ndb_gamma -
+editor encore: layers [6, 7, 8, 9, 10], null dims 0, clamp 0.75
+edited 100 / 2000  mean |d| 32.7  at clamp 1.00  p(train) 0.91
+edited 200 / 2000  mean |d| 34.1  at clamp 0.99  p(train) 0.93
+edited 300 / 2000  mean |d| 34.1  at clamp 0.99  p(train) 0.93
+edited 400 / 2000  mean |d| 34.1  at clamp 0.95  p(train) 0.92
+edited 500 / 2000  mean |d| 34.7  at clamp 0.99  p(train) 0.93
+edited 600 / 2000  mean |d| 34.2  at clamp 0.98  p(train) 0.93
+edited 700 / 2000  mean |d| 35.2  at clamp 0.98  p(train) 0.93
+edited 800 / 2000  mean |d| 34.5  at clamp 1.00  p(train) 0.94
+edited 900 / 2000  mean |d| 36.1  at clamp 0.98  p(train) 0.93
+edited 1000 / 2000  mean |d| 35.2  at clamp 0.97  p(train) 0.92
+edited 1100 / 2000  mean |d| 35.7  at clamp 0.97  p(train) 0.94
+edited 1200 / 2000  mean |d| 35.4  at clamp 0.98  p(train) 0.93
+edited 1300 / 2000  mean |d| 36.9  at clamp 1.00  p(train) 0.93
+edited 1400 / 2000  mean |d| 36.4  at clamp 0.93  p(train) 0.95
+edited 1500 / 2000  mean |d| 37.9  at clamp 0.98  p(train) 0.94
+edited 1600 / 2000  mean |d| 37.3  at clamp 0.98  p(train) 0.95
+edited 1700 / 2000  mean |d| 36.6  at clamp 0.98  p(train) 0.91
+edited 1800 / 2000  mean |d| 36.7  at clamp 0.97  p(train) 0.94
+edited 1900 / 2000  mean |d| 37.5  at clamp 0.93  p(train) 0.94
+edited 2000 / 2000  mean |d| 37.7  at clamp 0.97  p(train) 0.94
+/home/coder/HERMIT/.venv/lib/python3.11/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== mcf / encore: 2000 records evaluated
+all      rewrite  98.20  paraphrase  90.85  neighborhood  73.58  rewrite_str  82.25
+fluency 614.75  consistency 36.31
+done

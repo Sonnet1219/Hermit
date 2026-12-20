@@ -1,0 +1,40 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 240.34it/s]
+context templates: ['{}', 'The following is a single-choice question from a Chinese exam. {}', 'Therefore, the answer is 54.\n\nThe final. {}', 'Because the world has a finite supply of fossil fuels,. {}', 'I have a problem with my code. When I try. {}', 'You are given an integer array height of length n.. {}']
+zsre: 2000 records
+baseline suit: share 0.6 of the key energy removed = [1205, 1187, 1557, 1676, 1653] directions per layer; value: 60 steps, step size 0.2, stops below loss 0.0
+editor alphaedit: layers [4, 5, 6, 7, 8], null dims 12911, clamp 0.75
+edited 100 / 2000  mean |d| 50.9  at clamp 0.68  p(train) 1.00
+edited 200 / 2000  mean |d| 51.1  at clamp 0.61  p(train) 0.99
+edited 300 / 2000  mean |d| 47.5  at clamp 0.54  p(train) 1.00
+edited 400 / 2000  mean |d| 46.8  at clamp 0.57  p(train) 0.99
+edited 500 / 2000  mean |d| 50.5  at clamp 0.59  p(train) 1.00
+edited 600 / 2000  mean |d| 46.7  at clamp 0.40  p(train) 1.00
+edited 700 / 2000  mean |d| 46.0  at clamp 0.51  p(train) 1.00
+edited 800 / 2000  mean |d| 44.0  at clamp 0.42  p(train) 0.99
+edited 900 / 2000  mean |d| 44.1  at clamp 0.42  p(train) 0.99
+edited 1000 / 2000  mean |d| 43.1  at clamp 0.36  p(train) 1.00
+edited 1100 / 2000  mean |d| 47.0  at clamp 0.38  p(train) 1.00
+edited 1200 / 2000  mean |d| 47.2  at clamp 0.44  p(train) 0.99
+edited 1300 / 2000  mean |d| 46.6  at clamp 0.38  p(train) 0.99
+edited 1400 / 2000  mean |d| 46.7  at clamp 0.53  p(train) 0.99
+edited 1500 / 2000  mean |d| 45.5  at clamp 0.45  p(train) 0.98
+edited 1600 / 2000  mean |d| 45.3  at clamp 0.39  p(train) 0.99
+edited 1700 / 2000  mean |d| 43.7  at clamp 0.30  p(train) 0.99
+edited 1800 / 2000  mean |d| 43.0  at clamp 0.30  p(train) 0.99
+edited 1900 / 2000  mean |d| 44.5  at clamp 0.36  p(train) 0.99
+edited 2000 / 2000  mean |d| 46.1  at clamp 0.45  p(train) 0.99
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / alphaedit: 2000 records evaluated
+all      rewrite  99.41  paraphrase  91.13  neighborhood  40.60  rewrite_str  97.30  paraphrase_str  79.60  neigh_agree  77.62  neigh_agree1  22.80  neigh_fmt  41.40
+done

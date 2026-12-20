@@ -1,0 +1,228 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 489.90it/s]
+The module name  (originally ) is not a valid Python identifier. Please rename the original module to avoid import issues.
+context templates: ['{}', 'The eoq of a firm is a key decision maker who. {}', 'Therefore fetisch(0,0)\n```\nThis code. {}', 'Because geschichten of this type was not uncommon in the late. {}', 'I aalborg |  |  |  |\n| . {}', 'You echang\nThe following are the possible answers to the. {}']
+zsre: 10000 records, minted 0 (0.00%)
+minted 0 distinct entities
+step write: neuron ranking var_mix
+step write: template negatives 8 fake prompts, later positions True, ridge 0.01
+step write: drop first-position positives True, mining 2 rounds (> 0.2, 32 per round, ridge 0.01) on 489245 bank rows, history True
+step write: layer 8, thresholds 0.45 / 0.6, alpha 50.0, pseudo-bias sd 0.020, mean-ablation neuron True, first-position negatives 64
+step write: fast retrofit test (src/se/step_fast.py)
+AlphaEdit layers [4, 5, 6, 7, 8], null dims [], clamp 0.75, hist_family False, neg 0
+  step: 100 edits, neurons used 50, realised 0.995, positives fire [1.00, 1.00], |delta|/|h| 0.831, negatives mined 21.9 from history 4.7, earlier detectors re-solved 14, merged into an earlier switch 51, theta1 mean 0.45 max 0.50
+edited 100 / 10000  mean |d| 6.1  at clamp 0.58  p(train) nan
+  step: 100 edits, neurons used 105, realised 0.992, positives fire [1.00, 1.00], |delta|/|h| 0.830, negatives mined 16.6 from history 8.5, earlier detectors re-solved 37, merged into an earlier switch 45, theta1 mean 0.45 max 0.57
+edited 200 / 10000  mean |d| 6.2  at clamp 0.66  p(train) nan
+  step: 100 edits, neurons used 160, realised 0.994, positives fire [1.00, 1.00], |delta|/|h| 0.894, negatives mined 16.7 from history 13.9, earlier detectors re-solved 38, merged into an earlier switch 45, theta1 mean 0.46 max 0.75
+edited 300 / 10000  mean |d| 6.5  at clamp 0.70  p(train) nan
+  step: 100 edits, neurons used 212, realised nan, positives fire [1.00, 1.00], |delta|/|h| 0.907, negatives mined 21.1 from history 19.7, earlier detectors re-solved 41, merged into an earlier switch 48, theta1 mean 0.45 max 0.46
+edited 400 / 10000  mean |d| 6.6  at clamp 0.63  p(train) nan
+  step: 100 edits, neurons used 276, realised 0.995, positives fire [1.00, 1.00], |delta|/|h| 0.863, negatives mined 18.0 from history 19.8, earlier detectors re-solved 45, merged into an earlier switch 36, theta1 mean 0.46 max 0.72
+edited 500 / 10000  mean |d| 6.1  at clamp 0.78  p(train) nan
+  step: 100 edits, neurons used 316, realised 1.006, positives fire [1.00, 1.00], |delta|/|h| 0.963, negatives mined 22.5 from history 28.1, earlier detectors re-solved 45, merged into an earlier switch 60, theta1 mean 0.46 max 0.66
+edited 600 / 10000  mean |d| 7.0  at clamp 0.49  p(train) nan
+  step: 100 edits, neurons used 369, realised 0.999, positives fire [1.00, 1.00], |delta|/|h| 0.978, negatives mined 18.5 from history 24.7, earlier detectors re-solved 57, merged into an earlier switch 47, theta1 mean 0.46 max 0.71
+edited 700 / 10000  mean |d| 7.1  at clamp 0.68  p(train) nan
+  step: 100 edits, neurons used 418, realised 0.997, positives fire [1.00, 1.00], |delta|/|h| 0.952, negatives mined 19.0 from history 23.4, earlier detectors re-solved 50, merged into an earlier switch 51, theta1 mean 0.45 max 0.52
+edited 800 / 10000  mean |d| 6.9  at clamp 0.70  p(train) nan
+  step: 100 edits, neurons used 469, realised 0.993, positives fire [1.00, 1.00], |delta|/|h| 0.908, negatives mined 22.5 from history 24.6, earlier detectors re-solved 47, merged into an earlier switch 49, theta1 mean 0.46 max 0.55
+edited 900 / 10000  mean |d| 6.9  at clamp 0.63  p(train) nan
+  step: 100 edits, neurons used 525, realised 0.991, positives fire [1.00, 1.00], |delta|/|h| 0.850, negatives mined 21.5 from history 23.4, earlier detectors re-solved 58, merged into an earlier switch 44, theta1 mean 0.45 max 0.51
+edited 1000 / 10000  mean |d| 6.1  at clamp 0.64  p(train) nan
+  step: 100 edits, neurons used 576, realised 1.004, positives fire [1.00, 1.00], |delta|/|h| 1.022, negatives mined 13.0 from history 27.6, earlier detectors re-solved 61, merged into an earlier switch 49, theta1 mean 0.45 max 0.54
+edited 1100 / 10000  mean |d| 7.4  at clamp 0.65  p(train) nan
+  step: 100 edits, neurons used 644, realised 0.995, positives fire [1.00, 1.00], |delta|/|h| 0.828, negatives mined 15.1 from history 28.4, earlier detectors re-solved 76, merged into an earlier switch 32, theta1 mean 0.45 max 0.61
+edited 1200 / 10000  mean |d| 5.8  at clamp 0.81  p(train) nan
+  step: 100 edits, neurons used 697, realised 0.998, positives fire [1.00, 1.00], |delta|/|h| 0.837, negatives mined 15.2 from history 27.6, earlier detectors re-solved 56, merged into an earlier switch 47, theta1 mean 0.45 max 0.54
+edited 1300 / 10000  mean |d| 6.1  at clamp 0.62  p(train) nan
+  step: 100 edits, neurons used 761, realised 1.001, positives fire [1.00, 1.00], |delta|/|h| 0.830, negatives mined 18.1 from history 28.2, earlier detectors re-solved 71, merged into an earlier switch 36, theta1 mean 0.45 max 0.51
+edited 1400 / 10000  mean |d| 5.9  at clamp 0.82  p(train) nan
+  step: 100 edits, neurons used 820, realised 1.002, positives fire [1.00, 1.00], |delta|/|h| 0.811, negatives mined 22.6 from history 31.5, earlier detectors re-solved 88, merged into an earlier switch 41, theta1 mean 0.46 max 0.66
+edited 1500 / 10000  mean |d| 5.9  at clamp 0.66  p(train) nan
+  step: 100 edits, neurons used 879, realised 1.005, positives fire [1.00, 1.00], |delta|/|h| 0.915, negatives mined 16.7 from history 31.3, earlier detectors re-solved 76, merged into an earlier switch 41, theta1 mean 0.46 max 0.64
+edited 1600 / 10000  mean |d| 6.8  at clamp 0.73  p(train) nan
+  step: 100 edits, neurons used 935, realised 0.988, positives fire [1.00, 1.00], |delta|/|h| 0.919, negatives mined 12.8 from history 31.9, earlier detectors re-solved 105, merged into an earlier switch 44, theta1 mean 0.47 max 0.87
+edited 1700 / 10000  mean |d| 6.7  at clamp 0.66  p(train) nan
+  step: 100 edits, neurons used 978, realised 0.996, positives fire [1.00, 1.00], |delta|/|h| 0.993, negatives mined 18.2 from history 27.9, earlier detectors re-solved 87, merged into an earlier switch 57, theta1 mean 0.45 max 0.69
+edited 1800 / 10000  mean |d| 6.9  at clamp 0.55  p(train) nan
+  step: 100 edits, neurons used 1042, realised 0.999, positives fire [1.00, 1.00], |delta|/|h| 0.840, negatives mined 15.5 from history 28.8, earlier detectors re-solved 102, merged into an earlier switch 36, theta1 mean 0.45 max 0.55
+edited 1900 / 10000  mean |d| 6.0  at clamp 0.79  p(train) nan
+  step: 100 edits, neurons used 1099, realised 0.998, positives fire [1.00, 1.00], |delta|/|h| 0.857, negatives mined 19.4 from history 34.6, earlier detectors re-solved 93, merged into an earlier switch 43, theta1 mean 0.45 max 0.56
+edited 2000 / 10000  mean |d| 6.2  at clamp 0.73  p(train) nan
+  step: 100 edits, neurons used 1157, realised 1.000, positives fire [1.00, 1.00], |delta|/|h| 0.878, negatives mined 12.8 from history 27.7, earlier detectors re-solved 85, merged into an earlier switch 42, theta1 mean 0.45 max 0.66
+edited 2100 / 10000  mean |d| 6.5  at clamp 0.73  p(train) nan
+  step: 100 edits, neurons used 1218, realised 0.996, positives fire [1.00, 1.00], |delta|/|h| 0.859, negatives mined 17.1 from history 32.1, earlier detectors re-solved 99, merged into an earlier switch 39, theta1 mean 0.46 max 0.80
+edited 2200 / 10000  mean |d| 6.3  at clamp 0.75  p(train) nan
+  step: 100 edits, neurons used 1273, realised 0.991, positives fire [1.00, 1.00], |delta|/|h| 0.857, negatives mined 18.4 from history 34.7, earlier detectors re-solved 95, merged into an earlier switch 45, theta1 mean 0.45 max 0.57
+edited 2300 / 10000  mean |d| 6.2  at clamp 0.70  p(train) nan
+  step: 100 edits, neurons used 1329, realised 0.989, positives fire [1.00, 1.00], |delta|/|h| 0.858, negatives mined 19.4 from history 33.1, earlier detectors re-solved 96, merged into an earlier switch 44, theta1 mean 0.45 max 0.55
+edited 2400 / 10000  mean |d| 6.3  at clamp 0.68  p(train) nan
+  step: 100 edits, neurons used 1390, realised 0.994, positives fire [1.00, 1.00], |delta|/|h| 0.883, negatives mined 17.8 from history 33.0, earlier detectors re-solved 116, merged into an earlier switch 39, theta1 mean 0.45 max 0.49
+edited 2500 / 10000  mean |d| 6.5  at clamp 0.76  p(train) nan
+  step: 100 edits, neurons used 1431, realised 0.991, positives fire [1.00, 1.00], |delta|/|h| 0.985, negatives mined 11.4 from history 28.5, earlier detectors re-solved 65, merged into an earlier switch 59, theta1 mean 0.45 max 0.46
+edited 2600 / 10000  mean |d| 7.2  at clamp 0.56  p(train) nan
+  step: 100 edits, neurons used 1488, realised 1.000, positives fire [1.00, 1.00], |delta|/|h| 0.893, negatives mined 19.1 from history 31.7, earlier detectors re-solved 103, merged into an earlier switch 43, theta1 mean 0.45 max 0.60
+edited 2700 / 10000  mean |d| 6.9  at clamp 0.67  p(train) nan
+  step: 100 edits, neurons used 1539, realised 0.997, positives fire [1.00, 1.00], |delta|/|h| 0.934, negatives mined 16.4 from history 37.5, earlier detectors re-solved 76, merged into an earlier switch 49, theta1 mean 0.45 max 0.49
+edited 2800 / 10000  mean |d| 6.8  at clamp 0.63  p(train) nan
+  step: 100 edits, neurons used 1595, realised 0.999, positives fire [1.00, 1.00], |delta|/|h| 0.897, negatives mined 19.1 from history 28.7, earlier detectors re-solved 106, merged into an earlier switch 44, theta1 mean 0.45 max 0.58
+edited 2900 / 10000  mean |d| 6.6  at clamp 0.68  p(train) nan
+  step: 100 edits, neurons used 1644, realised 0.993, positives fire [1.00, 1.00], |delta|/|h| 0.928, negatives mined 17.3 from history 31.0, earlier detectors re-solved 90, merged into an earlier switch 51, theta1 mean 0.45 max 0.45
+edited 3000 / 10000  mean |d| 6.8  at clamp 0.69  p(train) nan
+  step: 100 edits, neurons used 1705, realised 0.998, positives fire [1.00, 1.00], |delta|/|h| 0.859, negatives mined 15.1 from history 32.1, earlier detectors re-solved 102, merged into an earlier switch 39, theta1 mean 0.46 max 0.80
+edited 3100 / 10000  mean |d| 6.2  at clamp 0.74  p(train) nan
+  step: 100 edits, neurons used 1766, realised 0.997, positives fire [1.00, 1.00], |delta|/|h| 0.835, negatives mined 17.3 from history 32.2, earlier detectors re-solved 113, merged into an earlier switch 39, theta1 mean 0.45 max 0.55
+edited 3200 / 10000  mean |d| 6.0  at clamp 0.73  p(train) nan
+  step: 100 edits, neurons used 1829, realised 0.995, positives fire [1.00, 1.00], |delta|/|h| 0.801, negatives mined 14.9 from history 29.4, earlier detectors re-solved 109, merged into an earlier switch 37, theta1 mean 0.45 max 0.58
+edited 3300 / 10000  mean |d| 5.7  at clamp 0.73  p(train) nan
+  step: 100 edits, neurons used 1891, realised 0.990, positives fire [1.00, 1.00], |delta|/|h| 0.924, negatives mined 19.4 from history 38.1, earlier detectors re-solved 144, merged into an earlier switch 38, theta1 mean 0.46 max 0.83
+edited 3400 / 10000  mean |d| 6.7  at clamp 0.76  p(train) nan
+  step: 100 edits, neurons used 1945, realised 0.996, positives fire [1.00, 1.00], |delta|/|h| 0.932, negatives mined 16.0 from history 31.1, earlier detectors re-solved 110, merged into an earlier switch 46, theta1 mean 0.45 max 0.49
+edited 3500 / 10000  mean |d| 6.7  at clamp 0.69  p(train) nan
+  step: 100 edits, neurons used 1995, realised 0.997, positives fire [1.00, 1.00], |delta|/|h| 0.869, negatives mined 19.9 from history 36.9, earlier detectors re-solved 81, merged into an earlier switch 50, theta1 mean 0.46 max 0.63
+edited 3600 / 10000  mean |d| 6.4  at clamp 0.61  p(train) nan
+  step: 100 edits, neurons used 2047, realised 0.999, positives fire [1.00, 1.00], |delta|/|h| 0.898, negatives mined 18.7 from history 33.7, earlier detectors re-solved 105, merged into an earlier switch 48, theta1 mean 0.46 max 0.64
+edited 3700 / 10000  mean |d| 6.5  at clamp 0.74  p(train) nan
+  step: 100 edits, neurons used 2116, realised 0.996, positives fire [1.00, 1.00], |delta|/|h| 0.841, negatives mined 16.1 from history 37.5, earlier detectors re-solved 138, merged into an earlier switch 31, theta1 mean 0.45 max 0.54
+edited 3800 / 10000  mean |d| 6.1  at clamp 0.80  p(train) nan
+  step: 100 edits, neurons used 2177, realised 0.991, positives fire [1.00, 1.00], |delta|/|h| 0.828, negatives mined 20.9 from history 33.7, earlier detectors re-solved 106, merged into an earlier switch 39, theta1 mean 0.46 max 0.80
+edited 3900 / 10000  mean |d| 6.0  at clamp 0.75  p(train) nan
+  step: 100 edits, neurons used 2235, realised 1.000, positives fire [1.00, 1.00], |delta|/|h| 0.825, negatives mined 16.2 from history 32.9, earlier detectors re-solved 151, merged into an earlier switch 42, theta1 mean 0.45 max 0.56
+edited 4000 / 10000  mean |d| 5.9  at clamp 0.68  p(train) nan
+  step: 100 edits, neurons used 2280, realised 0.990, positives fire [1.00, 1.00], |delta|/|h| 0.892, negatives mined 14.8 from history 33.0, earlier detectors re-solved 98, merged into an earlier switch 55, theta1 mean 0.46 max 0.72
+edited 4100 / 10000  mean |d| 6.1  at clamp 0.54  p(train) nan
+  step: 100 edits, neurons used 2339, realised 0.999, positives fire [1.00, 1.00], |delta|/|h| 0.884, negatives mined 16.8 from history 34.4, earlier detectors re-solved 148, merged into an earlier switch 41, theta1 mean 0.47 max 0.78
+edited 4200 / 10000  mean |d| 6.4  at clamp 0.73  p(train) nan
+  step: 100 edits, neurons used 2393, realised 0.992, positives fire [1.00, 1.00], |delta|/|h| 0.827, negatives mined 16.5 from history 32.1, earlier detectors re-solved 161, merged into an earlier switch 46, theta1 mean 0.45 max 0.59
+edited 4300 / 10000  mean |d| 6.0  at clamp 0.63  p(train) nan
+  step: 100 edits, neurons used 2454, realised 0.998, positives fire [1.00, 1.00], |delta|/|h| 0.818, negatives mined 16.1 from history 39.3, earlier detectors re-solved 163, merged into an earlier switch 39, theta1 mean 0.46 max 0.80
+edited 4400 / 10000  mean |d| 5.8  at clamp 0.71  p(train) nan
+  step: 100 edits, neurons used 2508, realised 0.997, positives fire [1.00, 1.00], |delta|/|h| 0.885, negatives mined 14.8 from history 35.1, earlier detectors re-solved 126, merged into an earlier switch 46, theta1 mean 0.45 max 0.62
+edited 4500 / 10000  mean |d| 6.6  at clamp 0.68  p(train) nan
+  step: 100 edits, neurons used 2549, realised 0.992, positives fire [1.00, 1.00], |delta|/|h| 0.937, negatives mined 25.1 from history 36.9, earlier detectors re-solved 105, merged into an earlier switch 59, theta1 mean 0.45 max 0.48
+edited 4600 / 10000  mean |d| 6.9  at clamp 0.53  p(train) nan
+  step: 100 edits, neurons used 2619, realised 0.988, positives fire [1.00, 1.00], |delta|/|h| 0.865, negatives mined 21.6 from history 36.2, earlier detectors re-solved 181, merged into an earlier switch 30, theta1 mean 0.45 max 0.53
+edited 4700 / 10000  mean |d| 6.0  at clamp 0.82  p(train) nan
+  step: 100 edits, neurons used 2684, realised 0.994, positives fire [1.00, 1.00], |delta|/|h| 0.855, negatives mined 20.2 from history 38.4, earlier detectors re-solved 161, merged into an earlier switch 35, theta1 mean 0.45 max 0.58
+edited 4800 / 10000  mean |d| 6.1  at clamp 0.79  p(train) nan
+  step: 100 edits, neurons used 2738, realised nan, positives fire [1.00, 1.00], |delta|/|h| 0.865, negatives mined 15.2 from history 33.5, earlier detectors re-solved 131, merged into an earlier switch 46, theta1 mean 0.45 max 0.64
+edited 4900 / 10000  mean |d| 6.4  at clamp 0.70  p(train) nan
+  step: 100 edits, neurons used 2799, realised 0.996, positives fire [1.00, 1.00], |delta|/|h| 0.837, negatives mined 18.2 from history 34.1, earlier detectors re-solved 169, merged into an earlier switch 39, theta1 mean 0.45 max 0.59
+edited 5000 / 10000  mean |d| 6.0  at clamp 0.75  p(train) nan
+  step: 100 edits, neurons used 2850, realised 0.996, positives fire [1.00, 1.00], |delta|/|h| 0.890, negatives mined 16.0 from history 37.5, earlier detectors re-solved 140, merged into an earlier switch 49, theta1 mean 0.45 max 0.54
+edited 5100 / 10000  mean |d| 6.5  at clamp 0.68  p(train) nan
+  step: 100 edits, neurons used 2908, realised 0.994, positives fire [1.00, 1.00], |delta|/|h| 0.829, negatives mined 18.8 from history 39.5, earlier detectors re-solved 154, merged into an earlier switch 42, theta1 mean 0.45 max 0.61
+edited 5200 / 10000  mean |d| 6.1  at clamp 0.69  p(train) nan
+  step: 100 edits, neurons used 2961, realised 0.998, positives fire [1.00, 1.00], |delta|/|h| 0.954, negatives mined 19.8 from history 38.4, earlier detectors re-solved 166, merged into an earlier switch 47, theta1 mean 0.46 max 0.80
+edited 5300 / 10000  mean |d| 7.1  at clamp 0.69  p(train) nan
+  step: 100 edits, neurons used 3019, realised 0.994, positives fire [1.00, 1.00], |delta|/|h| 0.836, negatives mined 15.8 from history 36.1, earlier detectors re-solved 166, merged into an earlier switch 42, theta1 mean 0.45 max 0.53
+edited 5400 / 10000  mean |d| 6.0  at clamp 0.71  p(train) nan
+  step: 100 edits, neurons used 3086, realised 1.000, positives fire [1.00, 1.00], |delta|/|h| 0.831, negatives mined 18.3 from history 38.8, earlier detectors re-solved 170, merged into an earlier switch 33, theta1 mean 0.45 max 0.46
+edited 5500 / 10000  mean |d| 5.9  at clamp 0.79  p(train) nan
+  step: 100 edits, neurons used 3133, realised 0.993, positives fire [1.00, 1.00], |delta|/|h| 0.898, negatives mined 16.7 from history 42.8, earlier detectors re-solved 148, merged into an earlier switch 53, theta1 mean 0.45 max 0.55
+edited 5600 / 10000  mean |d| 6.3  at clamp 0.56  p(train) nan
+  step: 100 edits, neurons used 3190, realised 0.998, positives fire [1.00, 1.00], |delta|/|h| 0.902, negatives mined 18.2 from history 39.1, earlier detectors re-solved 139, merged into an earlier switch 43, theta1 mean 0.45 max 0.65
+edited 5700 / 10000  mean |d| 6.5  at clamp 0.74  p(train) nan
+  step: 100 edits, neurons used 3245, realised 0.991, positives fire [1.00, 1.00], |delta|/|h| 0.864, negatives mined 15.5 from history 35.0, earlier detectors re-solved 116, merged into an earlier switch 45, theta1 mean 0.45 max 0.55
+edited 5800 / 10000  mean |d| 6.2  at clamp 0.70  p(train) nan
+  step: 100 edits, neurons used 3305, realised 0.995, positives fire [1.00, 1.00], |delta|/|h| 0.836, negatives mined 14.3 from history 37.6, earlier detectors re-solved 166, merged into an earlier switch 40, theta1 mean 0.45 max 0.55
+edited 5900 / 10000  mean |d| 6.0  at clamp 0.73  p(train) nan
+  step: 100 edits, neurons used 3351, realised 0.991, positives fire [1.00, 1.00], |delta|/|h| 0.892, negatives mined 20.3 from history 41.2, earlier detectors re-solved 100, merged into an earlier switch 54, theta1 mean 0.45 max 0.66
+edited 6000 / 10000  mean |d| 6.5  at clamp 0.56  p(train) nan
+  step: 100 edits, neurons used 3413, realised 0.995, positives fire [1.00, 1.00], |delta|/|h| 0.856, negatives mined 17.5 from history 35.8, earlier detectors re-solved 145, merged into an earlier switch 38, theta1 mean 0.45 max 0.57
+edited 6100 / 10000  mean |d| 6.2  at clamp 0.75  p(train) nan
+  step: 100 edits, neurons used 3475, realised 0.997, positives fire [1.00, 1.00], |delta|/|h| 0.837, negatives mined 23.4 from history 41.5, earlier detectors re-solved 184, merged into an earlier switch 38, theta1 mean 0.46 max 0.79
+edited 6200 / 10000  mean |d| 5.9  at clamp 0.74  p(train) nan
+  step: 100 edits, neurons used 3540, realised 0.992, positives fire [1.00, 1.00], |delta|/|h| 0.854, negatives mined 14.0 from history 37.1, earlier detectors re-solved 187, merged into an earlier switch 35, theta1 mean 0.45 max 0.56
+edited 6300 / 10000  mean |d| 6.2  at clamp 0.77  p(train) nan
+  step: 100 edits, neurons used 3601, realised 0.998, positives fire [1.00, 1.00], |delta|/|h| 0.866, negatives mined 19.9 from history 37.6, earlier detectors re-solved 182, merged into an earlier switch 39, theta1 mean 0.45 max 0.50
+edited 6400 / 10000  mean |d| 6.3  at clamp 0.78  p(train) nan
+  step: 100 edits, neurons used 3641, realised 0.993, positives fire [1.00, 1.00], |delta|/|h| 0.953, negatives mined 20.9 from history 41.6, earlier detectors re-solved 138, merged into an earlier switch 60, theta1 mean 0.45 max 0.49
+edited 6500 / 10000  mean |d| 6.6  at clamp 0.53  p(train) nan
+  step: 100 edits, neurons used 3696, realised 0.995, positives fire [1.00, 1.00], |delta|/|h| 0.850, negatives mined 21.6 from history 40.1, earlier detectors re-solved 208, merged into an earlier switch 45, theta1 mean 0.50 max 0.90
+edited 6600 / 10000  mean |d| 6.0  at clamp 0.69  p(train) nan
+  step: 100 edits, neurons used 3763, realised 0.992, positives fire [1.00, 1.00], |delta|/|h| 0.831, negatives mined 18.1 from history 40.1, earlier detectors re-solved 214, merged into an earlier switch 33, theta1 mean 0.45 max 0.50
+edited 6700 / 10000  mean |d| 6.0  at clamp 0.81  p(train) nan
+  step: 100 edits, neurons used 3821, realised 1.002, positives fire [1.00, 1.00], |delta|/|h| 0.909, negatives mined 20.5 from history 41.2, earlier detectors re-solved 198, merged into an earlier switch 42, theta1 mean 0.47 max 0.90
+edited 6800 / 10000  mean |d| 6.5  at clamp 0.78  p(train) nan
+  step: 100 edits, neurons used 3883, realised 0.997, positives fire [1.00, 1.00], |delta|/|h| 0.877, negatives mined 24.8 from history 40.5, earlier detectors re-solved 207, merged into an earlier switch 38, theta1 mean 0.47 max 0.90
+edited 6900 / 10000  mean |d| 6.3  at clamp 0.77  p(train) nan
+  step: 100 edits, neurons used 3936, realised 0.999, positives fire [1.00, 1.00], |delta|/|h| 0.932, negatives mined 17.8 from history 37.1, earlier detectors re-solved 156, merged into an earlier switch 47, theta1 mean 0.45 max 0.74
+edited 7000 / 10000  mean |d| 7.0  at clamp 0.64  p(train) nan
+  step: 100 edits, neurons used 3980, realised 0.990, positives fire [1.00, 1.00], |delta|/|h| 0.911, negatives mined 17.0 from history 32.4, earlier detectors re-solved 154, merged into an earlier switch 56, theta1 mean 0.45 max 0.49
+edited 7100 / 10000  mean |d| 6.7  at clamp 0.56  p(train) nan
+  step: 100 edits, neurons used 4054, realised 0.996, positives fire [1.00, 1.00], |delta|/|h| 0.806, negatives mined 19.2 from history 36.6, earlier detectors re-solved 255, merged into an earlier switch 26, theta1 mean 0.45 max 0.53
+edited 7200 / 10000  mean |d| 5.8  at clamp 0.80  p(train) nan
+  step: 100 edits, neurons used 4100, realised 1.000, positives fire [1.00, 1.00], |delta|/|h| 0.868, negatives mined 17.9 from history 38.4, earlier detectors re-solved 141, merged into an earlier switch 54, theta1 mean 0.45 max 0.56
+edited 7300 / 10000  mean |d| 6.3  at clamp 0.56  p(train) nan
+  step: 100 edits, neurons used 4163, realised 0.998, positives fire [1.00, 1.00], |delta|/|h| 0.843, negatives mined 21.3 from history 43.6, earlier detectors re-solved 219, merged into an earlier switch 37, theta1 mean 0.46 max 0.68
+edited 7400 / 10000  mean |d| 5.9  at clamp 0.73  p(train) nan
+  step: 100 edits, neurons used 4215, realised 0.991, positives fire [1.00, 1.00], |delta|/|h| 0.890, negatives mined 22.0 from history 38.7, earlier detectors re-solved 208, merged into an earlier switch 48, theta1 mean 0.45 max 0.69
+edited 7500 / 10000  mean |d| 6.6  at clamp 0.67  p(train) nan
+  step: 100 edits, neurons used 4273, realised 0.994, positives fire [1.00, 1.00], |delta|/|h| 0.858, negatives mined 19.4 from history 38.1, earlier detectors re-solved 260, merged into an earlier switch 42, theta1 mean 0.46 max 0.64
+edited 7600 / 10000  mean |d| 6.2  at clamp 0.77  p(train) nan
+  step: 100 edits, neurons used 4331, realised 1.002, positives fire [1.00, 1.00], |delta|/|h| 0.955, negatives mined 13.8 from history 40.9, earlier detectors re-solved 188, merged into an earlier switch 42, theta1 mean 0.45 max 0.52
+edited 7700 / 10000  mean |d| 6.9  at clamp 0.69  p(train) nan
+  step: 100 edits, neurons used 4392, realised nan, positives fire [1.00, 1.00], |delta|/|h| 0.854, negatives mined 20.9 from history 40.6, earlier detectors re-solved 213, merged into an earlier switch 39, theta1 mean 0.46 max 0.68
+edited 7800 / 10000  mean |d| 6.2  at clamp 0.71  p(train) nan
+  step: 100 edits, neurons used 4437, realised 0.985, positives fire [1.00, 1.00], |delta|/|h| 0.918, negatives mined 32.6 from history 46.4, earlier detectors re-solved 179, merged into an earlier switch 55, theta1 mean 0.45 max 0.57
+edited 7900 / 10000  mean |d| 6.7  at clamp 0.57  p(train) nan
+  step: 100 edits, neurons used 4499, realised 1.004, positives fire [1.00, 1.00], |delta|/|h| 0.837, negatives mined 14.1 from history 34.7, earlier detectors re-solved 189, merged into an earlier switch 38, theta1 mean 0.45 max 0.57
+edited 8000 / 10000  mean |d| 6.1  at clamp 0.75  p(train) nan
+  step: 100 edits, neurons used 4543, realised 0.996, positives fire [1.00, 1.00], |delta|/|h| 0.905, negatives mined 18.5 from history 40.2, earlier detectors re-solved 158, merged into an earlier switch 56, theta1 mean 0.45 max 0.55
+edited 8100 / 10000  mean |d| 6.7  at clamp 0.60  p(train) nan
+  step: 100 edits, neurons used 4616, realised 0.997, positives fire [1.00, 1.00], |delta|/|h| 0.808, negatives mined 19.3 from history 40.6, earlier detectors re-solved 243, merged into an earlier switch 27, theta1 mean 0.46 max 0.72
+edited 8200 / 10000  mean |d| 6.0  at clamp 0.85  p(train) nan
+  step: 100 edits, neurons used 4671, realised 0.993, positives fire [1.00, 1.00], |delta|/|h| 0.917, negatives mined 18.4 from history 38.1, earlier detectors re-solved 206, merged into an earlier switch 45, theta1 mean 0.45 max 0.62
+edited 8300 / 10000  mean |d| 6.6  at clamp 0.72  p(train) nan
+  step: 100 edits, neurons used 4734, realised 0.994, positives fire [1.00, 1.00], |delta|/|h| 0.825, negatives mined 22.1 from history 44.0, earlier detectors re-solved 231, merged into an earlier switch 37, theta1 mean 0.46 max 0.74
+edited 8400 / 10000  mean |d| 5.9  at clamp 0.74  p(train) nan
+  step: 100 edits, neurons used 4794, realised 0.989, positives fire [1.00, 1.00], |delta|/|h| 0.893, negatives mined 25.1 from history 44.1, earlier detectors re-solved 214, merged into an earlier switch 40, theta1 mean 0.46 max 0.63
+edited 8500 / 10000  mean |d| 6.5  at clamp 0.74  p(train) nan
+  step: 100 edits, neurons used 4841, realised 0.996, positives fire [1.00, 1.00], |delta|/|h| 0.955, negatives mined 22.9 from history 41.7, earlier detectors re-solved 194, merged into an earlier switch 53, theta1 mean 0.47 max 0.90
+edited 8600 / 10000  mean |d| 7.1  at clamp 0.62  p(train) nan
+  step: 100 edits, neurons used 4904, realised 0.994, positives fire [1.00, 1.00], |delta|/|h| 0.839, negatives mined 17.3 from history 39.0, earlier detectors re-solved 256, merged into an earlier switch 37, theta1 mean 0.45 max 0.53
+edited 8700 / 10000  mean |d| 6.0  at clamp 0.77  p(train) nan
+  step: 100 edits, neurons used 4960, realised 0.991, positives fire [1.00, 1.00], |delta|/|h| 0.849, negatives mined 15.9 from history 40.8, earlier detectors re-solved 244, merged into an earlier switch 44, theta1 mean 0.46 max 0.73
+edited 8800 / 10000  mean |d| 6.1  at clamp 0.71  p(train) nan
+  step: 100 edits, neurons used 5017, realised 0.995, positives fire [1.00, 1.00], |delta|/|h| 0.902, negatives mined 20.5 from history 44.8, earlier detectors re-solved 258, merged into an earlier switch 43, theta1 mean 0.45 max 0.53
+edited 8900 / 10000  mean |d| 6.5  at clamp 0.69  p(train) nan
+  step: 100 edits, neurons used 5073, realised nan, positives fire [1.00, 1.00], |delta|/|h| 0.881, negatives mined 16.7 from history 42.2, earlier detectors re-solved 248, merged into an earlier switch 44, theta1 mean 0.45 max 0.54
+edited 9000 / 10000  mean |d| 6.5  at clamp 0.68  p(train) nan
+  step: 100 edits, neurons used 5129, realised nan, positives fire [1.00, 1.00], |delta|/|h| 0.865, negatives mined 19.4 from history 42.3, earlier detectors re-solved 235, merged into an earlier switch 44, theta1 mean 0.45 max 0.45
+edited 9100 / 10000  mean |d| 6.2  at clamp 0.69  p(train) nan
+  step: 100 edits, neurons used 5192, realised 0.992, positives fire [1.00, 1.00], |delta|/|h| 0.854, negatives mined 17.6 from history 42.7, earlier detectors re-solved 274, merged into an earlier switch 37, theta1 mean 0.46 max 0.80
+edited 9200 / 10000  mean |d| 6.1  at clamp 0.81  p(train) nan
+  step: 100 edits, neurons used 5247, realised 0.993, positives fire [1.00, 1.00], |delta|/|h| 0.902, negatives mined 13.7 from history 40.0, earlier detectors re-solved 283, merged into an earlier switch 45, theta1 mean 0.45 max 0.56
+edited 9300 / 10000  mean |d| 6.5  at clamp 0.64  p(train) nan
+  step: 100 edits, neurons used 5297, realised 0.993, positives fire [1.00, 1.00], |delta|/|h| 0.906, negatives mined 20.3 from history 35.9, earlier detectors re-solved 208, merged into an earlier switch 50, theta1 mean 0.45 max 0.60
+edited 9400 / 10000  mean |d| 6.7  at clamp 0.61  p(train) nan
+  step: 100 edits, neurons used 5356, realised 0.993, positives fire [1.00, 1.00], |delta|/|h| 0.876, negatives mined 16.3 from history 39.5, earlier detectors re-solved 248, merged into an earlier switch 41, theta1 mean 0.45 max 0.55
+edited 9500 / 10000  mean |d| 6.4  at clamp 0.74  p(train) nan
+  step: 100 edits, neurons used 5408, realised 0.990, positives fire [1.00, 1.00], |delta|/|h| 0.969, negatives mined 15.1 from history 39.2, earlier detectors re-solved 241, merged into an earlier switch 48, theta1 mean 0.45 max 0.63
+edited 9600 / 10000  mean |d| 7.0  at clamp 0.65  p(train) nan
+  step: 100 edits, neurons used 5460, realised 0.989, positives fire [1.00, 1.00], |delta|/|h| 0.885, negatives mined 15.5 from history 42.1, earlier detectors re-solved 259, merged into an earlier switch 48, theta1 mean 0.45 max 0.59
+edited 9700 / 10000  mean |d| 6.4  at clamp 0.68  p(train) nan
+  step: 100 edits, neurons used 5529, realised 0.999, positives fire [1.00, 1.00], |delta|/|h| 0.820, negatives mined 17.5 from history 37.8, earlier detectors re-solved 270, merged into an earlier switch 31, theta1 mean 0.45 max 0.56
+edited 9800 / 10000  mean |d| 6.0  at clamp 0.82  p(train) nan
+  step: 100 edits, neurons used 5587, realised 0.989, positives fire [1.00, 1.00], |delta|/|h| 0.873, negatives mined 18.9 from history 43.6, earlier detectors re-solved 293, merged into an earlier switch 42, theta1 mean 0.46 max 0.74
+edited 9900 / 10000  mean |d| 6.4  at clamp 0.73  p(train) nan
+  step: 100 edits, neurons used 5662, realised 0.997, positives fire [1.00, 1.00], |delta|/|h| 0.793, negatives mined 13.9 from history 39.6, earlier detectors re-solved 302, merged into an earlier switch 25, theta1 mean 0.45 max 0.48
+edited 10000 / 10000  mean |d| 5.6  at clamp 0.85  p(train) nan
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / alphaedit: 2000 edits (minted 0)
+all      rewrite  99.71  paraphrase  93.71  neighborhood  39.89  rewrite_str  98.75  paraphrase_str  87.15  neigh_agree  92.07  neigh_agree1  83.00  neigh_fmt  49.12
+unlexicalised objects  n= 424 rewrite  99.14  paraphrase  93.84  neighborhood  38.98  rewrite_str  95.52  paraphrase_str  80.42  neigh_agree  92.07  neigh_agree1  83.25  neigh_fmt  48.02
+other objects          n=1576 rewrite  99.86  paraphrase  93.68  neighborhood  40.14  rewrite_str  99.62  paraphrase_str  88.96  neigh_agree  92.08  neigh_agree1  82.93  neigh_fmt  49.41
+done

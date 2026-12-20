@@ -1,0 +1,8 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 447.52it/s]
+layer 4: keys (14336, 10000), null dims of P 14310, columns for 40 / 60 / 90% of the energy: 721 / 1716 / 4892
+layer 5: keys (14336, 10000), null dims of P 14299, columns for 40 / 60 / 90% of the energy: 534 / 1403 / 4493
+layer 6: keys (14336, 10000), null dims of P 14285, columns for 40 / 60 / 90% of the energy: 315 / 1007 / 3952
+layer 7: keys (14336, 10000), null dims of P 14283, columns for 40 / 60 / 90% of the energy: 200 / 737 / 3494
+layer 8: keys (14336, 10000), null dims of P 14267, columns for 40 / 60 / 90% of the energy: 148 / 606 / 3211
+done /home/coder/HERMIT/data/Llama-3.1-8B-Instruct/suit_U.pt

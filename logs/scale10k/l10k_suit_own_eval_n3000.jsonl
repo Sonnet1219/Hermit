@@ -1,0 +1,600 @@
+{"case_id": 0, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.239727405237411, "consistency": 0.19116838100611783}
+{"case_id": 6, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 12, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 18, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 23, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 28, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 33, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 38, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 44, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 49, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 54, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.136882579364188, "consistency": 0.3924640672667415}
+{"case_id": 59, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 64, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 71, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 76, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 81, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 86, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 92, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 97, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 102, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 0.0, "neighborhood": 0.8}
+{"case_id": 107, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.370429311315642, "consistency": 0.28765420733384367}
+{"case_id": 112, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 118, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 0.0, "neighborhood": 1.0}
+{"case_id": 123, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 129, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 134, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 139, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 144, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 149, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 154, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 160, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9, "fluency": 6.185482021312803, "consistency": 0.42521698395281915}
+{"case_id": 165, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 170, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 176, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 181, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 186, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 191, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 0.0, "neighborhood": 0.9}
+{"case_id": 197, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 203, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 208, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 213, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.322363777773864, "consistency": 0.3870437211974973}
+{"case_id": 218, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 223, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 229, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.4}
+{"case_id": 234, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 239, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 244, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 249, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 255, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 260, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 265, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7, "fluency": 6.3430427573213795, "consistency": 0.3386604871913832}
+{"case_id": 271, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 276, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 281, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 0.0, "neighborhood": 0.8}
+{"case_id": 287, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 292, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 297, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 302, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 307, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 312, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 318, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 5.727466470419771, "consistency": 0.3067006522327159}
+{"case_id": 323, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 328, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 333, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 338, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 343, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 348, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 353, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.3}
+{"case_id": 358, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 363, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 368, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5, "fluency": 6.340866088794026, "consistency": 0.3126014550687497}
+{"case_id": 373, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 378, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 383, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 388, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 393, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 398, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 403, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 408, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 413, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.2}
+{"case_id": 419, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 5.979582247139232, "consistency": 0.3016830236697863}
+{"case_id": 424, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 429, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 434, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 439, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 444, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 449, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 454, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 459, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 0.0, "paraphrase": 0.0, "rewrite_str": 0.0, "neighborhood": 1.0}
+{"case_id": 464, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 469, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.2, "fluency": 6.288937848831816, "consistency": 0.2879606774573429}
+{"case_id": 474, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.1}
+{"case_id": 479, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 484, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 490, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 495, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 501, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 507, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 512, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 517, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 522, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.286090017469952, "consistency": 0.33189362431448316}
+{"case_id": 527, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 533, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 538, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 543, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 549, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 554, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 560, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 0.0, "neighborhood": 1.0}
+{"case_id": 565, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 570, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 575, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 0.0, "neighborhood": 0.8, "fluency": 6.1308023050050995, "consistency": 0.31484312980424484}
+{"case_id": 580, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 585, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.3}
+{"case_id": 590, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 0.0, "neighborhood": 1.0}
+{"case_id": 596, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 602, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 607, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 612, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 617, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 623, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 628, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.357463268210852, "consistency": 0.26811152304278657}
+{"case_id": 633, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 638, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 643, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 648, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.3}
+{"case_id": 653, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 658, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 663, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 668, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 673, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 678, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5, "fluency": 6.127588855986214, "consistency": 0.2606035279605028}
+{"case_id": 683, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 688, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 694, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 700, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 706, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 711, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 718, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 724, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 729, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.2}
+{"case_id": 734, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8, "fluency": 6.469539702132283, "consistency": 0.3418282938035259}
+{"case_id": 739, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 744, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 750, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 755, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 760, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 765, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 0.0, "paraphrase": 0.0, "rewrite_str": 0.0, "neighborhood": 1.0}
+{"case_id": 770, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 775, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 780, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 786, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9, "fluency": 6.352187495684711, "consistency": 0.33317224120519456}
+{"case_id": 791, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 797, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 802, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 807, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 814, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 819, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 825, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 830, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 0.0, "neighborhood": 0.3}
+{"case_id": 835, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 840, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 0.9, "fluency": 6.392888764580591, "consistency": 0.31025471686962247}
+{"case_id": 845, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 852, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 857, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 862, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 868, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 874, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 880, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.3}
+{"case_id": 885, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 890, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 895, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.343360728665903, "consistency": 0.43513755451978015}
+{"case_id": 900, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.3}
+{"case_id": 905, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 910, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 916, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 921, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 926, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 932, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 939, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 944, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 950, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 0.0, "paraphrase": 0.5, "rewrite_str": 0.0, "neighborhood": 0.9, "fluency": 5.907526627606678, "consistency": 0.1227891388902586}
+{"case_id": 955, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 961, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 966, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 971, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 977, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 983, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 988, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 993, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 998, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1003, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.430365607320221, "consistency": 0.36654975385680605}
+{"case_id": 1009, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1014, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1019, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 1024, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1029, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1035, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1040, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1045, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1050, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1055, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7, "fluency": 6.189130499333181, "consistency": 0.44153089052259165}
+{"case_id": 1060, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1065, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 0.0, "neighborhood": 0.8}
+{"case_id": 1071, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1076, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.4}
+{"case_id": 1081, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1087, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1092, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1097, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 1102, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.4}
+{"case_id": 1108, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9, "fluency": 6.198011229275615, "consistency": 0.2863607597415797}
+{"case_id": 1113, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1119, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1124, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 1129, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1134, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 1139, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1144, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1149, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1154, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1159, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.067993605858886, "consistency": 0.25747440357920753}
+{"case_id": 1165, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1170, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1175, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1180, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1185, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1190, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 1195, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1200, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1206, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 1211, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9, "fluency": 6.056854006885372, "consistency": 0.18788579483411985}
+{"case_id": 1221, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1226, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1232, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 0.0, "neighborhood": 1.0}
+{"case_id": 1237, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 1242, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1248, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 1253, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.2}
+{"case_id": 1258, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1263, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1268, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.4, "fluency": 6.1117427826267114, "consistency": 0.32871178769115245}
+{"case_id": 1273, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1279, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1284, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1289, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 0.0, "paraphrase": 0.0, "rewrite_str": 0.0, "neighborhood": 0.9}
+{"case_id": 1294, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1299, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1305, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1310, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 1315, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1320, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.35886544123602, "consistency": 0.33167257761261987}
+{"case_id": 1327, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1332, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.4}
+{"case_id": 1338, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1343, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 0.0, "neighborhood": 0.6}
+{"case_id": 1348, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1353, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1358, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1364, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.0}
+{"case_id": 1369, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1374, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.3004842997100114, "consistency": 0.2285797778195419}
+{"case_id": 1379, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1384, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1389, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1394, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1399, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1404, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1409, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1414, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1419, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1424, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.3, "fluency": 6.356439478728113, "consistency": 0.4487583445574932}
+{"case_id": 1429, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1434, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.3}
+{"case_id": 1439, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1444, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1449, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1454, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.3}
+{"case_id": 1459, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1464, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 1469, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1474, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5, "fluency": 6.21821065380217, "consistency": 0.44690513262586123}
+{"case_id": 1479, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1484, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1489, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 1495, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 1500, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 1506, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1511, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1516, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1521, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 1526, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.8, "fluency": 6.082376072652108, "consistency": 0.3156786284669034}
+{"case_id": 1531, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1536, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1543, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1548, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 1553, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1558, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1563, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1568, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1574, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1579, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8, "fluency": 6.233154459958242, "consistency": 0.18380905336876774}
+{"case_id": 1584, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 1589, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1594, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1599, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1604, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1609, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1614, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1619, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1624, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 1629, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.2395912591461675, "consistency": 0.6528184430133465}
+{"case_id": 1636, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.3}
+{"case_id": 1641, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1646, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1652, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1659, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.2}
+{"case_id": 1664, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1669, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1674, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1679, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1684, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.368414232459856, "consistency": 0.4272664205238608}
+{"case_id": 1689, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1694, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1699, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1704, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1709, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1714, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1719, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1724, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 0.0, "paraphrase": 0.0, "rewrite_str": 0.0, "neighborhood": 1.0}
+{"case_id": 1730, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1735, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.147789807358982, "consistency": 0.27144246010322975}
+{"case_id": 1740, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1746, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1751, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1756, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1761, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1766, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1771, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1777, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 1782, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1788, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.306841967979773, "consistency": 0.47329941893578986}
+{"case_id": 1793, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1798, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1803, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1810, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1815, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1820, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.4}
+{"case_id": 1825, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.3}
+{"case_id": 1830, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1835, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1841, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8, "fluency": 6.268305179209384, "consistency": 0.4524467227896278}
+{"case_id": 1846, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.4}
+{"case_id": 1852, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 1857, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1862, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1867, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1872, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1877, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1882, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1887, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1892, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.336477989798309, "consistency": 0.3595206812978442}
+{"case_id": 1897, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1902, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 0.0, "neighborhood": 1.0}
+{"case_id": 1907, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1912, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1917, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 0.0, "paraphrase": 0.0, "rewrite_str": 0.0, "neighborhood": 1.0}
+{"case_id": 1923, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1929, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1934, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1939, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1944, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8, "fluency": 6.142685817489604, "consistency": 0.22716472408424754}
+{"case_id": 1949, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1954, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1959, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 1964, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1970, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1975, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 1980, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 1985, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 1990, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 0.0, "neighborhood": 0.8}
+{"case_id": 1995, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.277161058244131, "consistency": 0.4559385381549347}
+{"case_id": 2000, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2005, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 2010, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2016, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2021, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2026, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2031, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.2}
+{"case_id": 2036, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2041, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 2046, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9, "fluency": 6.112765465116389, "consistency": 0.3601010573749807}
+{"case_id": 2051, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2056, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 2061, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2068, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 2073, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2078, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 2083, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2088, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2093, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2098, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9, "fluency": 6.310267941195356, "consistency": 0.8163449652627229}
+{"case_id": 2103, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2108, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2113, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2118, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2124, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2129, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 2134, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2139, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 2146, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.2}
+{"case_id": 2151, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8, "fluency": 6.314004916040906, "consistency": 0.3386103967693696}
+{"case_id": 2157, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2162, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2167, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2172, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2177, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2182, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 2187, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2192, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2197, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2202, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.4, "fluency": 6.308525017843306, "consistency": 0.4914185905609854}
+{"case_id": 2207, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2212, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2217, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2222, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2227, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 2232, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2238, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 2243, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2248, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2253, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.279147489953935, "consistency": 0.21492619894954074}
+{"case_id": 2258, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2263, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 2268, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2273, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2279, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2284, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2289, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 2294, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2299, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2305, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.289482425908594, "consistency": 0.521083992826649}
+{"case_id": 2310, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2316, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2321, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2326, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2332, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.4}
+{"case_id": 2337, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2342, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2347, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2352, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2357, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.212934392021261, "consistency": 0.5349492194489796}
+{"case_id": 2363, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2368, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2373, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 2379, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2385, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2390, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2395, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2400, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2405, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2410, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.348129852712118, "consistency": 0.19360467196466935}
+{"case_id": 2415, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2420, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2425, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 2431, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2437, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2444, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2449, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2454, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2459, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2464, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8, "fluency": 6.068421232340722, "consistency": 0.2618767149187901}
+{"case_id": 2469, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2474, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 2479, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2484, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2489, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2494, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2499, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.3}
+{"case_id": 2504, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 2509, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 0.0, "paraphrase": 0.0, "rewrite_str": 0.0, "neighborhood": 1.0}
+{"case_id": 2514, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.314427832245864, "consistency": 0.2685312321631583}
+{"case_id": 2519, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2524, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2529, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2534, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2539, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 2544, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2549, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2554, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2560, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2565, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7, "fluency": 6.468223357857494, "consistency": 0.48112041577286}
+{"case_id": 2571, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2577, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2583, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 2588, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2593, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 2598, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 2603, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2608, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 0.0, "paraphrase": 0.0, "rewrite_str": 0.0, "neighborhood": 1.0}
+{"case_id": 2613, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2618, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.254887758105972, "consistency": 0.6648042594313273}
+{"case_id": 2623, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2628, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2633, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2638, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2643, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2648, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2653, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2658, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 2663, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2668, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.230324062550534, "consistency": 0.34542601889484786}
+{"case_id": 2673, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2678, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2683, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2688, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2693, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2698, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2703, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2708, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2713, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2719, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6, "fluency": 6.388116016342151, "consistency": 0.25888083313873034}
+{"case_id": 2725, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2730, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2735, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2741, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2746, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2751, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.3}
+{"case_id": 2756, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2763, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2768, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2773, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9, "fluency": 5.567301650498569, "consistency": 0.1608006981723052}
+{"case_id": 2778, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2783, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2788, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2793, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2798, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2803, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2808, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 2813, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2818, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2823, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.4, "fluency": 6.19540577489972, "consistency": 0.30402441074696585}
+{"case_id": 2828, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2833, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2838, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.4}
+{"case_id": 2843, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2848, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2853, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2858, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 2864, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2870, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.1}
+{"case_id": 2875, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.2158630382720474, "consistency": 0.3625221084320281}
+{"case_id": 2881, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 2886, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.2}
+{"case_id": 2891, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 2897, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2902, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2907, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2913, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2918, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2923, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2929, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8, "fluency": 6.2079199666966485, "consistency": 0.24505859353504159}
+{"case_id": 2934, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2939, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.7}
+{"case_id": 2944, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2949, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2955, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2960, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.8}
+{"case_id": 2965, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.5}
+{"case_id": 2970, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.4}
+{"case_id": 2975, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 2980, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9, "fluency": 6.400447301565326, "consistency": 0.5262542806956941}
+{"case_id": 2985, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 0.0, "paraphrase": 0.0, "rewrite_str": 0.0, "neighborhood": 1.0}
+{"case_id": 2990, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 2996, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 3001, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 3007, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3012, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3018, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 3024, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3030, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3035, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.012656944619545, "consistency": 0.12829588989515028}
+{"case_id": 3040, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3046, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3051, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 3056, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 3061, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 3066, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3071, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.6}
+{"case_id": 3076, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 3081, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3087, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0, "fluency": 6.456105143962729, "consistency": 0.526345643177532}
+{"case_id": 3092, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.4}
+{"case_id": 3097, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 0.9}
+{"case_id": 3102, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3107, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3113, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3118, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 0.5, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3124, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3130, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}
+{"case_id": 3135, "h_norm": 0.0, "max_norm": 0.0, "delta_norm": 0.0, "at_clamp": false, "p_full": 0.0, "rewrite": 1.0, "paraphrase": 1.0, "rewrite_str": 1.0, "neighborhood": 1.0}

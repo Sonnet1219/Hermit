@@ -1,0 +1,12 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 476.27it/s]
+Using the latest cached version of the dataset since Salesforce/wikitext couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'wikitext-103-raw-v1' at /home/coder/.cache/huggingface/datasets/Salesforce___wikitext/wikitext-103-raw-v1/0.0.0/b08601e04326c79dfdd32d625aee71d232d685c3 (last modified on Mon Oct 19 08:26:13 2026).
+256 passages, 400 far prompts, own sets for n = [1000, 2000, 3000, 5000, 7500, 10000]
+nas1000                      n   1000  passage rel median 0.1748 q99 0.4366 max 0.739 KL 0.0339 top 0.073 | far rel 0.5801 KL 1.0292 top 0.440 | own rel 0.754 | selectivity 1.3
+nas2000                      n   2000  passage rel median 0.2363 q99 0.5312 max 0.931 KL 0.0557 top 0.102 | far rel 0.6827 KL 1.4596 top 0.530 | own rel 0.821 | selectivity 1.2
+nas3000                      n   3000  passage rel median 0.2785 q99 0.5938 max 1.036 KL 0.0813 top 0.118 | far rel 0.7466 KL 1.7708 top 0.565 | own rel 0.860 | selectivity 1.2
+nas5000                      n   5000  passage rel median 0.3439 q99 0.6776 max 1.200 KL 0.1199 top 0.149 | far rel 0.8322 KL 2.0916 top 0.630 | own rel 0.929 | selectivity 1.1
+nas7500                      n   7500  passage rel median 0.4033 q99 0.7481 max 1.274 KL 0.1560 top 0.183 | far rel 0.8985 KL 2.2846 top 0.637 | own rel 0.989 | selectivity 1.1
+nas10000                     n  10000  passage rel median 0.4510 q99 0.7992 max 1.354 KL 0.1984 top 0.206 | far rel 0.9413 KL 2.3961 top 0.665 | own rel 1.015 | selectivity 1.1
+done in 1.1 min

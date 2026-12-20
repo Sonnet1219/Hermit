@@ -1,0 +1,41 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 239.21it/s]
+context templates: ['{}', 'The following is a single-choice question from a Chinese exam. {}', 'Therefore, the answer is 54.\n\nThe final. {}', 'Because the world has a finite supply of fossil fuels,. {}', 'I have a problem with my code. When I try. {}', 'You are given an integer array height of length n.. {}']
+zsre: 2000 records
+baseline memit: method memit track_hist False mom2_w 15000.0 rect_k None prune log l2n - v_lr 0.1 ly_alpha - ndb_gamma -
+editor memit: layers [4, 5, 6, 7, 8], null dims 0, clamp 0.75
+edited 100 / 2000  mean |d| 40.2  at clamp 0.40  p(train) 0.91
+edited 200 / 2000  mean |d| 26.6  at clamp 0.08  p(train) 0.91
+edited 300 / 2000  mean |d| 25.9  at clamp 0.05  p(train) 0.93
+edited 400 / 2000  mean |d| 25.0  at clamp 0.04  p(train) 0.90
+edited 500 / 2000  mean |d| 23.9  at clamp 0.04  p(train) 0.94
+edited 600 / 2000  mean |d| 22.3  at clamp 0.01  p(train) 0.88
+edited 700 / 2000  mean |d| 25.3  at clamp 0.02  p(train) 0.93
+edited 800 / 2000  mean |d| 27.8  at clamp 0.07  p(train) 0.91
+edited 900 / 2000  mean |d| 24.4  at clamp 0.13  p(train) 0.90
+edited 1000 / 2000  mean |d| 26.7  at clamp 0.01  p(train) 0.91
+edited 1100 / 2000  mean |d| 21.4  at clamp 0.01  p(train) 0.93
+edited 1200 / 2000  mean |d| 25.7  at clamp 0.02  p(train) 0.93
+edited 1300 / 2000  mean |d| 23.9  at clamp 0.01  p(train) 0.92
+edited 1400 / 2000  mean |d| 25.9  at clamp 0.08  p(train) 0.90
+edited 1500 / 2000  mean |d| 21.1  at clamp 0.04  p(train) 0.94
+edited 1600 / 2000  mean |d| 24.8  at clamp 0.02  p(train) 0.92
+edited 1700 / 2000  mean |d| 24.1  at clamp 0.02  p(train) 0.91
+edited 1800 / 2000  mean |d| 26.8  at clamp 0.04  p(train) 0.88
+edited 1900 / 2000  mean |d| 27.8  at clamp 0.08  p(train) 0.94
+edited 2000 / 2000  mean |d| 26.0  at clamp 0.02  p(train) 0.91
+PRUNE (log): 5 singular values restrained over 5 layers; largest original 8.42
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / memit: 2000 records evaluated
+all      rewrite  94.91  paraphrase  87.52  neighborhood  47.44  rewrite_str  84.60  paraphrase_str  69.85  neigh_agree  72.14  neigh_agree1  12.25  neigh_fmt  43.28
+done

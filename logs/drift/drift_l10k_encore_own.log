@@ -1,0 +1,10 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 272.39it/s]
+256 passages, 400 far prompts, own sets for n = [1000, 2000, 3000, 5000, 7500, 10000]
+encore1000                   n   1000  passage rel median 0.0779 q99 0.2604 max 0.553 KL 0.0124 top 0.044 | far rel 0.4150 KL 0.5421 top 0.302 | own rel 0.565 | selectivity 1.4
+encore2000                   n   2000  passage rel median 0.1121 q99 0.3561 max 0.735 KL 0.0262 top 0.060 | far rel 0.5591 KL 1.0067 top 0.425 | own rel 0.683 | selectivity 1.2
+encore3000                   n   3000  passage rel median 0.1396 q99 0.4439 max 0.925 KL 0.0469 top 0.085 | far rel 0.6808 KL 1.5097 top 0.535 | own rel 0.781 | selectivity 1.1
+encore5000                   n   5000  passage rel median 0.1861 q99 0.5795 max 1.349 KL 0.0908 top 0.116 | far rel 0.8799 KL 2.1263 top 0.665 | own rel 0.944 | selectivity 1.1
+encore7500                   n   7500  passage rel median 0.2388 q99 0.7366 max 1.818 KL 0.1623 top 0.159 | far rel 1.0962 KL 2.8134 top 0.717 | own rel 1.170 | selectivity 1.1
+encore10000                  n  10000  passage rel median 0.2895 q99 0.8800 max 2.238 KL 0.2317 top 0.181 | far rel 1.2987 KL 3.0732 top 0.745 | own rel 1.336 | selectivity 1.0
+done in 0.4 min

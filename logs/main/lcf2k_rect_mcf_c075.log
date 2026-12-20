@@ -1,0 +1,50 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 424.90it/s]
+The module name  (originally ) is not a valid Python identifier. Please rename the original module to avoid import issues.
+context templates: ['{}', 'The eoq of a firm is a key decision maker who. {}', 'Therefore fetisch(0,0)\n```\nThis code. {}', 'Because geschichten of this type was not uncommon in the late. {}', 'I aalborg |  |  |  |\n| . {}', 'You echang\nThe following are the possible answers to the. {}']
+mcf: 2000 records, minted 0 (0.00%)
+minted 0 distinct entities
+baseline memit: method memit z_mode alphaedit mpes None track_hist False mom2_w 15000.0 l2n [0.273, 0.39, 0.474, 0.505, 0.564]
+AlphaEdit layers [4, 5, 6, 7, 8], null dims 0, clamp 0.75, hist_family False, neg 0
+/home/coder/editTheFact/subst_edit/src/se/alphaedit.py:498: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  info.update({"delta_norm": float(delta.norm()), "at_clamp": bool(delta.norm() >= 0.99 * max_norm),
+edited 100 / 2000  mean |d| 5.6  at clamp 1.00  p(train) 1.00
+edited 200 / 2000  mean |d| 5.8  at clamp 1.00  p(train) 1.00
+edited 300 / 2000  mean |d| 5.8  at clamp 1.00  p(train) 1.00
+edited 400 / 2000  mean |d| 6.0  at clamp 1.00  p(train) 1.00
+edited 500 / 2000  mean |d| 6.0  at clamp 1.00  p(train) 1.00
+edited 600 / 2000  mean |d| 6.1  at clamp 1.00  p(train) 1.00
+edited 700 / 2000  mean |d| 6.2  at clamp 0.99  p(train) 1.00
+edited 800 / 2000  mean |d| 6.3  at clamp 1.00  p(train) 1.00
+edited 900 / 2000  mean |d| 6.5  at clamp 1.00  p(train) 1.00
+edited 1000 / 2000  mean |d| 6.4  at clamp 1.00  p(train) 1.00
+edited 1100 / 2000  mean |d| 6.7  at clamp 1.00  p(train) 1.00
+edited 1200 / 2000  mean |d| 6.7  at clamp 1.00  p(train) 1.00
+edited 1300 / 2000  mean |d| 7.0  at clamp 1.00  p(train) 1.00
+edited 1400 / 2000  mean |d| 7.0  at clamp 1.00  p(train) 1.00
+edited 1500 / 2000  mean |d| 7.2  at clamp 0.98  p(train) 1.00
+edited 1600 / 2000  mean |d| 7.5  at clamp 1.00  p(train) 1.00
+edited 1700 / 2000  mean |d| 7.7  at clamp 1.00  p(train) 1.00
+edited 1800 / 2000  mean |d| 7.7  at clamp 0.99  p(train) 1.00
+edited 1900 / 2000  mean |d| 7.7  at clamp 0.95  p(train) 1.00
+edited 2000 / 2000  mean |d| 8.3  at clamp 0.97  p(train) 1.00
+/home/coder/editTheFact/subst_edit/.venv/lib/python3.11/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== mcf / alphaedit: 2000 edits (minted 0)
+all      rewrite  91.35  paraphrase  84.95  neighborhood  69.94  rewrite_str  77.60
+fluency 617.36  consistency 30.81
+unlexicalised objects  n=   2 rewrite 100.00  paraphrase 100.00  neighborhood  35.00  rewrite_str  50.00
+other objects          n=1998 rewrite  91.34  paraphrase  84.93  neighborhood  69.97  rewrite_str  77.63
+done

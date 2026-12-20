@@ -1,0 +1,26 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 276.52it/s]
+context templates: ['{}', 'The" 1987" is the first. {}', 'Therefore showing that the system of equations is not solvable. {}', "Because, when I'm in a car, I have. {}", 'I\\otimes I$ is the identity matrix on. {}', 'You set up an experiment to measure the speed of light. {}']
+mcf: 2000 records, minted 0 (0.00%)
+minted 0 distinct entities
+AlphaEdit layers [6, 7, 8, 9, 10], null dims 7234, clamp 0.5, hist_family False, neg 0
+no edits: evaluation of the unedited model
+/home/coder/editTheFact/subst_edit/.venv/lib/python3.11/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== mcf / alphaedit: 2000 edits (minted 0)
+all      rewrite  17.65  paraphrase  20.23  neighborhood  80.95  rewrite_str   0.30
+fluency 619.60  consistency 30.60
+unlexicalised objects  n=   2 rewrite  50.00  paraphrase  75.00  neighborhood  35.00  rewrite_str   0.00
+other objects          n=1998 rewrite  17.62  paraphrase  20.17  neighborhood  81.00  rewrite_str   0.30
+done

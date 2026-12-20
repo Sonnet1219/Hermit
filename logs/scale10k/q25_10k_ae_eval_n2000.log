@@ -1,0 +1,15 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 266.85it/s]
+context templates: ['{}', 'The following is a single-choice question from a Chinese exam. {}', 'Therefore, the answer is 54.\n\nThe final. {}', 'Because the world has a finite supply of fossil fuels,. {}', 'I have a problem with my code. When I try. {}', 'You are given an integer array height of length n.. {}']
+mcf: 2000 records
+editor alphaedit: layers [4, 5, 6, 7, 8], null dims 12911, clamp 0.75
+loaded weight change runs/scale10k/q25_10k_ae_mcf_c075_dW2000.pt: layers [4, 5, 6, 7, 8]; editing skipped
+/home/coder/HERMIT/.venv/lib/python3.11/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+evaluated 200
+evaluated 400
+
+== mcf / alphaedit: 400 records evaluated
+all      rewrite  99.75  paraphrase  92.50  neighborhood  78.78  rewrite_str  99.50
+fluency 623.97  consistency 30.06
+done

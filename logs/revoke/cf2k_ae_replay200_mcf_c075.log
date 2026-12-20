@@ -1,0 +1,41 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 275.11it/s]
+context templates: ['{}', 'The" 1987" is the first. {}', 'Therefore showing that the system of equations is not solvable. {}', "Because, when I'm in a car, I have. {}", 'I\\otimes I$ is the identity matrix on. {}', 'You set up an experiment to measure the speed of light. {}']
+mcf: 2000 records
+editor alphaedit: layers [6, 7, 8, 9, 10], null dims 7234, clamp 0.75
+revocation: 200 of 2000 edits will be taken back (subjects edited once, seed 0); unedited state measured in 380 s
+edited 100 / 2000  mean |d| 25.7  at clamp 0.40  p(train) 0.87
+edited 200 / 2000  mean |d| 25.3  at clamp 0.35  p(train) 0.89
+edited 300 / 2000  mean |d| 25.9  at clamp 0.30  p(train) 0.91
+edited 400 / 2000  mean |d| 26.1  at clamp 0.27  p(train) 0.92
+edited 500 / 2000  mean |d| 26.4  at clamp 0.24  p(train) 0.91
+edited 600 / 2000  mean |d| 25.2  at clamp 0.20  p(train) 0.94
+edited 700 / 2000  mean |d| 24.8  at clamp 0.20  p(train) 0.92
+edited 800 / 2000  mean |d| 22.8  at clamp 0.22  p(train) 0.83
+edited 900 / 2000  mean |d| 25.5  at clamp 0.24  p(train) 0.92
+edited 1000 / 2000  mean |d| 23.1  at clamp 0.14  p(train) 0.85
+edited 1100 / 2000  mean |d| 24.7  at clamp 0.18  p(train) 0.90
+edited 1200 / 2000  mean |d| 21.9  at clamp 0.08  p(train) 0.88
+edited 1300 / 2000  mean |d| 23.7  at clamp 0.13  p(train) 0.89
+edited 1400 / 2000  mean |d| 23.6  at clamp 0.18  p(train) 0.89
+edited 1500 / 2000  mean |d| 21.4  at clamp 0.08  p(train) 0.84
+edited 1600 / 2000  mean |d| 24.3  at clamp 0.12  p(train) 0.90
+edited 1700 / 2000  mean |d| 23.7  at clamp 0.10  p(train) 0.90
+edited 1800 / 2000  mean |d| 24.2  at clamp 0.13  p(train) 0.89
+edited 1900 / 2000  mean |d| 22.6  at clamp 0.11  p(train) 0.85
+edited 2000 / 2000  mean |d| 21.9  at clamp 0.06  p(train) 0.85
+/home/coder/HERMIT/.venv/lib/python3.11/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+
+== mcf / alphaedit: 2 records evaluated
+all      rewrite 100.00  paraphrase  50.00  neighborhood  90.00  rewrite_str 100.00
+fluency 606.40  consistency 31.94
+
+== revocation: 200 of 2000 edits taken back (replayed without the revoked edits, 2944.563 s, neurons restored 0, not found 0)
+  unedited revoked rewrite 0.1650  paraphrase 0.1925  rewrite_str 0.0000  true_str 0.1400  new_nll 10.4976  true_nll 6.0822  neighborhood 0.8390  kl_rw 0.0000  kl_rw_median 0.0000  top1_rw 1.0000  kl_pa 0.0000  kl_pa_median 0.0000  top1_pa 1.0000  kl_nb 0.0000  kl_nb_median 0.0000  top1_nb 1.0000
+  unedited kept    rewrite 0.1778  paraphrase 0.2036  rewrite_str 0.0033  true_str 0.1400  new_nll 10.6224  true_nll 6.1345  neighborhood 0.8068
+  unedited all     rewrite 0.1765  paraphrase 0.2025  rewrite_str 0.0030  true_str 0.1400  new_nll 10.6099  true_nll 6.1293  neighborhood 0.8101
+  after    revoked rewrite 0.2450  paraphrase 0.2475  rewrite_str 0.0100  true_str 0.1400  new_nll 10.1135  true_nll 6.6759  neighborhood 0.7845  kl_rw 0.4942  kl_rw_median 0.1493  top1_rw 0.7400  kl_pa 0.5204  kl_pa_median 0.1725  top1_pa 0.7475  kl_nb 0.5519  kl_nb_median 0.1652  top1_nb 0.7470
+  after    kept    rewrite 0.9967  paraphrase 0.9411  rewrite_str 0.9756  true_str 0.0011  new_nll 0.1320  true_nll 14.9572  neighborhood 0.7443
+  after    all     rewrite 0.9215  paraphrase 0.8718  rewrite_str 0.8790  true_str 0.0150  new_nll 1.1302  true_nll 14.1291  neighborhood 0.7483
+done

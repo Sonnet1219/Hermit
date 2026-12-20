@@ -1,0 +1,122 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 76.56it/s]
+context templates: ['{}', 'The following is a single-choice question from a Chinese exam. {}', 'Therefore, the answer is 54.\n\nThe final. {}', 'Because the world has a finite supply of fossil fuels,. {}', 'I have a problem with my code. When I try. {}', 'You are given an integer array height of length n.. {}']
+mcf: 10000 records
+editor alphaedit: layers [4, 5, 6, 7, 8], null dims 12911, clamp 0.75
+edited 100 / 10000  mean |d| 41.9  at clamp 0.20  p(train) 0.99
+edited 200 / 10000  mean |d| 41.8  at clamp 0.18  p(train) 0.98
+edited 300 / 10000  mean |d| 38.6  at clamp 0.07  p(train) 0.98
+edited 400 / 10000  mean |d| 36.9  at clamp 0.09  p(train) 0.98
+edited 500 / 10000  mean |d| 36.4  at clamp 0.00  p(train) 0.99
+edited 600 / 10000  mean |d| 35.0  at clamp 0.07  p(train) 0.99
+edited 700 / 10000  mean |d| 35.4  at clamp 0.03  p(train) 0.99
+edited 800 / 10000  mean |d| 35.2  at clamp 0.02  p(train) 0.99
+edited 900 / 10000  mean |d| 35.1  at clamp 0.03  p(train) 0.99
+edited 1000 / 10000  mean |d| 33.2  at clamp 0.02  p(train) 0.99
+edited 1100 / 10000  mean |d| 33.3  at clamp 0.05  p(train) 0.99
+edited 1200 / 10000  mean |d| 33.1  at clamp 0.01  p(train) 0.99
+edited 1300 / 10000  mean |d| 32.1  at clamp 0.03  p(train) 0.98
+edited 1400 / 10000  mean |d| 34.2  at clamp 0.00  p(train) 0.98
+edited 1500 / 10000  mean |d| 32.5  at clamp 0.02  p(train) 0.98
+edited 1600 / 10000  mean |d| 33.5  at clamp 0.02  p(train) 0.99
+edited 1700 / 10000  mean |d| 33.0  at clamp 0.01  p(train) 0.99
+edited 1800 / 10000  mean |d| 32.8  at clamp 0.01  p(train) 0.99
+edited 1900 / 10000  mean |d| 31.3  at clamp 0.00  p(train) 0.98
+edited 2000 / 10000  mean |d| 31.2  at clamp 0.00  p(train) 0.99
+edited 2100 / 10000  mean |d| 32.7  at clamp 0.01  p(train) 0.98
+edited 2200 / 10000  mean |d| 32.4  at clamp 0.01  p(train) 0.99
+edited 2300 / 10000  mean |d| 31.4  at clamp 0.00  p(train) 0.98
+edited 2400 / 10000  mean |d| 31.6  at clamp 0.01  p(train) 0.99
+edited 2500 / 10000  mean |d| 30.4  at clamp 0.01  p(train) 0.98
+edited 2600 / 10000  mean |d| 32.6  at clamp 0.02  p(train) 0.99
+edited 2700 / 10000  mean |d| 31.2  at clamp 0.01  p(train) 0.99
+edited 2800 / 10000  mean |d| 31.8  at clamp 0.00  p(train) 0.99
+edited 2900 / 10000  mean |d| 30.0  at clamp 0.00  p(train) 0.99
+edited 3000 / 10000  mean |d| 30.4  at clamp 0.00  p(train) 0.98
+edited 3100 / 10000  mean |d| 30.7  at clamp 0.01  p(train) 0.98
+edited 3200 / 10000  mean |d| 31.0  at clamp 0.01  p(train) 0.99
+edited 3300 / 10000  mean |d| 31.4  at clamp 0.00  p(train) 0.99
+edited 3400 / 10000  mean |d| 29.9  at clamp 0.00  p(train) 0.98
+edited 3500 / 10000  mean |d| 29.4  at clamp 0.00  p(train) 0.99
+edited 3600 / 10000  mean |d| 30.1  at clamp 0.00  p(train) 0.98
+edited 3700 / 10000  mean |d| 29.5  at clamp 0.00  p(train) 0.98
+edited 3800 / 10000  mean |d| 31.4  at clamp 0.00  p(train) 0.98
+edited 3900 / 10000  mean |d| 30.9  at clamp 0.02  p(train) 0.98
+edited 4000 / 10000  mean |d| 29.9  at clamp 0.01  p(train) 0.99
+edited 4100 / 10000  mean |d| 30.5  at clamp 0.00  p(train) 0.99
+edited 4200 / 10000  mean |d| 29.1  at clamp 0.00  p(train) 0.98
+edited 4300 / 10000  mean |d| 29.9  at clamp 0.00  p(train) 0.99
+edited 4400 / 10000  mean |d| 29.7  at clamp 0.01  p(train) 0.99
+edited 4500 / 10000  mean |d| 30.2  at clamp 0.00  p(train) 0.99
+edited 4600 / 10000  mean |d| 29.1  at clamp 0.00  p(train) 0.98
+edited 4700 / 10000  mean |d| 28.7  at clamp 0.00  p(train) 0.99
+edited 4800 / 10000  mean |d| 28.5  at clamp 0.00  p(train) 0.98
+edited 4900 / 10000  mean |d| 30.3  at clamp 0.00  p(train) 0.99
+edited 5000 / 10000  mean |d| 29.1  at clamp 0.00  p(train) 0.98
+edited 5100 / 10000  mean |d| 31.4  at clamp 0.02  p(train) 0.99
+edited 5200 / 10000  mean |d| 29.0  at clamp 0.01  p(train) 0.99
+edited 5300 / 10000  mean |d| 28.1  at clamp 0.00  p(train) 0.99
+edited 5400 / 10000  mean |d| 29.3  at clamp 0.00  p(train) 0.98
+edited 5500 / 10000  mean |d| 31.3  at clamp 0.00  p(train) 0.98
+edited 5600 / 10000  mean |d| 28.9  at clamp 0.00  p(train) 0.98
+edited 5700 / 10000  mean |d| 29.1  at clamp 0.00  p(train) 0.99
+edited 5800 / 10000  mean |d| 30.7  at clamp 0.00  p(train) 0.99
+edited 5900 / 10000  mean |d| 31.3  at clamp 0.00  p(train) 0.99
+edited 6000 / 10000  mean |d| 45.8  at clamp 0.13  p(train) 0.92
+edited 6100 / 10000  mean |d| 49.2  at clamp 0.15  p(train) 0.83
+edited 6200 / 10000  mean |d| 52.8  at clamp 0.11  p(train) 0.87
+edited 6300 / 10000  mean |d| 125.7  at clamp 0.01  p(train) 0.00
+edited 6400 / 10000  mean |d| 126.2  at clamp 0.00  p(train) 0.00
+edited 6500 / 10000  mean |d| 129.8  at clamp 0.00  p(train) 0.00
+edited 6600 / 10000  mean |d| 127.9  at clamp 0.00  p(train) 0.00
+edited 6700 / 10000  mean |d| 130.2  at clamp 0.00  p(train) 0.00
+edited 6800 / 10000  mean |d| 130.4  at clamp 0.00  p(train) 0.00
+edited 6900 / 10000  mean |d| 132.2  at clamp 0.00  p(train) 0.00
+edited 7000 / 10000  mean |d| 130.5  at clamp 0.00  p(train) 0.00
+edited 7100 / 10000  mean |d| 131.3  at clamp 0.01  p(train) 0.00
+edited 7200 / 10000  mean |d| 130.7  at clamp 0.00  p(train) 0.00
+edited 7300 / 10000  mean |d| 129.7  at clamp 0.00  p(train) 0.00
+edited 7400 / 10000  mean |d| 128.5  at clamp 0.00  p(train) 0.00
+edited 7500 / 10000  mean |d| 129.5  at clamp 0.00  p(train) 0.00
+edited 7600 / 10000  mean |d| 126.8  at clamp 0.00  p(train) 0.00
+edited 7700 / 10000  mean |d| 129.5  at clamp 0.00  p(train) 0.00
+edited 7800 / 10000  mean |d| 125.1  at clamp 0.00  p(train) 0.00
+edited 7900 / 10000  mean |d| 114.0  at clamp 0.00  p(train) 0.00
+edited 8000 / 10000  mean |d| 115.0  at clamp 0.00  p(train) 0.00
+edited 8100 / 10000  mean |d| 113.8  at clamp 0.00  p(train) 0.00
+edited 8200 / 10000  mean |d| 106.1  at clamp 0.00  p(train) 0.00
+edited 8300 / 10000  mean |d| 100.4  at clamp 0.00  p(train) 0.00
+edited 8400 / 10000  mean |d| 81.6  at clamp 0.00  p(train) 0.00
+edited 8500 / 10000  mean |d| 27.6  at clamp 0.00  p(train) 0.00
+edited 8600 / 10000  mean |d| 19.9  at clamp 0.00  p(train) 0.00
+edited 8700 / 10000  mean |d| 15.7  at clamp 0.00  p(train) 0.00
+edited 8800 / 10000  mean |d| 16.5  at clamp 0.00  p(train) 0.00
+edited 8900 / 10000  mean |d| 10.0  at clamp 0.00  p(train) 0.00
+edited 9000 / 10000  mean |d| 10.6  at clamp 0.00  p(train) 0.00
+edited 9100 / 10000  mean |d| 5.3  at clamp 0.00  p(train) 0.00
+edited 9200 / 10000  mean |d| 0.1  at clamp 0.00  p(train) 0.00
+edited 9300 / 10000  mean |d| 0.1  at clamp 0.00  p(train) 0.00
+edited 9400 / 10000  mean |d| 0.1  at clamp 0.00  p(train) 0.00
+edited 9500 / 10000  mean |d| 0.0  at clamp 0.00  p(train) 0.00
+edited 9600 / 10000  mean |d| 0.0  at clamp 0.00  p(train) 0.00
+edited 9700 / 10000  mean |d| 0.0  at clamp 0.00  p(train) 0.00
+edited 9800 / 10000  mean |d| 0.0  at clamp 0.00  p(train) 0.00
+edited 9900 / 10000  mean |d| 0.0  at clamp 0.00  p(train) 0.00
+edited 10000 / 10000  mean |d| 0.0  at clamp 0.00  p(train) 0.00
+/home/coder/HERMIT/.venv/lib/python3.11/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== mcf / alphaedit: 2000 records evaluated
+all      rewrite  50.85  paraphrase  50.32  neighborhood  48.48  rewrite_str   0.00
+fluency 542.87  consistency 0.37
+done

@@ -1,0 +1,45 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 266.87it/s]
+context templates: ['{}', 'The" 1987" is the first. {}', 'Therefore showing that the system of equations is not solvable. {}', "Because, when I'm in a car, I have. {}", 'I\\otimes I$ is the identity matrix on. {}', 'You set up an experiment to measure the speed of light. {}']
+mcf: 2000 records
+baseline memit: method memit track_hist False mom2_w 15000.0 rect_k 0.2 prune - l2n - v_lr 0.1 ly_alpha - ndb_gamma -
+editor memit: layers [6, 7, 8, 9, 10], null dims 0, clamp 0.75
+revocation: 200 of 2000 edits will be taken back (subjects edited once, seed 0); unedited state measured in 547 s
+edited 100 / 2000  mean |d| 29.1  at clamp 0.45  p(train) 0.98
+edited 200 / 2000  mean |d| 28.2  at clamp 0.38  p(train) 0.98
+edited 300 / 2000  mean |d| 27.5  at clamp 0.30  p(train) 0.98
+edited 400 / 2000  mean |d| 27.2  at clamp 0.31  p(train) 0.98
+edited 500 / 2000  mean |d| 27.8  at clamp 0.28  p(train) 0.99
+edited 600 / 2000  mean |d| 27.0  at clamp 0.31  p(train) 0.99
+edited 700 / 2000  mean |d| 26.2  at clamp 0.26  p(train) 0.98
+edited 800 / 2000  mean |d| 26.5  at clamp 0.27  p(train) 0.99
+edited 900 / 2000  mean |d| 26.2  at clamp 0.20  p(train) 0.98
+edited 1000 / 2000  mean |d| 25.1  at clamp 0.18  p(train) 0.98
+edited 1100 / 2000  mean |d| 24.7  at clamp 0.17  p(train) 0.99
+edited 1200 / 2000  mean |d| 24.2  at clamp 0.06  p(train) 0.98
+edited 1300 / 2000  mean |d| 24.7  at clamp 0.16  p(train) 0.98
+edited 1400 / 2000  mean |d| 24.7  at clamp 0.13  p(train) 0.98
+edited 1500 / 2000  mean |d| 24.7  at clamp 0.12  p(train) 0.98
+edited 1600 / 2000  mean |d| 24.4  at clamp 0.11  p(train) 0.99
+edited 1700 / 2000  mean |d| 24.8  at clamp 0.12  p(train) 0.98
+edited 1800 / 2000  mean |d| 24.8  at clamp 0.13  p(train) 0.98
+edited 1900 / 2000  mean |d| 23.4  at clamp 0.07  p(train) 0.98
+edited 2000 / 2000  mean |d| 23.3  at clamp 0.05  p(train) 0.98
+/home/coder/HERMIT/.venv/lib/python3.11/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+
+== mcf / memit: 2 records evaluated
+all      rewrite 100.00  paraphrase  50.00  neighborhood  85.00  rewrite_str 100.00
+fluency 622.93  consistency 23.63
+
+== revocation: 200 of 2000 edits taken back (counter-edit to the original answer, 296.796 s, neurons restored 0, not found 0)
+  unedited revoked rewrite 0.1650  paraphrase 0.1925  rewrite_str 0.0000  true_str 0.1400  new_nll 10.4976  true_nll 6.0822  neighborhood 0.8390  kl_rw 0.0000  kl_rw_median 0.0000  top1_rw 1.0000  kl_pa 0.0000  kl_pa_median 0.0000  top1_pa 1.0000  kl_nb 0.0000  kl_nb_median 0.0000  top1_nb 1.0000
+  unedited kept    rewrite 0.1778  paraphrase 0.2036  rewrite_str 0.0033  true_str 0.1400  new_nll 10.6224  true_nll 6.1345  neighborhood 0.8068
+  unedited all     rewrite 0.1765  paraphrase 0.2025  rewrite_str 0.0030  true_str 0.1400  new_nll 10.6099  true_nll 6.1293  neighborhood 0.8101
+  edited   revoked rewrite 0.9350  paraphrase 0.8150  rewrite_str 0.6750  true_str 0.0050  new_nll 1.5989  true_nll 10.4186  neighborhood 0.7500  kl_rw 4.0927  kl_rw_median 3.5096  top1_rw 0.2100  kl_pa 2.4957  kl_pa_median 0.9205  top1_pa 0.4950  kl_nb 0.7483  kl_nb_median 0.2415  top1_nb 0.6955
+  edited   kept    rewrite 0.9350  paraphrase 0.8219  rewrite_str 0.6628  true_str 0.0094  new_nll 1.5818  true_nll 10.7539  neighborhood 0.7277
+  edited   all     rewrite 0.9350  paraphrase 0.8213  rewrite_str 0.6640  true_str 0.0090  new_nll 1.5835  true_nll 10.7203  neighborhood 0.7300
+  after    revoked rewrite 0.0200  paraphrase 0.1400  rewrite_str 0.0000  true_str 0.9000  new_nll 9.1866  true_nll 0.5247  neighborhood 0.7745  kl_rw 4.2910  kl_rw_median 3.8523  top1_rw 0.2050  kl_pa 1.5404  kl_pa_median 0.6751  top1_pa 0.5775  kl_nb 0.6567  kl_nb_median 0.2399  top1_nb 0.7100
+  after    kept    rewrite 0.9128  paraphrase 0.8075  rewrite_str 0.6311  true_str 0.0161  new_nll 1.7389  true_nll 10.1726  neighborhood 0.7395
+  after    all     rewrite 0.8235  paraphrase 0.7408  rewrite_str 0.5680  true_str 0.1045  new_nll 2.4837  true_nll 9.2078  neighborhood 0.7430
+done

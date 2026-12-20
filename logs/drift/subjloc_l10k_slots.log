@@ -1,0 +1,7 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 215.28it/s]
+The module name  (originally ) is not a valid Python identifier. Please rename the original module to avoid import issues.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+runs/l10k_slotsonly_dW10000.pt: same subject, other relations: agreement 89.6 (first token 92.2) KL 0.040 | never-edited subjects: agreement 90.1 (92.8) KL 0.037
+done

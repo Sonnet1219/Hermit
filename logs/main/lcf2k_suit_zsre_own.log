@@ -1,0 +1,40 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  3.13it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.41it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  2.43it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  3.27it/s]
+context templates: ['{}', 'The eoq of a firm is a key decision maker who. {}', 'Therefore fetisch(0,0)\n```\nThis code. {}', 'Because geschichten of this type was not uncommon in the late. {}', 'I aalborg |  |  |  |\n| . {}', 'You echang\nThe following are the possible answers to the. {}']
+zsre: 2000 records
+baseline suit: share 0.4 of the key energy removed = [720, 533, 314, 199, 147] directions per layer; value: 60 steps, step size 0.1, stops below loss 0.01
+editor alphaedit: layers [4, 5, 6, 7, 8], null dims 14268, clamp 0.75
+edited 100 / 2000  mean |d| 7.0  at clamp 0.99  p(train) 1.00
+edited 200 / 2000  mean |d| 6.8  at clamp 0.90  p(train) 1.00
+edited 300 / 2000  mean |d| 6.5  at clamp 0.88  p(train) 1.00
+edited 400 / 2000  mean |d| 6.0  at clamp 0.84  p(train) 0.99
+edited 500 / 2000  mean |d| 6.0  at clamp 0.85  p(train) 0.99
+edited 600 / 2000  mean |d| 5.7  at clamp 0.70  p(train) 1.00
+edited 700 / 2000  mean |d| 5.8  at clamp 0.68  p(train) 1.00
+edited 800 / 2000  mean |d| 5.4  at clamp 0.59  p(train) 0.99
+edited 900 / 2000  mean |d| 5.8  at clamp 0.69  p(train) 0.99
+edited 1000 / 2000  mean |d| 5.7  at clamp 0.70  p(train) 0.99
+edited 1100 / 2000  mean |d| 5.3  at clamp 0.60  p(train) 0.99
+edited 1200 / 2000  mean |d| 5.2  at clamp 0.57  p(train) 1.00
+edited 1300 / 2000  mean |d| 4.9  at clamp 0.50  p(train) 0.99
+edited 1400 / 2000  mean |d| 5.2  at clamp 0.59  p(train) 0.99
+edited 1500 / 2000  mean |d| 4.9  at clamp 0.45  p(train) 0.99
+edited 1600 / 2000  mean |d| 5.1  at clamp 0.48  p(train) 0.98
+edited 1700 / 2000  mean |d| 4.9  at clamp 0.48  p(train) 0.99
+edited 1800 / 2000  mean |d| 4.7  at clamp 0.49  p(train) 0.96
+edited 1900 / 2000  mean |d| 5.5  at clamp 0.68  p(train) 1.00
+edited 2000 / 2000  mean |d| 4.9  at clamp 0.56  p(train) 0.99
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / alphaedit: 2000 records evaluated
+all      rewrite  98.16  paraphrase  89.95  neighborhood  44.43  rewrite_str  94.05  paraphrase_str  77.70  neigh_agree  75.61  neigh_agree1  37.50  neigh_fmt  52.34
+done

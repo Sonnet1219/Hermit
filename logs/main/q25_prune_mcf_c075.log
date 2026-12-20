@@ -1,0 +1,44 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 244.87it/s]
+context templates: ['{}', 'The following is a single-choice question from a Chinese exam. {}', 'Therefore, the answer is 54.\n\nThe final. {}', 'Because the world has a finite supply of fossil fuels,. {}', 'I have a problem with my code. When I try. {}', 'You are given an integer array height of length n.. {}']
+mcf: 2000 records
+baseline memit: method memit track_hist False mom2_w 15000.0 rect_k None prune log l2n - v_lr 0.1 ly_alpha - ndb_gamma -
+editor memit: layers [4, 5, 6, 7, 8], null dims 0, clamp 0.75
+edited 100 / 2000  mean |d| 41.8  at clamp 0.22  p(train) 0.99
+edited 200 / 2000  mean |d| 42.1  at clamp 0.17  p(train) 0.99
+edited 300 / 2000  mean |d| 38.0  at clamp 0.07  p(train) 0.98
+edited 400 / 2000  mean |d| 36.5  at clamp 0.06  p(train) 0.99
+edited 500 / 2000  mean |d| 34.3  at clamp 0.02  p(train) 0.99
+edited 600 / 2000  mean |d| 33.5  at clamp 0.00  p(train) 0.99
+edited 700 / 2000  mean |d| 32.1  at clamp 0.00  p(train) 0.99
+edited 800 / 2000  mean |d| 32.0  at clamp 0.00  p(train) 0.99
+edited 900 / 2000  mean |d| 30.8  at clamp 0.01  p(train) 0.99
+edited 1000 / 2000  mean |d| 29.3  at clamp 0.00  p(train) 0.99
+edited 1100 / 2000  mean |d| 29.4  at clamp 0.01  p(train) 0.99
+edited 1200 / 2000  mean |d| 28.1  at clamp 0.00  p(train) 0.99
+edited 1300 / 2000  mean |d| 27.2  at clamp 0.00  p(train) 0.98
+edited 1400 / 2000  mean |d| 29.8  at clamp 0.00  p(train) 0.98
+edited 1500 / 2000  mean |d| 29.4  at clamp 0.01  p(train) 0.98
+edited 1600 / 2000  mean |d| 29.2  at clamp 0.00  p(train) 0.99
+edited 1700 / 2000  mean |d| 30.3  at clamp 0.00  p(train) 0.98
+edited 1800 / 2000  mean |d| 30.9  at clamp 0.00  p(train) 0.98
+edited 1900 / 2000  mean |d| 31.4  at clamp 0.00  p(train) 0.98
+edited 2000 / 2000  mean |d| 32.8  at clamp 0.00  p(train) 0.98
+PRUNE (log): 8 singular values restrained over 5 layers; largest original 8.42
+/root/autodl-tmp/coder/HERMIT/.venv/lib/python3.12/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== mcf / memit: 2000 records evaluated
+all      rewrite  99.20  paraphrase  86.78  neighborhood  76.34  rewrite_str  93.90
+fluency 623.66  consistency 30.12
+done

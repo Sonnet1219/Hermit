@@ -1,0 +1,40 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 162.10it/s]
+context templates: ['{}', 'The" 1987" is the first. {}', 'Therefore showing that the system of equations is not solvable. {}', "Because, when I'm in a car, I have. {}", 'I\\otimes I$ is the identity matrix on. {}', 'You set up an experiment to measure the speed of light. {}']
+case filter runs/main/rep2_cases_zsre.json: 2000 records
+zsre: 2000 records
+editor alphaedit: layers [6, 7, 8, 9, 10], null dims 7234, clamp 0.75
+edited 100 / 2000  mean |d| 30.4  at clamp 0.69  p(train) 0.82
+edited 200 / 2000  mean |d| 29.1  at clamp 0.60  p(train) 0.89
+edited 300 / 2000  mean |d| 29.6  at clamp 0.43  p(train) 0.91
+edited 400 / 2000  mean |d| 28.8  at clamp 0.50  p(train) 0.85
+edited 500 / 2000  mean |d| 28.4  at clamp 0.42  p(train) 0.92
+edited 600 / 2000  mean |d| 27.8  at clamp 0.39  p(train) 0.94
+edited 700 / 2000  mean |d| 27.5  at clamp 0.20  p(train) 0.91
+edited 800 / 2000  mean |d| 25.5  at clamp 0.18  p(train) 0.91
+edited 900 / 2000  mean |d| 26.5  at clamp 0.20  p(train) 0.88
+edited 1000 / 2000  mean |d| 28.6  at clamp 0.32  p(train) 0.93
+edited 1100 / 2000  mean |d| 26.1  at clamp 0.23  p(train) 0.91
+edited 1200 / 2000  mean |d| 26.1  at clamp 0.27  p(train) 0.92
+edited 1300 / 2000  mean |d| 26.4  at clamp 0.31  p(train) 0.91
+edited 1400 / 2000  mean |d| 27.3  at clamp 0.20  p(train) 0.93
+edited 1500 / 2000  mean |d| 25.1  at clamp 0.24  p(train) 0.91
+edited 1600 / 2000  mean |d| 26.4  at clamp 0.18  p(train) 0.90
+edited 1700 / 2000  mean |d| 26.4  at clamp 0.25  p(train) 0.93
+edited 1800 / 2000  mean |d| 26.7  at clamp 0.30  p(train) 0.91
+edited 1900 / 2000  mean |d| 23.6  at clamp 0.07  p(train) 0.91
+edited 2000 / 2000  mean |d| 23.9  at clamp 0.10  p(train) 0.92
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / alphaedit: 2000 records evaluated
+all      rewrite  91.26  paraphrase  75.85  neighborhood  34.19  rewrite_str  77.10  paraphrase_str  48.90  neigh_agree  75.52  neigh_agree1  34.00  neigh_fmt  43.18
+done

@@ -1,0 +1,43 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 45.41it/s]
+context templates: ['{}', 'The" 1987" is the first. {}', 'Therefore showing that the system of equations is not solvable. {}', "Because, when I'm in a car, I have. {}", 'I\\otimes I$ is the identity matrix on. {}', 'You set up an experiment to measure the speed of light. {}']
+mcf: 2000 records
+baseline nas: anchor norm 35.6170 (950 of 1000 pilot edits)
+editor alphaedit: layers [6, 7, 8, 9, 10], null dims 7234, clamp 0.75
+edited 100 / 2000  mean |d| 27.3  at clamp 0.07  p(train) 0.98
+edited 200 / 2000  mean |d| 26.7  at clamp 0.03  p(train) 0.98
+edited 300 / 2000  mean |d| 26.7  at clamp 0.03  p(train) 0.98
+edited 400 / 2000  mean |d| 26.2  at clamp 0.04  p(train) 0.98
+edited 500 / 2000  mean |d| 26.4  at clamp 0.05  p(train) 0.98
+edited 600 / 2000  mean |d| 25.7  at clamp 0.01  p(train) 0.98
+edited 700 / 2000  mean |d| 26.0  at clamp 0.04  p(train) 0.98
+edited 800 / 2000  mean |d| 25.9  at clamp 0.01  p(train) 0.98
+edited 900 / 2000  mean |d| 26.0  at clamp 0.01  p(train) 0.98
+edited 1000 / 2000  mean |d| 25.6  at clamp 0.04  p(train) 0.98
+edited 1100 / 2000  mean |d| 25.3  at clamp 0.01  p(train) 0.98
+edited 1200 / 2000  mean |d| 24.8  at clamp 0.00  p(train) 0.98
+edited 1300 / 2000  mean |d| 25.3  at clamp 0.00  p(train) 0.98
+edited 1400 / 2000  mean |d| 24.8  at clamp 0.01  p(train) 0.98
+edited 1500 / 2000  mean |d| 24.8  at clamp 0.00  p(train) 0.98
+edited 1600 / 2000  mean |d| 25.5  at clamp 0.00  p(train) 0.98
+edited 1700 / 2000  mean |d| 25.0  at clamp 0.00  p(train) 0.98
+edited 1800 / 2000  mean |d| 25.4  at clamp 0.00  p(train) 0.98
+edited 1900 / 2000  mean |d| 25.1  at clamp 0.00  p(train) 0.98
+edited 2000 / 2000  mean |d| 24.2  at clamp 0.00  p(train) 0.98
+/home/coder/HERMIT/.venv/lib/python3.11/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== mcf / alphaedit: 2000 records evaluated
+all      rewrite  99.80  paraphrase  93.97  neighborhood  75.22  rewrite_str  97.65
+fluency 613.20  consistency 36.76
+done

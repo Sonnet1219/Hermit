@@ -1,0 +1,22 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 274.61it/s]
+context templates: ['{}', 'The eoq of a firm is a key decision maker who. {}', 'Therefore fetisch(0,0)\n```\nThis code. {}', 'Because geschichten of this type was not uncommon in the late. {}', 'I aalborg |  |  |  |\n| . {}', 'You echang\nThe following are the possible answers to the. {}']
+mcf: 7500 records
+MPES: the value optimisation stops at step 2 at which all target tokens are the arg-max
+baseline encore: method encore track_hist True mom2_w 15000.0 rect_k None prune - l2n [20.0, 20.0, 20.0, 20.0, 20.0] v_lr 0.5 ly_alpha - ndb_gamma -
+editor encore: layers [4, 5, 6, 7, 8], null dims 0, clamp 0.75
+loaded weight change runs/scale10k/l10k_encore_mcf_own_dW7500.pt: layers [4, 5, 6, 7, 8]; editing skipped
+/root/autodl-tmp/coder/HERMIT/.venv/lib/python3.12/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+
+== mcf / encore: 1500 records evaluated
+all      rewrite  94.53  paraphrase  87.63  neighborhood  63.34  rewrite_str  81.67
+fluency 618.71  consistency 34.21
+done

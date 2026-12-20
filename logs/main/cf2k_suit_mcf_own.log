@@ -1,0 +1,43 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 45.01it/s]
+context templates: ['{}', 'The" 1987" is the first. {}', 'Therefore showing that the system of equations is not solvable. {}', "Because, when I'm in a car, I have. {}", 'I\\otimes I$ is the identity matrix on. {}', 'You set up an experiment to measure the speed of light. {}']
+mcf: 2000 records
+baseline suit: share 0.6 of the key energy removed = [1374, 1387, 1329, 1028, 946] directions per layer; value: 60 steps, step size 0.2, stops below loss 0.0
+editor alphaedit: layers [6, 7, 8, 9, 10], null dims 7234, clamp 0.75
+edited 100 / 2000  mean |d| 39.5  at clamp 0.84  p(train) 1.00
+edited 200 / 2000  mean |d| 42.0  at clamp 0.90  p(train) 0.99
+edited 300 / 2000  mean |d| 55.1  at clamp 0.85  p(train) 0.98
+edited 400 / 2000  mean |d| 65.0  at clamp 0.91  p(train) 0.99
+edited 500 / 2000  mean |d| 41.9  at clamp 0.84  p(train) 1.00
+edited 600 / 2000  mean |d| 41.2  at clamp 0.81  p(train) 0.99
+edited 700 / 2000  mean |d| 42.4  at clamp 0.88  p(train) 0.99
+edited 800 / 2000  mean |d| 40.6  at clamp 0.83  p(train) 1.00
+edited 900 / 2000  mean |d| 59.4  at clamp 0.81  p(train) 0.99
+edited 1000 / 2000  mean |d| 51.2  at clamp 0.80  p(train) 0.96
+edited 1100 / 2000  mean |d| 41.8  at clamp 0.86  p(train) 0.99
+edited 1200 / 2000  mean |d| 40.0  at clamp 0.76  p(train) 1.00
+edited 1300 / 2000  mean |d| 41.0  at clamp 0.78  p(train) 0.99
+edited 1400 / 2000  mean |d| 68.5  at clamp 0.70  p(train) 0.96
+edited 1500 / 2000  mean |d| 84.8  at clamp 0.75  p(train) 0.98
+edited 1600 / 2000  mean |d| 42.1  at clamp 0.76  p(train) 1.00
+edited 1700 / 2000  mean |d| 42.1  at clamp 0.80  p(train) 0.98
+edited 1800 / 2000  mean |d| 40.5  at clamp 0.71  p(train) 0.98
+edited 1900 / 2000  mean |d| 66.7  at clamp 0.74  p(train) 0.98
+edited 2000 / 2000  mean |d| 40.6  at clamp 0.74  p(train) 0.98
+/home/coder/HERMIT/.venv/lib/python3.11/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== mcf / alphaedit: 2000 records evaluated
+all      rewrite  98.55  paraphrase  92.92  neighborhood  77.13  rewrite_str  92.50
+fluency 608.03  consistency 37.84
+done

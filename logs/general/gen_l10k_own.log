@@ -1,0 +1,16 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 454.82it/s]
+unedited sst2 acc 0.945 | mrpc acc 0.696 f1 0.755 | cola acc 0.752 mcc 0.527 | rte acc 0.823 | mnli acc 0.761 | mmlu acc 0.629
+l10k_lyaplock_mcf_own_dW3000.pt sst2 acc 0.936 | mrpc acc 0.706 f1 0.783 | cola acc 0.746 mcc 0.497 | rte acc 0.801 | mnli acc 0.695 | mmlu acc 0.544
+l10k_encore_mcf_own_dW3000.pt sst2 acc 0.946 | mrpc acc 0.699 f1 0.755 | cola acc 0.749 mcc 0.498 | rte acc 0.823 | mnli acc 0.760 | mmlu acc 0.617
+l10k_nas_mcf_own_dW3000.pt sst2 acc 0.945 | mrpc acc 0.691 f1 0.748 | cola acc 0.749 mcc 0.485 | rte acc 0.809 | mnli acc 0.743 | mmlu acc 0.595
+l10k_suit_mcf_own_dW3000.pt sst2 acc 0.944 | mrpc acc 0.718 f1 0.780 | cola acc 0.763 mcc 0.526 | rte acc 0.848 | mnli acc 0.762 | mmlu acc 0.576
+l10k_lyaplock_mcf_own_dW5000.pt sst2 acc 0.942 | mrpc acc 0.679 f1 0.746 | cola acc 0.783 mcc 0.459 | rte acc 0.776 | mnli acc 0.688 | mmlu acc 0.501
+l10k_encore_mcf_own_dW5000.pt sst2 acc 0.947 | mrpc acc 0.686 f1 0.741 | cola acc 0.741 mcc 0.464 | rte acc 0.809 | mnli acc 0.754 | mmlu acc 0.608
+l10k_nas_mcf_own_dW5000.pt sst2 acc 0.948 | mrpc acc 0.703 f1 0.758 | cola acc 0.750 mcc 0.480 | rte acc 0.791 | mnli acc 0.745 | mmlu acc 0.586
+l10k_suit_mcf_own_dW5000.pt sst2 acc 0.940 | mrpc acc 0.730 f1 0.796 | cola acc 0.774 mcc 0.511 | rte acc 0.827 | mnli acc 0.750 | mmlu acc 0.547
+l10k_lyaplock_mcf_own_dW10000.pt sst2 acc 0.938 | mrpc acc 0.571 f1 0.596 | cola acc 0.770 mcc 0.471 | rte acc 0.773 | mnli acc 0.670 | mmlu acc 0.494
+l10k_encore_mcf_own_dW10000.pt sst2 acc 0.945 | mrpc acc 0.716 f1 0.774 | cola acc 0.779 mcc 0.464 | rte acc 0.787 | mnli acc 0.750 | mmlu acc 0.576
+l10k_nas_mcf_own_dW10000.pt sst2 acc 0.950 | mrpc acc 0.640 f1 0.687 | cola acc 0.767 mcc 0.501 | rte acc 0.798 | mnli acc 0.728 | mmlu acc 0.558
+l10k_suit_mcf_own_dW10000.pt sst2 acc 0.940 | mrpc acc 0.674 f1 0.727 | cola acc 0.789 mcc 0.482 | rte acc 0.812 | mnli acc 0.738 | mmlu acc 0.509
+done

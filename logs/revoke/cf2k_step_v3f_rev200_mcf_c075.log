@@ -1,0 +1,79 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 193.05it/s]
+context templates: ['{}', 'The" 1987" is the first. {}', 'Therefore showing that the system of equations is not solvable. {}', "Because, when I'm in a car, I have. {}", 'I\\otimes I$ is the identity matrix on. {}', 'You set up an experiment to measure the speed of light. {}']
+mcf: 2000 records
+step write: neuron ranking var_mix
+step write: template negatives 8 fake prompts, later positions True, ridge 0.01
+step write: drop first-position positives True, mining 2 rounds (> 0.2, 32 per round, ridge 0.01) on 491440 bank rows, history True
+step write: layer 10, thresholds 0.45 / 0.6, alpha 50.0, pseudo-bias sd 0.027, mean-ablation neuron True, first-position negatives 64
+step write: fast retrofit test (src/se/step_fast.py)
+editor HERMIT: layer 10, clamp 0.75
+revocation: 200 of 2000 edits will be taken back (subjects edited once, seed 0); unedited state measured in 155 s
+  step: 100 edits, neurons used 101, realised 0.986, positives fire [1.00, 1.00], |delta|/|h| 0.669, negatives mined 32.4 from history 7.4, earlier detectors re-solved 65, merged into an earlier switch 0, theta1 mean 0.46 max 0.77
+edited 100 / 2000  mean |d| 29.2  at clamp 0.46  p(train) nan
+  step: 100 edits, neurons used 201, realised 0.988, positives fire [1.00, 1.00], |delta|/|h| 0.639, negatives mined 34.7 from history 15.2, earlier detectors re-solved 140, merged into an earlier switch 0, theta1 mean 0.46 max 0.78
+edited 200 / 2000  mean |d| 28.7  at clamp 0.41  p(train) nan
+  step: 100 edits, neurons used 301, realised 0.974, positives fire [1.00, 1.00], |delta|/|h| 0.207, negatives mined 35.9 from history 22.4, earlier detectors re-solved 233, merged into an earlier switch 0, theta1 mean 0.46 max 0.80
+edited 300 / 2000  mean |d| 28.4  at clamp 0.43  p(train) nan
+  step: 100 edits, neurons used 401, realised 0.976, positives fire [1.00, 1.00], |delta|/|h| 0.195, negatives mined 32.7 from history 18.1, earlier detectors re-solved 305, merged into an earlier switch 0, theta1 mean 0.46 max 0.65
+edited 400 / 2000  mean |d| 28.6  at clamp 0.40  p(train) nan
+  step: 100 edits, neurons used 501, realised 0.978, positives fire [1.00, 1.00], |delta|/|h| 0.672, negatives mined 26.6 from history 17.9, earlier detectors re-solved 368, merged into an earlier switch 0, theta1 mean 0.46 max 0.80
+edited 500 / 2000  mean |d| 30.1  at clamp 0.45  p(train) nan
+  step: 100 edits, neurons used 601, realised 0.971, positives fire [1.00, 1.00], |delta|/|h| 0.663, negatives mined 24.3 from history 18.0, earlier detectors re-solved 468, merged into an earlier switch 0, theta1 mean 0.46 max 0.66
+edited 600 / 2000  mean |d| 29.2  at clamp 0.51  p(train) nan
+  step: 100 edits, neurons used 701, realised 0.984, positives fire [1.00, 1.00], |delta|/|h| 0.641, negatives mined 32.1 from history 26.0, earlier detectors re-solved 490, merged into an earlier switch 0, theta1 mean 0.46 max 0.62
+edited 700 / 2000  mean |d| 28.7  at clamp 0.41  p(train) nan
+  step: 100 edits, neurons used 801, realised 0.984, positives fire [1.00, 1.00], |delta|/|h| 0.672, negatives mined 26.6 from history 26.2, earlier detectors re-solved 514, merged into an earlier switch 0, theta1 mean 0.46 max 0.60
+edited 800 / 2000  mean |d| 29.1  at clamp 0.49  p(train) nan
+  step: 100 edits, neurons used 901, realised 0.966, positives fire [1.00, 1.00], |delta|/|h| 0.217, negatives mined 32.0 from history 27.7, earlier detectors re-solved 623, merged into an earlier switch 0, theta1 mean 0.46 max 0.73
+edited 900 / 2000  mean |d| 29.8  at clamp 0.41  p(train) nan
+  step: 100 edits, neurons used 1001, realised 0.972, positives fire [1.00, 1.00], |delta|/|h| 0.180, negatives mined 31.7 from history 28.9, earlier detectors re-solved 617, merged into an earlier switch 0, theta1 mean 0.46 max 0.67
+edited 1000 / 2000  mean |d| 28.3  at clamp 0.39  p(train) nan
+  step: 100 edits, neurons used 1101, realised 0.986, positives fire [1.00, 1.00], |delta|/|h| 0.663, negatives mined 33.5 from history 32.6, earlier detectors re-solved 717, merged into an earlier switch 0, theta1 mean 0.47 max 0.79
+edited 1100 / 2000  mean |d| 29.4  at clamp 0.50  p(train) nan
+  step: 100 edits, neurons used 1200, realised 0.985, positives fire [1.00, 1.00], |delta|/|h| 0.639, negatives mined 32.6 from history 33.3, earlier detectors re-solved 666, merged into an earlier switch 1, theta1 mean 0.46 max 0.63
+edited 1200 / 2000  mean |d| 28.1  at clamp 0.37  p(train) nan
+  step: 100 edits, neurons used 1300, realised 0.981, positives fire [1.00, 1.00], |delta|/|h| 0.667, negatives mined 34.4 from history 33.1, earlier detectors re-solved 793, merged into an earlier switch 0, theta1 mean 0.46 max 0.75
+edited 1300 / 2000  mean |d| 29.9  at clamp 0.29  p(train) nan
+  step: 100 edits, neurons used 1400, realised 0.959, positives fire [1.00, 1.00], |delta|/|h| 0.120, negatives mined 27.5 from history 28.9, earlier detectors re-solved 896, merged into an earlier switch 0, theta1 mean 0.45 max 0.57
+edited 1400 / 2000  mean |d| 28.2  at clamp 0.40  p(train) nan
+  step: 100 edits, neurons used 1499, realised 0.961, positives fire [1.00, 1.00], |delta|/|h| 0.111, negatives mined 36.6 from history 36.9, earlier detectors re-solved 863, merged into an earlier switch 1, theta1 mean 0.47 max 0.80
+edited 1500 / 2000  mean |d| 28.9  at clamp 0.35  p(train) nan
+  step: 100 edits, neurons used 1598, realised 0.982, positives fire [1.00, 1.00], |delta|/|h| 0.660, negatives mined 31.4 from history 31.8, earlier detectors re-solved 921, merged into an earlier switch 1, theta1 mean 0.46 max 0.63
+edited 1600 / 2000  mean |d| 29.7  at clamp 0.48  p(train) nan
+  step: 100 edits, neurons used 1697, realised 0.984, positives fire [1.00, 1.00], |delta|/|h| 0.676, negatives mined 30.5 from history 31.5, earlier detectors re-solved 1002, merged into an earlier switch 1, theta1 mean 0.46 max 0.66
+edited 1700 / 2000  mean |d| 29.7  at clamp 0.43  p(train) nan
+  step: 100 edits, neurons used 1797, realised 0.977, positives fire [1.00, 1.00], |delta|/|h| 0.661, negatives mined 35.6 from history 36.1, earlier detectors re-solved 1061, merged into an earlier switch 0, theta1 mean 0.46 max 0.67
+edited 1800 / 2000  mean |d| 29.4  at clamp 0.44  p(train) nan
+  step: 100 edits, neurons used 1894, realised 0.976, positives fire [1.00, 1.00], |delta|/|h| 0.210, negatives mined 32.2 from history 35.0, earlier detectors re-solved 1129, merged into an earlier switch 3, theta1 mean 0.45 max 0.61
+edited 1900 / 2000  mean |d| 29.5  at clamp 0.44  p(train) nan
+  step: 100 edits, neurons used 1994, realised 0.984, positives fire [1.00, 1.00], |delta|/|h| 0.658, negatives mined 35.9 from history 39.1, earlier detectors re-solved 1241, merged into an earlier switch 0, theta1 mean 0.46 max 0.60
+edited 2000 / 2000  mean |d| 29.3  at clamp 0.41  p(train) nan
+/home/coder/HERMIT/.venv/lib/python3.11/site-packages/sklearn/feature_extraction/text.py:1379: UserWarning: Upper case characters found in vocabulary while 'lowercase' is True. These entries will not be matched with any documents
+  warnings.warn(
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== mcf / HERMIT: 2000 records evaluated
+all      rewrite  99.60  paraphrase  95.15  neighborhood  79.90  rewrite_str  99.05
+fluency 609.76  consistency 39.10
+
+== revocation: 200 of 2000 edits taken back (neurons restored, 0.019 s, neurons restored 200, not found 0)
+  unedited revoked rewrite 0.1550  paraphrase 0.1925  rewrite_str 0.0000  true_str 0.1400  new_nll 10.4999  true_nll 6.0818  neighborhood 0.8385  kl_rw 0.0000  kl_rw_median 0.0000  top1_rw 1.0000  kl_pa 0.0000  kl_pa_median 0.0000  top1_pa 1.0000  kl_nb 0.0000  kl_nb_median 0.0000  top1_nb 1.0000
+  unedited kept    rewrite 0.1778  paraphrase 0.2036  rewrite_str 0.0033  true_str 0.1394  new_nll 10.6252  true_nll 6.1348  neighborhood 0.8068
+  unedited all     rewrite 0.1755  paraphrase 0.2025  rewrite_str 0.0030  true_str 0.1395  new_nll 10.6127  true_nll 6.1295  neighborhood 0.8100
+  edited   revoked rewrite 0.9950  paraphrase 0.9525  rewrite_str 0.9800  true_str 0.0000  new_nll 0.1455  true_nll 14.3623  neighborhood 0.8245  kl_rw 7.7820  kl_rw_median 7.2817  top1_rw 0.0150  kl_pa 3.3508  kl_pa_median 2.1174  top1_pa 0.3925  kl_nb 0.1562  kl_nb_median 0.0083  top1_nb 0.9160
+  edited   kept    rewrite 0.9961  paraphrase 0.9503  rewrite_str 0.9917  true_str 0.0006  new_nll 0.0841  true_nll 15.3470  neighborhood 0.7958
+  edited   all     rewrite 0.9960  paraphrase 0.9505  rewrite_str 0.9905  true_str 0.0005  new_nll 0.0902  true_nll 15.2485  neighborhood 0.7987
+  after    revoked rewrite 0.1600  paraphrase 0.1875  rewrite_str 0.0000  true_str 0.1400  new_nll 10.5161  true_nll 6.0741  neighborhood 0.8270  kl_rw 0.0155  kl_rw_median 0.0073  top1_rw 0.9450  kl_pa 0.0153  kl_pa_median 0.0084  top1_pa 0.9575  kl_nb 0.1462  kl_nb_median 0.0077  top1_nb 0.9185
+  after    kept    rewrite 0.9961  paraphrase 0.9508  rewrite_str 0.9911  true_str 0.0006  new_nll 0.0830  true_nll 15.3740  neighborhood 0.7977
+  after    all     rewrite 0.9125  paraphrase 0.8745  rewrite_str 0.8920  true_str 0.0145  new_nll 1.1263  true_nll 14.4440  neighborhood 0.8007
+done
