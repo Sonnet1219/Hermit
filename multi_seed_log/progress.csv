@@ -1,6 +1,6 @@
 model,method,dataset,seed,state,edits,evaluated,eff_pct,gen_pct,spe_pct,run,start_utc,end_utc,local_checkpoint,command
-Qwen3-4B,HERMIT,mcf,0,running,100,0,,,,cf2k_step_v3f_mcf_c075,2026-12-21T08:46:34Z,,,bash multi_seed_log/run.sh cf2k hermit mcf
-Qwen3-4B,HERMIT,zsre,0,pending,0,0,,,,cf2k_v3f_zsre_c075,,,,bash multi_seed_log/run.sh cf2k hermit zsre
+Qwen3-4B,HERMIT,mcf,0,running,2000,0,,,,cf2k_step_v3f_mcf_c075,2026-12-21T08:46:34Z,,500+1000+2000,bash multi_seed_log/run.sh cf2k hermit mcf
+Qwen3-4B,HERMIT,zsre,0,verified,2000,2000,98.7654,86.2763,94.6125,cf2k_v3f_zsre_c075,2026-12-21T08:58:34Z,2026-12-21T10:25:49Z,2000,bash multi_seed_log/run.sh cf2k hermit zsre
 Qwen2.5-7B-Instruct,HERMIT,mcf,0,pending,0,0,,,,q25_v3f_mcf_c075,,,,bash multi_seed_log/run.sh q25 hermit mcf
 Qwen2.5-7B-Instruct,HERMIT,zsre,0,pending,0,0,,,,q25_v3f_zsre_c075,,,,bash multi_seed_log/run.sh q25 hermit zsre
 Llama-3.1-8B-Instruct,HERMIT,mcf,0,waiting_weights,0,0,,,,lcf2k_v3f_mcf_c075,,,,bash multi_seed_log/run.sh lcf2k hermit mcf
