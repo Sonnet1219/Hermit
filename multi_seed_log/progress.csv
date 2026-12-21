@@ -1,7 +1,7 @@
 model,method,dataset,seed,state,edits,evaluated,eff_pct,gen_pct,spe_pct,run,start_utc,end_utc,local_checkpoint,command
 Qwen3-4B,HERMIT,mcf,0,verified,2000,2000,99.5500,95.0000,79.8850,cf2k_step_v3f_mcf_c075,2026-12-21T08:46:34Z,2026-12-21T13:21:42Z,500+1000+2000,bash multi_seed_log/run.sh cf2k hermit mcf
 Qwen3-4B,HERMIT,zsre,0,verified,2000,2000,98.7654,86.2763,94.6125,cf2k_v3f_zsre_c075,2026-12-21T08:58:34Z,2026-12-21T10:25:49Z,2000,bash multi_seed_log/run.sh cf2k hermit zsre
-Qwen2.5-7B-Instruct,HERMIT,mcf,0,running,2000,1400,,,,q25_v3f_mcf_c075,2026-12-21T11:49:36Z,,2000,bash multi_seed_log/run.sh q25 hermit mcf
+Qwen2.5-7B-Instruct,HERMIT,mcf,0,running,2000,1600,,,,q25_v3f_mcf_c075,2026-12-21T11:49:36Z,,2000,bash multi_seed_log/run.sh q25 hermit mcf
 Qwen2.5-7B-Instruct,HERMIT,zsre,0,verified,2000,2000,99.6536,93.6184,89.2625,q25_v3f_zsre_c075,2026-12-21T10:39:56Z,2026-12-21T11:49:24Z,2000,bash multi_seed_log/run.sh q25 hermit zsre
 Llama-3.1-8B-Instruct,HERMIT,mcf,0,waiting_weights,0,0,,,,lcf2k_v3f_mcf_c075,,,,bash multi_seed_log/run.sh lcf2k hermit mcf
 Llama-3.1-8B-Instruct,HERMIT,zsre,0,waiting_weights,0,0,,,,lcf2k_v3f_zsre_c075,,,,bash multi_seed_log/run.sh lcf2k hermit zsre
@@ -12,7 +12,7 @@ Qwen2.5-7B-Instruct,AlphaEdit,zsre,0,pending,0,0,,,,q25_ae_zsre_c075,,,,bash mul
 Llama-3.1-8B-Instruct,AlphaEdit,mcf,0,waiting_weights,0,0,,,,lcf2k_ae_mcf_c075,,,,bash multi_seed_log/run.sh lcf2k ae mcf
 Llama-3.1-8B-Instruct,AlphaEdit,zsre,0,waiting_weights,0,0,,,,lcf2k_ae_zsre_c075,,,,bash multi_seed_log/run.sh lcf2k ae zsre
 Qwen3-4B,Unedited,mcf,0,pending,,0,,,,cf2k_noedit_mcf,,,,bash multi_seed_log/run.sh cf2k noedit mcf
-Qwen3-4B,Unedited,zsre,0,running,,0,,,,cf2k_noedit_zsre,2026-12-21T14:48:10Z,,,bash multi_seed_log/run.sh cf2k noedit zsre
+Qwen3-4B,Unedited,zsre,0,verified,,2000,32.0114,31.0872,98.0812,cf2k_noedit_zsre,2026-12-21T14:48:10Z,2026-12-21T14:56:08Z,,bash multi_seed_log/run.sh cf2k noedit zsre
 Qwen2.5-7B-Instruct,Unedited,mcf,0,pending,,0,,,,q25_noedit_mcf,,,,bash multi_seed_log/run.sh q25 noedit mcf
 Qwen2.5-7B-Instruct,Unedited,zsre,0,pending,,0,,,,q25_noedit_zsre,,,,bash multi_seed_log/run.sh q25 noedit zsre
 Llama-3.1-8B-Instruct,Unedited,mcf,0,waiting_weights,,0,,,,lcf2k_noedit_mcf_b,,,,bash multi_seed_log/run.sh lcf2k noedit mcf

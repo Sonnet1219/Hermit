@@ -1,0 +1,19 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+context templates: ['{}', 'The" 1987" is the first. {}', 'Therefore showing that the system of equations is not solvable. {}', "Because, when I'm in a car, I have. {}", 'I\\otimes I$ is the identity matrix on. {}', 'You set up an experiment to measure the speed of light. {}']
+zsre: 2000 records
+editor alphaedit: layers [6, 7, 8, 9, 10], null dims 7234, clamp 0.75
+no edits: evaluation of the unedited model
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / alphaedit: 2000 records evaluated
+all      rewrite  32.01  paraphrase  31.09  neighborhood  35.58  rewrite_str   0.00  paraphrase_str   0.05  neigh_agree  98.08  neigh_agree1  93.75  neigh_fmt  41.43
+done
