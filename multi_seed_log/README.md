@@ -21,4 +21,4 @@ Python 3.11.15、PyTorch 2.8.0+cu128、Transformers 4.57.1，A100 80GB PCIe。�
 4. Windows 在仓库根目录执行 `python multi_seed_log/sync.py Hermit-A100 <实际容器主机名>` 拉取日志并校验。指定 `--until` 和含时区的结束时间可持续拉取，`--checkpoints` 将完整权重快照保存到本地并检查 SHA-256。只使用核对过的主机。正式日志位于 `logs/multi_seed_log/main`，作者原始结果位于 `logs/main`。本地 `out/a100/runs` 存放进度快照、运行设置和不完整结果，全部由 Git 忽略。
 5. 完整的 `_dW2000.pt` 可配合同一模型、同一编辑器和同一输入使用 `SE_LOAD_DW` 从头重新评测。该路径会丢失编辑诊断字段，应与原始完整运行分开标注。中途的 500、1,000 次快照不能直接续接剩余编辑。没有完整快照时，重跑该组，不拼接结果。恢复时同时检查可用磁盘、剩余租期和本机同步进程。
 
-[progress.py](progress.py) 可以在有本地工作文件的机器上重建表格。不要在只有提交记录、缺少运行时间和权重状态文件的全新目录中直接覆盖进度表。
+在仓库根目录运行 `python multi_seed_log/compare.py` 可根据两边的逐条记录更新[结果对照](RESULTS.md)，只比较已验收的组，不改进度。运行 `python multi_seed_log/progress.py` 可重建表格。在只有 Git 记录的新目录中，会保留原来的运行时间、已记录的中断进度，将缺少本机运行文件的 `running` 组标为 `check_required`。`local_checkpoint` 仅列出当前电脑实际保存的权重快照。更换实例重跑同名任务前，将旧的同名工作文件连同状态标记移出本机和服务器的 `out/a100/runs`，避免混用。

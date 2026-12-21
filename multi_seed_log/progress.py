@@ -84,6 +84,8 @@ def write(path, content):
 
 
 def report():
+    table = TRACK / "progress.csv"
+    previous = {row["run"]: row for row in csv.DictReader(io.StringIO(read(table)))}
     stream = io.StringIO()
     out = csv.writer(stream, lineterminator="\n")
     out.writerow(["model", "method", "dataset", "seed", "state", "edits", "evaluated", "eff_pct", "gen_pct",
@@ -91,7 +93,10 @@ def report():
     counts = {}
     active = []
     for (p, e, d), n in matrix().items():
+        old = previous.get(n, {})
         completed = (RESULTS / (n + ".jsonl")).is_file() and (RESULTS / (n + ".log")).is_file()
+        if old.get("state") == "verified" and not completed:
+            raise ValueError(f"Missing verified result pair for {n}. Restore the files before updating.")
         folder = RESULTS if completed else WORK
         log = read(folder / (n + ".log"))
         nedit = (re.findall(r"^edited (\d+) / 2000", log, re.M) or ["0"])[-1]
@@ -103,17 +108,24 @@ def report():
         if completed:
             scores = check(RESULTS, n, d, e)
             state = "verified"
+            if not start and not end:
+                start, end = [old.get("start_utc", "")], [old.get("end_utc", "")]
         elif end or "Traceback (most recent call last)" in log:
             state = "failed" if not end or end[0] != "0" else "check_required"
         elif start or log:
             state = "interrupted" if (WORK / (n + ".interrupted")).exists() else "running"
             active.append(f"{n} {state} {nedit}/{neval}")
+        elif old.get("state") in {"interrupted", "check_required", "failed", "running"}:
+            # A new checkout has the last snapshot, but no live evidence of a running process.
+            state = "check_required" if old["state"] == "running" else old["state"]
+            nedit, neval = old["edits"], old["evaluated"]
+            start, end = [old["start_utc"]], [old["end_utc"]]
         counts[state] = counts.get(state, 0) + 1
         checkpoints = [str(i) for i in (500,1000,2000) if (WORK / f"{n}_dW{i}.pt").is_file()]
         out.writerow([MODELS[p], METHODS[e], d, 0, state, "" if e == "noedit" else nedit, neval, *scores, n,
                       start[-1] if start else "", end[-1] if end else "", "+".join(checkpoints),
                       f"bash multi_seed_log/run.sh {p} {e} {d}"])
-    write(TRACK / "progress.csv", stream.getvalue())
+    write(table, stream.getvalue())
     print(counts, *active, flush=True)
 
 
