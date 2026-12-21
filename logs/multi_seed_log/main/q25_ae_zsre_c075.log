@@ -1,0 +1,38 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+context templates: ['{}', 'The following is a single-choice question from a Chinese exam. {}', 'Therefore, the answer is 54.\n\nThe final. {}', 'Because the world has a finite supply of fossil fuels,. {}', 'I have a problem with my code. When I try. {}', 'You are given an integer array height of length n.. {}']
+zsre: 2000 records
+editor alphaedit: layers [4, 5, 6, 7, 8], null dims 12913, clamp 0.75
+edited 100 / 2000  mean |d| 40.3  at clamp 0.39  p(train) 0.91
+edited 200 / 2000  mean |d| 27.5  at clamp 0.07  p(train) 0.91
+edited 300 / 2000  mean |d| 26.6  at clamp 0.02  p(train) 0.93
+edited 400 / 2000  mean |d| 25.7  at clamp 0.06  p(train) 0.90
+edited 500 / 2000  mean |d| 24.6  at clamp 0.02  p(train) 0.94
+edited 600 / 2000  mean |d| 22.2  at clamp 0.00  p(train) 0.89
+edited 700 / 2000  mean |d| 26.1  at clamp 0.03  p(train) 0.94
+edited 800 / 2000  mean |d| 26.7  at clamp 0.08  p(train) 0.90
+edited 900 / 2000  mean |d| 25.3  at clamp 0.11  p(train) 0.90
+edited 1000 / 2000  mean |d| 28.2  at clamp 0.01  p(train) 0.91
+edited 1100 / 2000  mean |d| 23.1  at clamp 0.01  p(train) 0.93
+edited 1200 / 2000  mean |d| 27.0  at clamp 0.02  p(train) 0.92
+edited 1300 / 2000  mean |d| 25.7  at clamp 0.03  p(train) 0.92
+edited 1400 / 2000  mean |d| 28.3  at clamp 0.09  p(train) 0.89
+edited 1500 / 2000  mean |d| 22.5  at clamp 0.03  p(train) 0.94
+edited 1600 / 2000  mean |d| 25.7  at clamp 0.01  p(train) 0.92
+edited 1700 / 2000  mean |d| 25.6  at clamp 0.02  p(train) 0.92
+edited 1800 / 2000  mean |d| 27.8  at clamp 0.06  p(train) 0.87
+edited 1900 / 2000  mean |d| 27.8  at clamp 0.05  p(train) 0.93
+edited 2000 / 2000  mean |d| 26.4  at clamp 0.04  p(train) 0.91
+evaluated 200
+evaluated 400
+evaluated 600
+evaluated 800
+evaluated 1000
+evaluated 1200
+evaluated 1400
+evaluated 1600
+evaluated 1800
+evaluated 2000
+
+== zsre / alphaedit: 2000 records evaluated
+all      rewrite  99.40  paraphrase  91.55  neighborhood  42.99  rewrite_str  97.10  paraphrase_str  79.85  neigh_agree  78.99  neigh_agree1  24.50  neigh_fmt  42.29
+done
